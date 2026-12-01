@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T21:20:28.007682+00:00",
+  "generated_at": "2026-12-01T21:24:16.754753+00:00",
   "date_range": {
-    "start": "2026-11-27T21:20:28.007682+00:00",
-    "end": "2026-11-30T21:20:28.007682+00:00"
+    "start": "2026-11-28T21:24:16.754753+00:00",
+    "end": "2026-12-01T21:24:16.754753+00:00"
   },
-  "total_articles": 68,
+  "total_articles": 108,
   "retrieval_status": "ok",
   "retrieval_queries": {
     "requested": 37,
@@ -12,38 +12,78 @@
     "failed": 0
   },
   "state_summary": {
-    "中国 (省未特定)": 49,
-    "台湾省": 5,
-    "北京市": 3,
-    "山东省": 3,
-    "山西省": 1,
-    "西藏自治区": 1,
-    "江西省": 1,
+    "北京市": 10,
+    "中国 (省未特定)": 82,
     "福建省": 1,
+    "吉林省": 2,
+    "澳门特别行政区": 1,
+    "山西省": 2,
+    "重庆市": 1,
+    "江苏省": 1,
+    "山东省": 4,
+    "台湾省": 2,
     "四川省": 1,
-    "浙江省": 1,
-    "上海市": 1,
-    "内蒙古自治区": 1,
-    "吉林省": 1
+    "上海市": 1
   },
   "disease_summary": {
-    "Infectious disease (unspecified)": 52,
+    "Infectious disease (unspecified)": 88,
+    "HIV/AIDS": 12,
     "COVID-19": 2,
-    "HIV/AIDS": 2,
-    "Dengue": 2,
-    "Influenza": 7,
-    "HFMD": 2,
-    "Measles": 2
+    "MERS": 1,
+    "Influenza": 2,
+    "Hepatitis": 1,
+    "Malaria": 1,
+    "Measles": 1
   },
   "articles": [
     {
-      "articleId": "gnews_ea759335553d1de6",
-      "headline": "Trump administration warns US companies of rising business risks in China - WBFF",
+      "articleId": "gnews_5d66f0aa5f61dd42",
+      "headline": "North Korea's Kim Jong Un meets with Xi Jinping in Beijing in 1st state visit to China in decades - CBC",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:58:19+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQl9Dd09udFZYZDU5N2hsRUFKYi1UUFJTeXJrMTZ4TEYyM1J5cGdrSnVHSFo5TkFPVzhvbkwxVlI0dEhnZTVCdlpUNGpVcjJyS3luN2lDN0dVQkJCUlZxQzZtOFhGU0kyY25yVTNOVjZMRm1KTzEtTW1vRGVBY05xRHZ6Zl9IekE1NERBakh4ZVlLZGVCVkd3Z3FTdkRfRGhiSkVPcUh5ODVvTkxIQzFGby1FTjBCT2hKTXNfS19ubVYyYkFJRDlYbEpoYUlzMndPRTJCNm03R0pRcFhTcEFPY3RnQUNGNU8zMjJVNi1Jc0IzTFlFTFBaRFBLdmlXV1VVczZfUDFKM1VNYl9mVkZrTHA5T18xVTl4Y1VHOHlCWE9ReUxad3RLR2h2dzRNTFlvV1ZlTUVVd1JlUTJWQ2ZwX3hkQVlQOW00R080WUNMVEVDRUFBOUY0U0puS2FXZEM2dnh5UndYVnVzOGxqSElicjIwYU5tZlk3NGZfSVlUdjROZ1FUdVVMMktwWUE4b1ZHZGZTWnMyUThndTdKYnlnTmlR?oc=5",
+      "publishedTimestamp": "2026-12-01T20:51:35+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKek1QUy1KOVpHdVc5dHVVTXM0LUtITGlzNHU0SUhXeFJvQVFGSXZ3VVZzd1VBWngwSUlWUzYxNmVDMmFMYmlPREpYUlF3U19tV3hZR1VISWtzSXlVNEZUTEdMaUxURGtjcS1ob1NZclM?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CBC",
+      "headlineJa": "北朝鮮の金正恩委員長が北京で習近平国家主席と会談、数十年来初の中国公式訪問 - CBC"
+    },
+    {
+      "articleId": "gnews_6b0dcd32cea7b0cd",
+      "headline": "Kim Snubs Trump, Gets Red Carpet In China: North Korean Dictator's Beijing Trip - The Times of India",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T19:03:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQjZ0SHVUckJxcVNrTkQyQ3ZaUlpNcElsYk5pWDFZVnd6eHNoLURUem5ySVVwS0I2dDFhdTBzYVhnR1J3cVlSaEhsLVEteUpLNHRFZWY1WEpXZmxyOHpYSkVkTGNicnJEczFoZm1MUzhOZG5ISFAteGR2NDBHbzJJQmtxQUg4X2I1UE9CWjlFbDJzaVQxdmtyTnp3ZkZ3WEtZSldoWjg2clZRdDJrcTVMc0FYNUd3bzJXQWhkRTFOZXBUX3lBYWpmTTlibVM3NFRtbUlFdVdDWEhqMEt5Zm9fRDlteFBfTURpLWfSAe8BQVVfeXFMT1BIb1BTNEg5a0QwNHowRmg2ZTlCRVpnOHZsTjZiNXRibGxyMzZWRHRSZGdMWWVSLVNkcjhvMk43WUdJNmZIZndEQWpJWVgzWDY5dWd6cEJ4Z3N2dlE1WWN0RXZhbGNSTnMyRW1KOVRtcTRkUmE3QVNEU041Z3pNSldwTFZZczBtbXU1MERTblZoNG1aRlN4a2JwMTItMmZrUVJrMHFOVmlhaTZvR1ZrekJ0SUVfdVJ6Vjc2UTIzV1d3cDhNY1g4UE5KZmpqZzU3eDJkM1ZreFhmQW9vazhsR0NZOFRIZ25FWHhLYS1hYzQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Times of India",
+      "headlineJa": "金正恩氏、トランプ氏を無視し中国でレッドカーペット待遇を受ける：北朝鮮独裁者の北京訪問 - タイムズ・オブ・インディア"
+    },
+    {
+      "articleId": "gnews_dff61f5fb2e45945",
+      "headline": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang - The New York Times",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T18:36:37+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6YlM3ZHdVZWtfSVdMQjA5SGlpNWM1MUZsS0ZhLUNRcDRyeHFHU3pEOVNBdkF5S3BfWkFSNERfUnViZmd5YTZRd0dYNU10UW1wVU95clRMM29ycjBTSEdHWHhBMHdhc1NBM2Y5b0ZB?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
         "Infectious disease (unspecified)"
@@ -53,8 +93,1708 @@
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "WBFF",
-      "headlineJa": "トランプ政権、中国における事業リスクの高まりについて米国企業に警告 - WBFF"
+      "sourceName": "The New York Times",
+      "headlineJa": "アリス・ホアン氏と関係のある中国企業で、規制対象のNvidia製チップが発見される - ニューヨーク・タイムズ"
+    },
+    {
+      "articleId": "gnews_b08d9c4fd6e95d44",
+      "headline": "Kim Jong Un arrives in China in heavily-armoured train for historic first state visit - The Independent",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T18:19:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ192ekVXM2dqU3RBamN2dnUxYU5uMy1pQjZIdXQtaE1mQ0ducjVrcTNRSUxxaDl4d1hLaEJINlJ4WXpGXzhLRU5rYklxR2NZQjg1NUtMRzBTaXBNMWFEOXZTUkR0WDdLTTFEYktvZlZJV3RHMWlSVXJoMjFkSWxmTG9QbmJmQUJ5dlhHRFlGLW5SX21GcTBtcFQtSUx6bVBVRFdJ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Independent",
+      "headlineJa": "金正恩氏、歴史的な初の国賓訪問のため重装甲列車で中国に到着 - インディペンデント紙"
+    },
+    {
+      "articleId": "gnews_46a55f1747741ed8",
+      "headline": "Changing Bio Cleared to Sell Animal-Free Whey Protein in China - Green Queen Media",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T17:47:13+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkhzZUpraWY5amkxSVNpTDhwdmRTRFZBdGhYT3Z5VThsSUVHQ3RfdV9lREk2OGVMb2VJWEtEV2l0YjdHQWctbjN4aGVncFNqMUZrTFVvQUVNVUNxTG1qZDM5MThlckVEUnRJMWxkTWgzY1dMZkRwTzBQSzJNXzFvblByQ0tuaEVWMzhrdzNrOHJ2ZVVxZ2M0QjAtX3FYQjB3ZWRxOURILXdlZ1Iw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Green Queen Media",
+      "headlineJa": "Changing Bio社、中国で動物由来成分不使用のホエイプロテインの販売許可を取得 - Green Queen Media"
+    },
+    {
+      "articleId": "gnews_1088d65c4f1f9b9b",
+      "headline": "Robot Survives 1000°C Fire Test in China - hi-Tech.ua",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T17:13:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSkZDdy0yUEdEdlFNQTYyT25HQ1ZtLVJZUVNELWdfLURsU25iNlFVM29XTnU1eHl4aHN4dHFKQ3lUTGRicmE3aU9XenFSc21aRkp4dUNpbE94ZUVJNWFFNGtMYmN6aFhwX0ZjZkhiWQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "hi-Tech.ua",
+      "headlineJa": "ロボットが中国で1000℃の火災試験に耐える - hi-Tech.ua"
+    },
+    {
+      "articleId": "gnews_a3b851338ffa6aab",
+      "headline": "Actual Iron Armor Found in China's Terracotta Army Tomb Complex - Gizmodo",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:55:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEtJa3A5dFM3S1dncW5Da2ZkNXl1a1loTl9zMDNkZXU3REhGbzRRbkphaEk1RktBREYwcUppdlE2eXlzenV1bGhjcWx0R193NW0tQ2plWWVFQlU1X0lHekJVRjk4OHdjMkN3Z3p1Q1Ezd2QxUHkzdkZ5QTQ2b2FaLTNtNzZLZHNuSzBHai00alRwLUlRNnQ0U3lEYjB4VHl6NDJ5MVV0QnNuZw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Gizmodo",
+      "headlineJa": "中国の兵馬俑遺跡で本物の鉄製鎧が発見される - ギズモード"
+    },
+    {
+      "articleId": "gnews_3fa58f326c9ebd9b",
+      "headline": "North Korea’s Kim Jong Un arrives in China for two-day state visit - Peoples Gazette Nigeria",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:48:35+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSV9WbUZSUW1LRG1ON3NBN3A3c085MEYwZGM4enlneHlwWEpHMFlBRWV0UVlYalVOMXVjbVpJWUhSMXBnNzJYcjZVS2pVQkZMQ1I0OHFWZW9Ccy05ODN4bzYtSlh5LVR0dzMwVzIyQmRDR0FPaVZXVWRxQ05XbG1FUFpLZUVkQm5TN0FsdVE4RWVsUjQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Peoples Gazette Nigeria",
+      "headlineJa": "北朝鮮の金正恩氏が2日間の公式訪問のため中国に到着 - ピープルズ・ガゼット・ナイジェリア"
+    },
+    {
+      "articleId": "gnews_b5b4c49561f9ba71",
+      "headline": "Kim Jong Un arrives in China to meet with Xi - Washington Examiner",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:48:32+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGVHVFYzckM1Y0lfVkFkREhDbHhDV2c3WTdEVVpfNlJoZmFNc3RfZ2RsMkhPSFU5Ui1VODBhRHRPZGxJam9vN0Z6a2tCa2E5bGkyYWQ4YlVyc0hLaEhNLURiOEx0dnVOR04taS1zMmZ4bUFRSnpnMjA0WldYMEd3OFhpVUFDclF6UUtGVHlPbmZmdXlMS2tZT2hBOU8?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Washington Examiner",
+      "headlineJa": "金正恩氏が習氏との会談のため中国に到着 - ワシントン・エグザミナー"
+    },
+    {
+      "articleId": "gnews_d4162dee83aaa75a",
+      "headline": "Trump administration warns US businesses of heightened risks in China - Fox Business",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:47:57+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbXAtRHdxNDBSdWxsVHI5eWYyWUd3Wi13cHcyc1BXTEQ5Z3M5UDJkRzZFa0ZNTk5fNnRPb1RrcDl5MVNsanBnSU0yalNpNXctVG9KbGJlbWhtRjQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Fox Business",
+      "headlineJa": "トランプ政権、中国におけるリスクの高まりについて米国企業に警告 - Fox Business"
+    },
+    {
+      "articleId": "gnews_bb60030fd6ce7dcd",
+      "headline": "The cheapest Mercedes C-Class in China gets a small 68kWh battery - ArenaEV - ArenaEV",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:25:01+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeS1pZU5zRzlSN2xLZmloWGNSS0gycm0zekZaakFHOVNqZWs0dGx3elB6Y2wwX0NxNTAwXzhXaUlFVGROcURkSWgtQkJaamUybGRFcndlcm50VHlpc0YyZzJmcWkxSDhmeTlBZFlRSmw3LWdPVFd6TVJaR1NBTThKV2ZaMG9qLU9rZDRYeVlFdVpVdlR3MGdMd1V4TWUyaVFqcm5zTNIBoAFBVV95cUxPa0FEcHhjMWhkQUdySENMV2FuNUY2dDNTZ0s4RWhIVm50V1VhcHBaT3ZfWkYtdzc5VEdvMnBtYnE5Ym9aa2x6SHZKTy05RS1DMUJSQTRFcGdMZVJDQ2VhS0thWHhCRXVRWndQU3IxQXl3RmM5NGFJMGJBM3UyWm1MOFE5Y0xJRVVPS2ZLOUszZEFqdVFRVXl0YUg5ZDFKM2R3?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ArenaEV",
+      "headlineJa": "中国で最も安価なメルセデスCクラスには、小型の68kWhバッテリーが搭載されている - ArenaEV - ArenaEV"
+    },
+    {
+      "articleId": "gnews_cedad7d3391e96fa",
+      "headline": "China tests space weapon in orbit, sparking alarm amongst US defense officials - The Jerusalem Post",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T16:17:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QXzVXa0ZHVWpSZG9lWmx0b2Zwc3prU2VmMVNzWk4xUzZackFjalVJUjhEWDF2ZV9URFVOMU5vZE1mMm0xZ19hR2JZM3B1WHJmMERtUWloaS1OQkJ3bklr?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Jerusalem Post",
+      "headlineJa": "中国が軌道上で宇宙兵器実験を実施、米国防当局者の間で懸念が高まる - エルサレム・ポスト"
+    },
+    {
+      "articleId": "gnews_40aabbfd7bf9281a",
+      "headline": "North Korea's Kim Jong Un meets China's Xi in Beijing - DW.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T15:34:41+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaDhuajNkcmVIbExZVy1pbTZrUlBFV3lKdW9FU3VNeV9QekhsR0R1YnR2WDFIYTlZSUVKbWJzeUUxYWVhUVJYRERqRU9jVV9LRWN1aldZSkQ1YVFkSXlXNUxoUC11NU91TTFsdzRBenhJWW1fazFpRHlTajh6ZGNQYkNCSjlaNFRNYWRDMdIBjAFBVV95cUxNRHBWVEpVWjRsS2VXN0kzVkFQYUxmeHF0Y09IOXpMN2JXWi1YTFlkUEI2NUJyOGpSX2Y5LWx5RnVlQ3FWc2h4UEpCV0hJWnpnNDV3cnpSX2VoM292QUYySnN4QlBscVBXVElXYlRualNJYmJSOEFJUjh2WGNpY1FtdnBlMnhUMFBuTHVDNA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "DW.com",
+      "headlineJa": "北朝鮮の金正恩氏が北京で中国の習氏と会談 - DW.com"
+    },
+    {
+      "articleId": "gnews_b588d3aefc423e9f",
+      "headline": "爆孙春兰家族在五中全会期间出事 疫情视察被怒吼 (图) - kanzhongguo.eu",
+      "headlineTranslated": "Reports surfaced that Sun Chunlan's family ran into trouble during the Fifth Plenary Session of the 19th CPC Central Committee, with her being yelled at during an inspection of the pandemic situation (photo) - kanzhongguo.eu",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T15:28:35+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KMzdSVEJ4Nk90Q3JFbVZWQUVpMXFXdWFrLXE0WDkxaTJXd1REMEhLUzNVY2x6UXRMb1E5OFBJalNOYnFCc2ZabW9LQmNvZw?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "kanzhongguo.eu",
+      "headlineJa": "孫春蘭氏の家族が、中国共産党第19期中央委員会第5回全体会議中にトラブルに巻き込まれ、パンデミック状況の視察中に怒鳴られたとの報道が浮上した（写真） - kanzhongguo.eu"
+    },
+    {
+      "articleId": "gnews_cc997d0aff6cd72c",
+      "headline": "UK summons China's ambassador over alleged use of stun weapon by embassy guards during protests - NewsBreak: Local News & Alerts",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T15:25:36+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTnNuT2VRMWlYQzhXRVNfWDY4am4tTVdBTkN2QURDb3lQVXVtMXVxNk1ydWFvdXVKa0J2Z2dUSWl2R3g4am9pbUlmS3BkMmctdUpyXzdYWV9yMTI5Z2hRTTNJT01fdnloVVlMYmI3MFcyc2RrQjdDTWs2cE11NlpKUDNSRmZaR3NCNmJISUJacjd4cm1qUlI3b1ZJZGtxUjkyN2ZHS2ZnaUwwUnY3dTd6ZXZnYjQtWXA0YU9feHpsUVFmU09Qdl9fWURxY2VmSXFmVlVzOEVRQk5SZ0VBWXdqT2xBT1VUQk0?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "headlineJa": "英国、抗議デモ中に大使館警備員がスタンガンを使用した疑いで中国大使を召喚 - NewsBreak: ローカルニュース＆アラート"
+    },
+    {
+      "articleId": "gnews_0d36712cf0aeeec5",
+      "headline": "Kim Jong Un meets Xi Jinping in Beijing on first state visit to China - Sky News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T15:17:41+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQW93RmdtaEVMUVRYcXZkdlZISElrTThzZDEyNVZNWVBuczRYdXR1cnhwM24xenhwb0UtSjBaOGRodlE3eGRIT2xhUU93NUlBekV3Wm1TcE5XdUNvRklzbE03RFFfNi1wVEFjVlpxVHN4MHJhYjl4Nmx6N1RkWHk1ak9jSGZnd2VkNVdTNGg1RQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sky News",
+      "headlineJa": "金正恩氏、初の中国公式訪問で北京にて習近平国家主席と会談 - スカイニュース"
+    },
+    {
+      "articleId": "gnews_a5c4a7b5e3d5a294",
+      "headline": "China Tech Industry 2027: What to Watch for Foreign Investors - China Briefing",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T15:13:53+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYnZVSF9SMVFRcU1OU050Vm1JMVNVaTc2Q2FPeDgxbWE4SXZhTFYwNkpndktCaTlhTGdaMzBxU21CZzhocm4wWWxoRFlweU5laTJ4YmdyNU5lekpleGVzNDhLTDc0N3pmdGV6V3J2dEJhU2lfTUtQWTU5al9yaHZHcA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "China Briefing",
+      "headlineJa": "2027年の中国ハイテク産業：外国人投資家が注目すべき点 - 中国ブリーフィング"
+    },
+    {
+      "articleId": "gnews_30b8a6443aadb322",
+      "headline": "福建省艾滋病疫情持续保持在低流行水平 - 东南网",
+      "headlineTranslated": "The HIV/AIDS epidemic in Fujian Province remains at a low prevalence level - Southeast Net",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:53:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11R2ZiVW1QbTYweTF3RmRtX0xQR2JoajBIbW9ieHJjZXBGWFhsNHpNY1M3dFNyc2RBSmRhTG9YQ2J5ME8zR3ViUmdyNU1BUnJlVkZSRl8zX2wzb0lCaGEyQmx2T1lNUQ?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "福建省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "东南网",
+      "headlineJa": "福建省におけるHIV/AIDSの流行は依然として低い罹患率にとどまっている - サウスイーストネット"
+    },
+    {
+      "articleId": "gnews_8b96e972da58cd54",
+      "headline": "U.S. Warns American Companies of ‘Heightened’ Business Risks in China - Ag Bull Trading",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:28:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFQtYUVFOXMzOWVhdDdpM0FNMkplVmJDQ1BLZW01V2JaeGp1QnJtWFNEYnprQ3R2V0Y0UVlKZWppcEw0aTRKTEl3bjJGeGFaZDg1TUdqbGpwTDh3SHViUXNYYlljaHZ0RUV1LXgwRDVIRVJINVdoVHAtTlVQYUUwREs0Ulc5UWRfY19YTWNNa2hPMEdp?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Ag Bull Trading",
+      "headlineJa": "米国、中国における事業リスクの「高まり」について米国企業に警告 - Ag Bull Trading"
+    },
+    {
+      "articleId": "gnews_16214513f0ce9728",
+      "headline": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia - The New York Times",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:22:04+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqVjJoYnNsR0d6Q0xqdjhKRWMzY3FieTdjMWdkemxrYmdWUHBOZmZ0bzl3R3VNYmQxT0hLZ2Exc0t0a1NXLWhrNjhwTXhySHV6c25obHU1MTk4YlJzaHJMTXlQTzhwdzR1NzVKTjBTUUNWNkdRNjA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The New York Times",
+      "headlineJa": "習近平国家主席、北朝鮮のロシア寄りの姿勢を受け、金正恩委員長との関係強化を示唆 - ニューヨーク・タイムズ"
+    },
+    {
+      "articleId": "gnews_9460639f56189d26",
+      "headline": "7 years ago today, COVID-19 emerged in China: The question of its origin remains open - Deccan Herald",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:19:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTJZTHQwV0llQ21oWmNQMjV1dmZHbUVneW53ZF83ZTNCT2U4U2NuOTc0VWxsVUd3Ynd2b1Y1b2pFUEZ0dFlxM3dqTTZxb3hOSFlfa1ZTc1BEbmRnSjBONUd1Y2pfdDMzcU5HUVYzWlh6U0VwZGdvYThBTklXbkNfZFZXME9xQy1MdWpRNDZkY1d0LVlNMHB5LXRzNDZLMEpnYzJUVElGd09BQlRzcXFQMkRrNzhKZFVDMksxVlgwbnAxcUZTekJDS0hDTndNakFfVzhvYg?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "COVID-19"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Deccan Herald",
+      "headlineJa": "7年前の今日、中国でCOVID-19が発生した。その起源は未だ解明されていない。―デカン・ヘラルド"
+    },
+    {
+      "articleId": "gnews_aa7678e63874b018",
+      "headline": "Trump admin warns companies of 'heightened risks' of business endeavors tied to US rival - Fox Business",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:19:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUhwclRxNFZUUkhvLWxlbTB4cXUzc0t1dzVFUHhBUlJMOG5ETEVrTU10UjBpRW5UYW0xdTRLRF9rQXNDWG5nOEduVWhaUi1YNHpZWl9qZkl5b2oxRXFsUzQwZllVMlZNdlRxMkJvUWc5RW1sMXJnVVRqNHE4TFp4QU5xRWlwQ1ZPWURBSkRwcjRISG03M0FOOVBJZnhheUk5MlB6cmVJalFlNk9seUhmdDBXYlTSAboBQVVfeXFMUGlnODdLQkVLUFpERzYxU2FMajBFbG5GX2xod2Y4QVRZT1RGQmlEQ1JHME4xSkRLaFNfcTNLLVpiXzkwV2owbzhLLXl3aU0tdW9VcmFhbzlwanozRVpMVVk3T3FKSGRZS3gwYTJmaktnS2s0ZC12QU4yQWh5aHdkWTVOUHZXWEJNV0x4X1JseVBTancxR2xDeTdoS0NYaGszX3gzYzZCRUxiNjJNemxjdFF0UGZVbUpMYXdn?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Fox Business",
+      "headlineJa": "トランプ政権、米国のライバル国と関係のある事業活動における「リスクの高まり」について企業に警告 - Fox Business"
+    },
+    {
+      "articleId": "gnews_902134988a95edd8",
+      "headline": "Roundup: November 2026 deliveries by major automakers in China - CnEVPost",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T14:18:32+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOblp4Mm9FTTJOeVdKN05fc0Jta3djWUNvc1dJb04tM1ctblc2c2l1aS1sWWJYX2lCWHV4eXVMYUFvUmhsVVp0MzI5VGtGSkxuaGl2cHNBSEFNQnRnQkoxY282ZkVWY3RlcVpibGgxUDZCbmUtSDZPLVVHN0tiWXNxRDVwaw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CnEVPost",
+      "headlineJa": "まとめ：中国の主要自動車メーカーによる2026年11月の納車台数 - CnEVPost"
+    },
+    {
+      "articleId": "gnews_5c075232267a9a42",
+      "headline": "Jiaze New Energy and Axens partner on 100,000-tonne SAF project in China - Biofuels International Magazine",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:59:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzhfQWtjV2Y1c0VOZzgyN2R1YXVhb2xGand0XzNiVk1mWldpQWhqUUg0SUF2eDN0Q0VKemM5dmJuTndRWXZLZHExQndFWlpWRWMtWG1kNEVsb0pMbTIwemFkUWpSOXpBNEUycEZoMlBLN2c0c0pFNnpOSi1UbHpOLVY0QjhXTi0tc0g3R0E3ZVpWYmxEYnJ0bVN0SEhSOERrbFl6S05R?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Biofuels International Magazine",
+      "headlineJa": "Jiaze New EnergyとAxensが中国で10万トン規模のSAFプロジェクトで提携 - Biofuels International Magazine"
+    },
+    {
+      "articleId": "gnews_f3220ccab13c868d",
+      "headline": "Global carmakers accelerate vehicle launches in China - Semafor",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:52:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmlTT3VHcS1ZRHF1Y3NIZGp3eHYwNHZMb3FFWUNmNmZ4REpWS1pjSkJfaFU4SUtIeTVmOWFra3g0aHltUlhMVldrTjBDVnl2WDd4Mkx2NGxfVDE2Vm9iRTFYQ0liU2NfdEs5Q203ZC1pMzllUk56VWprb2NMS2dWaVRYZkJjYVFxTGJnZmVMaGlFYzM2emZDaEhBemc?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Semafor",
+      "headlineJa": "世界の自動車メーカーが中国での車両投入を加速 - セマフォー"
+    },
+    {
+      "articleId": "gnews_a6b2b90154f3ad3b",
+      "headline": "Beyond mainstream: How indie beauty brands in China appeal to individualistic consumers – Copy - Daxue Consulting",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:46:28+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNamdDeU1ENUtRRHYtZ2VJLWNyVXZWd3Q1ckNRNWpBQnZGVGxOMWRTcmFwaE1rTHpfQkZqdHNPMTJCRlBXemlwWDFRNGVtd0I2YlM5X3JPZElETEpOajQ4aGlXaHF0c0h4TzZHalAzZzJJV1VyMTY3cTJTQUQ0dW9reXdfSzhoQmx0M0d5Y3ZYTGdBQ3h6dVJ0VEZ2UkVkQm5sNnNaVDhFeGtMWVRnM2F4d3RPNzF2X09kOE94Uw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "MERS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Daxue Consulting",
+      "headlineJa": "主流を超えて：中国のインディーズ系美容ブランドはいかにして個性的な消費者にアピールするのか – コピー - Daxue Consulting"
+    },
+    {
+      "articleId": "gnews_630df33029668909",
+      "headline": "North Korea’s Kim Jong Un Arrives in China for First State Visit - TODAY.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:20:16+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3ZzNDNVLXJJRGhmQXpQR2RuRkQ4S2NXWTBQWFpaYzg5RzVib2NoZjNLZ0Q0VGlULTRVVGRKZnJ2eFdxQlRCQjB5M0FZTjlYQXFRVGhIMDdpekVDeHNrVHpsWDc4c0dSVWJEOXlUeDVLNzVSSDcyblF1RUVublZRc2FGcjluYWY3ODNYZzlNbElsYzRQODRYcnNIMXBiTXJCX0Rn?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TODAY.com",
+      "headlineJa": "北朝鮮の金正恩氏が初の国賓訪問のため中国に到着 - TODAY.com"
+    },
+    {
+      "articleId": "gnews_deb3bff75250c8c4",
+      "headline": "Drones cut orange harvest transport costs by almost 30% in China - FreshPlaza",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:15:20+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbF92dUNncXVWR2Npb3dQRVpJaTRiNVFxNG5JNjlSb3dzYjd2d2dEMHMzaklzaTlqU3BVYllvZ1I0Q3hBaURNMGxQdk1oTDhieEViUm9MN3g1S3lMNGRqU3ZCdkJjUFg1V1ZjVW9Lc0pHZ19wd2dJTTBWejJ4UHplSnB1REhtOHhuTWt3b3FuWTFidG4zQkkxRElLVEk3cm13ZHhKRzQ5RUxWb2pnajNDdi1YWUNUUHhrakdNTzhn?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "FreshPlaza",
+      "headlineJa": "中国でドローンがオレンジの収穫輸送コストを約30％削減 - FreshPlaza"
+    },
+    {
+      "articleId": "gnews_d602e4c5b868bc96",
+      "headline": "China’s Xi hosts North Korea’s Kim for talks in first state visit - Al Jazeera",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:11:28+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Al Jazeera",
+      "headlineJa": "中国の習国家主席、北朝鮮の金正恩委員長と初の国賓訪問で会談 - アルジャジーラ"
+    },
+    {
+      "articleId": "gnews_afa891e573804240",
+      "headline": "China's HIV/AIDS prevention and treatment progress highlighted at public awareness event in Beijing - China Daily",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:01:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZS1VNm1PeFBsV29ZenRXNGVDS3Q0U2s4NGlMOEdtb3ljcXhEbGE3eFpMTVZvMy1laGdXS3NBUnpEU3NsN2txdXhDd3ZINWdMOXBmN2lxanJJcEJFWjhkRDVINXNramJuYlMxNzZIUHZLeDdINjIyX0FjVF9Bdw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "China Daily",
+      "headlineJa": "北京で開催された啓発イベントで、中国のHIV/AIDS予防・治療の進展が強調される - チャイナ・デイリー"
+    },
+    {
+      "articleId": "gnews_f983ab8a508b037f",
+      "headline": "China's Xi Jinping vows 'firm support' to Kim Jong Un on first day of North Korean leader's state visit - BBC",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:57:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tVG1lbVY1UGF5MC1xeVV5QmpVdFdLR1g5UVh0SHFaNDdwc25NMTBnUXk5d2pjQ3RwalYxdFNqSld4TTlBVzRGX3VMS2V1TkdRYnU0c01YRG94QzA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BBC",
+      "headlineJa": "中国の習近平国家主席、北朝鮮の金正恩委員長の国賓訪問初日に「揺るぎない支持」を表明 - BBC"
+    },
+    {
+      "articleId": "gnews_ac890c1cbc3bc56e",
+      "headline": "Kim Jong Un arrives in China for state visit - Al Jazeera",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:54:38+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWxkM0VYXy13eENDSHlXTTRqbkFNbGlZYVBvS2hHaXVsaGl5RFhNUnRsV08xQmpmMWtCcm1ObjJobnk4LVh4R3c4cGFBVDd0cF9vZVBzWEROcC1kMEI3bElac0FROGFOQ0pUV1d6R2w5TVJkNkJKRjhiQW1RbTJ0c1ZUdHAzUHlfVmFUakpJWXhXTkhOZEFMeXUtc9IBoAFBVV95cUxNYTBiVWZOM3U5Rllyb293LWZYWGk4M1RRUXF2TWl3Y2toZ0tnT0Fsem1jZFRhcnJ2VGdzRTcwM0ZvamFmTUxnWjIySEswSkFXdDV0Ul9EU3llaW5zd2UwdlVCd09ZN0dmcHhuWHpOZDRPUF9PSGk3VTA5YjdaNzV0ajMtYVVZN19lckF6dHpCbHQwbGE5V0k1bk5LM3BKSTcx?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Al Jazeera",
+      "headlineJa": "金正恩氏が国賓訪問のため中国に到着 - アルジャジーラ"
+    },
+    {
+      "articleId": "gnews_0409b7b1cb3ce0ed",
+      "headline": "China's rise in clinical trials is gathering pace - pharmaphorum",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:49:18+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSaTZ3Nm00T09PZWRlaFhwN09CVzBXNUpocVRvdmh0aTlxalVZU2Q2NWdMTENkNjN3c3Qxa2p5UGlwcURnT0l3WnRzaHJ5ZGg0aWhaUTU3aHhsc3cxSHRQN1NLTXAwZVVlRkx2TE1JZ1VJUkxBMDdxVzd4M3k?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "pharmaphorum",
+      "headlineJa": "中国における臨床試験の台頭が加速している - ファーマフォーラム"
+    },
+    {
+      "articleId": "gnews_f16019004de140a4",
+      "headline": "What's at stake in China-N.Korea summit - NHKニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:46:39+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pM0JQYXlEb0JOTFpqWkFnYzFfdlo5N3NmRGlkWkdHRk5obFRLZ0h0RXFHV05oOVFrNnhPbnAzbDFMakVWcWc3VHA2ZzhrcWx2bWluUGd6MlV6U3BwTW1wOHRDRlhkeWMxUFRIcTJR?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NHKニュース",
+      "headlineJa": "中朝首脳会談の争点 - NHKニュース"
+    },
+    {
+      "articleId": "gnews_a958a6c6f2e9ff04",
+      "headline": "吉林省暨长春市举办2026年“世界艾滋病日”主题宣传活动凝聚多方合力共筑防艾屏障-中国吉林网 - 第一新闻",
+      "headlineTranslated": "Jilin Province and Changchun City held a themed publicity event for the 2026 World AIDS Day, uniting various parties to build a barrier against AIDS - China Jilin Net - First News",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:36:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vVHdIT0MzOHJNa0k4ZEFPVEp0SFNiSThhelBSRDBfUk53OFJHS1pNMnhmbTZaMlhzdlNlRHgzMzEyazdQWlpFeXh6YzlsR1Z3bG92UDdxeVVmWlVERVBLWjEtdUhBUQ?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "吉林省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "第一新闻",
+      "headlineJa": "吉林省と長春市は、2026年世界エイズデーを記念したテーマ別広報イベントを開催し、各方面が協力してエイズ対策の壁を築こうとしている - 中国吉林網 - 第一報"
+    },
+    {
+      "articleId": "gnews_2d9774387fe0fa59",
+      "headline": "Can Australians stay in China longer than 30 days without a visa? Usually not on one entry - Nacionale",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T12:02:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUJfdE5kV1FBSkxBYjk1ZVYzMThKVV9TV18tbkZWU195V29EOF92QzJrRVZYc0ZEWVlvOFVOSUwzU09MQWZVZ1B2RWdMUHYtLU1TeVpqS0xUeThlMW8yeUJuVEtmU0FySTQwb2VBaWowR0w0d0tEWG1LZjM4U3pBeGxYWGVSLTVCQkV0NUVtZzdFNzlLWGIyY19rTlBFeGhpNlh3MXhZWWtRWmwtcXFPY3Z6RUt2SFE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Nacionale",
+      "headlineJa": "オーストラリア人はビザなしで中国に30日以上滞在できますか？通常は1回の入国ではできません - Nacionale"
+    },
+    {
+      "articleId": "gnews_ef110865c79755b2",
+      "headline": "North Korea’s Kim Jong Un arrives in China on his first state visit - NBC News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T11:48:02+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXBlSU1FRmZRUl9VdkR5MTlXdGU2SHQtMVY5OVVtUzBkSmw2dEFCOUk3cWdvMU9uU3dWNXV4RU1pVjNRY04xc01mNXFNS2s1eDVoTWtHWGRfNVBTcXpEZ254eW5heWczYkZLNmk4cjV4RmtDWEM5b2twcDRPT2NfODVXT3djeGQxVmU3UkpNM2hqcDNrblNycXBKcmM2UEo0ZU1sdk41aw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NBC News",
+      "headlineJa": "北朝鮮の金正恩氏が初の国賓訪問で中国に到着 - NBCニュース"
+    },
+    {
+      "articleId": "gnews_c58e7f9cfad6e5df",
+      "headline": "Peng Liyuan: Chinese government attaches great importance to AIDS prevention and treatment - 联合早报",
+      "headlineTranslated": "Peng Liyuan: The Chinese government attaches great importance to AIDS prevention and treatment - Lianhe Zaobao",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T11:27:56+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV293ekpZa09Fd3RrUERSdm1IOVBXSXE0NktEU3NzMzRNS25vX3NXTFc4S0kyckZjYktFYk9PZE93SHhUaUZmYW5RSnNTS3VQbTExbWlmQy1oMmI2Z3VBc2RzZG5rM2hWRGNwUFZMdEF5Q1VfcTlPR0JKZEFkcWphTUVfOXJVRzFZRW5vR0FVOUdQUjYwWHZObk4zbVdrUjZoc1hDenA5OVV5RDM5cV9VTkZKRDUzdjRDcDNURHlIZFNyR0Fp?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "联合早报",
+      "headlineJa": "彭麗媛：中国政府はエイズの予防と治療を非常に重視している - 聯合早報"
+    },
+    {
+      "articleId": "gnews_387952c2c3afed32",
+      "headline": "Kim Jong Un in China for Talks with Xi Jinping after Arriving by Armoured Train - albania daily news",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T11:03:34+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3VXdmVaUUs2dlJmU29FcVpfekhicE9JWW13Tk9KZEIwTzNBY3dIMlF4QlBzTEFxRHpaOV9TOE5rVVo3QlUtTGlrZTFNVjRudDIxUWdBWlUtYlRqQWlNSEExNkxDY3FiOTk5UDgxWm9CWFdUeTRIS3FrUVFqb0hVaC1pN3VNVTBaNzk5TU9FZFh1MWpnczFLT1FOLS11U0o1ZmZTNU92RWxSSVkzZVM3a0s1N2w?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "albania daily news",
+      "headlineJa": "金正恩氏、装甲列車で到着後、習近平国家主席との会談のため中国入り - アルバニア・デイリー・ニュース"
+    },
+    {
+      "articleId": "gnews_760115ec4f07712d",
+      "headline": "Breaking News | Inaticabtagene Autoleucel (Ina-cel) Approved in China for Pediatric Relapsed or Refractory B-Cell Acute Lymphoblastic Leukemia, Achieving Full Coverage Across Three Major Hematological Malignancies - Macau Business",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T10:50:34+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPbmpJVW12VnIzdGpSNlMxVUpjeEFUZDd5UDBuWXRWRUVhNlBwV0k5WXJ5RGFBZG5QVG9IdXg4cEJZUXIyeXhkR1Bkdk9zczZUdnZ3X0Y0Nko3bVNiYzhLOW1pQ2w1dzlweHRvN0hNcXFNUnBlVHh0QlhVNDNobnRtYXkwNU02MTdadkwxSVVRQmdKZjFXcXE3NktkaGhfYmx3ZlBNd29pQXdLLVNERXZHcXV0R09GbWJVXzg3M3VFRWZDaVhwQ2hBZmFGVkE5a2lqaTJ6X1laaS10enNybjZUNFVfQXdpbklPSU1JSU1vQ3VQTm4za3VGaDNlem40cG9QaWJIaTRodlhMa1NyTm54M1k0M1YwZnZLMi0xWjZhZ1dPYXJqVTdhcW8yVzJFRVJwaENfWm11ZDZkR0dZbks0QUt1VWc?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "澳门特别行政区"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Macau Business",
+      "headlineJa": "速報｜イナチカブタゲン・オートロイセル（Ina-cel）が中国で小児再発性または難治性B細胞急性リンパ性白血病の治療薬として承認され、3つの主要な血液悪性腫瘍を網羅的にカバー - マカオビジネス"
+    },
+    {
+      "articleId": "gnews_7c22d343c80a13f4",
+      "headline": "Merlin strikes licensing deal with ByteDance’s Soda Music in China, two years after TikTok let its Merlin agreement expire - Music Business Worldwide",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T10:32:30+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaG5Sb2lxNnJVelJYdVE1cWNHZWVVLW5XZUlUY3JGeHpNR3JkcXRwMmMxUGk5aFpvY01ETTI5YU1aeHFnMFB3OFdibHA1QmhQTG50QVdGWDc3LXFGcmFna09acGplTXVET0VTZ0tieFVOQUZRWnNpTngtLXNHQ3hrd1BWM3BucWtvelBRTk1Lck1fbFJkbkdpN05Bc0Q5TkhSZGpaVWhFOVFLNW1oVVhXWWNFZEMyajEwVTM3UHRoS1hEUi1ZM1Z3c3JCYlBYcWNjTHdyVEc4d0toSmFULW15YWpSUURKZ0F0bFFWN0d0cFdSdw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Music Business Worldwide",
+      "headlineJa": "Merlinが中国のByteDance傘下のSoda Musicとライセンス契約を締結、TikTokがMerlinとの契約を失効させてから2年後 - Music Business Worldwide"
+    },
+    {
+      "articleId": "gnews_fc6e839538d47ef0",
+      "headline": "山西运城开展世界艾滋病日主题宣传进校园活动 - https://www.zhshbao.com/",
+      "headlineTranslated": "Yuncheng, Shanxi Province, launched a World AIDS Day themed awareness campaign in schools - https://www.zhshbao.com/",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T10:31:36+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HSFd6TnEwdU0yWmw4NjBoSC1KZkw4VnNrSkt3U29JeFpnRmZxZmlNUUVIbXVnMlBWdk5IaXhDYmZqdlpkODAtOVoxM0cwRzh5SVgtclo0eUgwSk5aSGc?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "山西省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "https://www.zhshbao.com/",
+      "headlineJa": "山西省運城市は、世界エイズデーをテーマにした啓発キャンペーンを学校で開始しました - https://www.zhshbao.com/"
+    },
+    {
+      "articleId": "gnews_06d24ba64dfa3876",
+      "headline": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal - WSJ",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T10:25:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjNzTzlWV25QcGRHdVFYc3FVX2p1bG9yb2dPRzZpbmFTSFpEaEJkZk5Nd1ZTZVdfcnBab1RIb182c1JpT3c0eXNFbFlHMHM5V1dSTEE5TjBuVUl6NnJxVms4Y1VKaFh3UWlWNGVHbDJXdEhIM2trV1hjYkZwYWk4ZHJnQWVUbFpncTFwQnhZTU9MYlVhc2w4YkFUUFFpQ014WTBMZmhfUER6WHM?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "WSJ",
+      "headlineJa": "ヴェオリア、中国のN-Techの株式過半数を2億1800万ドルで取得 - ウォール・ストリート・ジャーナル"
+    },
+    {
+      "articleId": "gnews_b4fcdb32a99ca3e8",
+      "headline": "US State Department Issues Advisory for American Businesses in China - The Diplomatic Insight",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T10:23:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFVEOXNEV2Q0Ykc5VjkxVnRVMXlmUndjSE1OOFV6ellyNGFIX3diMFl3eHM3MnY1M1cyWUlsZ1hER2M5YkR1N2JNSzV5RkFOU2tLUTgxc0s2Ny00VUthU0hQN3B2Q1UwUnRLTkFrV19mTGFzZFpVYUM0WTlnU3NaX1pnOFZNckRhRXc?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Diplomatic Insight",
+      "headlineJa": "米国務省、中国に進出する米国企業向けに勧告を発表 - ザ・ディプロマティック・インサイト"
+    },
+    {
+      "articleId": "gnews_5ce8eaa9fb341d4c",
+      "headline": "Gigabyte Traces Nvidia AI Server to Malaysia After Reported Discovery in China - TechRepublic",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T09:51:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnpXVko5ekFfUFJQSm9tQXc1Y3l6Q2ZSWEJxVjQ0c1dvdmd5YWY2aGxGQzZTVnhGTHpscjJ2eFU2eUVLSWNoeTNreDZyb1V5b2NFQXVTNXhNYlE1S1QwQmF3dkp0Rzh3a0dPRFQ4eU1EbFpITUd0WmYxZUlJWkhVXzh0dFU5Rno3VFE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TechRepublic",
+      "headlineJa": "ギガバイト社、中国での発見報道を受け、Nvidia AIサーバーの所在をマレーシアに突き止める - TechRepublic"
+    },
+    {
+      "articleId": "gnews_2708278b6415f998",
+      "headline": "US warns of 'heightened risks' of doing business in China | NHK WORLD-JAPAN News - NHKニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T09:08:28+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nYzd1MUcwdExNRUhGOERpNmhIdzNlMGlnanoxZ2lkN2dtcjBJMnRuX3NHYm1oUWlGS1RIYkV4akVJeEZZNXBVUExsM1FnbW1ER0ZXTU9TLWxhS0VGdV9FN2Z6MA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NHKニュース",
+      "headlineJa": "米国、中国でのビジネスの「リスク増大」を警告 | NHK WORLD-JAPAN ニュース - NHKニュース"
+    },
+    {
+      "articleId": "gnews_fc20fcd66fc86507",
+      "headline": "Metso expands Pumps business with two major acquisitions in China - International Mining",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:59:55+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkxGVnliSFI0akl0dkJsSTRmc1d6UzFwRWhTNXh0eV80cGpmaGpqekZ2cUhqOVZuVFlySWE4UVN3RTJqa1NVYTcxQWNXY0h5TkVQcnVhQkpacFQ5X244U04wMzB0Wlp6b0QxNnV3bkVVZDRiNWxhMnFEZUZaV2VITy1HZmRxR2lGem5wZFZITS1sVlNkOUNfNHpTVDBjTktx?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "International Mining",
+      "headlineJa": "メッツォ社、中国で2件の大型買収によりポンプ事業を拡大 - 国際鉱業誌"
+    },
+    {
+      "articleId": "gnews_f127494a4a500458",
+      "headline": "China's president welcomes North Korea's Kim in Beijing - RTE.ie",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:51:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hOVdEQ3RXU2hUS2IxdFZiRjIxZy1kak9EZHBNdC1VRi11WnA0UnJZQTN0cmJ6QVN1LVpDcVdVbGQ5TUR2bGs5ZWJ1M1VweEpTSi1zS0FnaGJ3c25sRGtFeXo2YjU5ZEdvOHlEQkFwdFNLREw0?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "RTE.ie",
+      "headlineJa": "中国の国家主席が北京で北朝鮮の金正恩委員長を歓迎 - RTE.ie"
+    },
+    {
+      "articleId": "gnews_1975276a73c0f3e1",
+      "headline": "Kim Jong Un arrives in Beijing for first state visit to China - upi",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:49:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMDBLVkRJNWdMbVNtWjBnNUtaLUtVR2dWR3Z4YVVNSEdPMEFOVXFDa05jYVpRd2RmZ0o2TnhadURDaGY4YkJ0bUtEQjc1YkRXcnlfZnVGcWY3TzFITU5BQ1Uzc0hjN0xMakUweWR3MTcwVHRWaGJYOW95WERjd3dERVBTVWtSNTU4TDFVS0JWQlp1N2FJajVMdC1YWDdGZlFtZGw2RTVwQng0cEVsRmlpZVM1WnlodVVaTFHSAb8BQVVfeXFMT1oxREJ1ZHVqdWJmR0F0VVc3ZlBjWlRGTmgtbkc2Qkt1RUduTkZjaVNTYTlmSmNZdnFQVG1tbVphb1pMQi1Xb3RGUVFVZHMxU2twWDdxWmpxWHNOWnBMUXJ6VEF0a29VUHlQUnVzRGlQU0VzakUyT252UDBJZFVXOTI4TkVvNlJoZk5ZekVLX2xfZHB2U1Q3T3lMa2VremlVVklDMmY4VEFmbVNhS3cyM2xKTWlBaUdlbUw1Mkh5ZlU?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "upi",
+      "headlineJa": "金正恩氏が初の中国公式訪問のため北京に到着 - UPI通信"
+    },
+    {
+      "articleId": "gnews_383a39728b05c020",
+      "headline": "Meet Lao Ma, an unassuming master of social harmony in China's Chongqing - China Daily",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:49:04+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCQ3Jtek15RDUzTW16ZFNTeGl0MXgzVGNORlJKYTRuM1VJenY1UWVkYU1tMEgxMGFNaWo4MDM2SDNtR096M1lUNjl4dU5lT3g2ZXdUbHNneGtaZGxRSzZxYmM3THJIY2hYM19oNTMzMEgtQWVhQ3BUMjRRQllGZw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "重庆市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "China Daily",
+      "headlineJa": "中国重慶で社会調和の達人としてひっそりと活躍する老馬氏をご紹介します - チャイナ・デイリー"
+    },
+    {
+      "articleId": "gnews_f1804beadee4f892",
+      "headline": "多地药店开卖新冠口服药，长春呢？-中国吉林网 - 第一新闻",
+      "headlineTranslated": "Pharmacies in many places have started selling oral medications for COVID-19. What about Changchun? - China Jilin Net - First News",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:47:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eVJRTlZvTHBsak1mUUNfbWgxU0VCR19qWU4yTGlyak55NWFCTjctWG1fQk1ybGZ0YUhaWWlYTFZJM1RPeEZBN3ljSDU0NS03YzNqa0hhOGtzVGNpZ05V?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "COVID-19"
+      ],
+      "locations": [],
+      "states": [
+        "吉林省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "第一新闻",
+      "headlineJa": "多くの地域の薬局で新型コロナウイルス感染症の経口薬の販売が始まっている。長春はどうだろうか？ - 中国吉林網 - ファーストニュース"
+    },
+    {
+      "articleId": "gnews_62c90a4b507f01ef",
+      "headline": "AHRI and China CDC Forge Strategic Partnership to Advance Vaccine Development and Diagnostic Technologies - ethiopiatoday.net",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:28:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ25kMnpUaXVyR0ZGcEtBWFpmRnVxLXYtU3BKX01kcll0WjVGd2R1RjBsNzNKdWlxdFhibW5CQ3ZTOTdHWDFFLUtMemE4VkMxRTNIWkJjTUtWM2ZIam1RLWRHaUtQTVhkV01vdzV4c211VTRhckJrSXBxbFR5dEhnaG54anBfTHlUV0ZXRnpsbVNlZ0o4eHlqcUVVQmZmTFkwMmZ1a2VfRVlwUy1oRVV1NHdRcVlMTVRZd1N1SFVkTGVKdjNxNGwtd3RYbE0?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ethiopiatoday.net",
+      "headlineJa": "AHRIと中国CDCがワクチン開発と診断技術の推進に向けた戦略的パートナーシップを締結 - ethiopiatoday.net"
+    },
+    {
+      "articleId": "gnews_ad22a424319e6d15",
+      "headline": "Washington warns US businesses of rising legal risks in China - سانا",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:27:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oWHN5MExlanFCaEJhbnY2QVhkYnNQcGJGUVpYS1E2VTRYa2drYmJsMG9FSXpTRkVrWTlYbTR2VnYtcHZORmtlbmlFLUdwczJ3cnBB?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "سانا",
+      "headlineJa": "ワシントン、中国における法的リスクの高まりについて米国企業に警告 - سانا"
+    },
+    {
+      "articleId": "gnews_23909ae533a214ad",
+      "headline": "PCG Power, Thai Banpu to set up solar-storage JV in China - Renewables Now",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:17:46+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcm5RMUZObUk1VVNmMUFocGk3S2Fhbk9DamFGS1l3YkZvY3ZkRk1tZ2pwQm12Y20yRVB5MWlXTm5WdnpMdGlDZjFoRFVmS3JGUVBxcGhXelZCNVktWm1RSldDSWpLZEUxSnFMSUFIa0wzSGRVSDZQaERrV2l3UjRBbUtIQTNKcGpZT2hPc2ZoX2ZsdDV0ZTZfclZVVTY?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Renewables Now",
+      "headlineJa": "PCG PowerとThai Banpuが中国で太陽光発電・蓄電合弁会社を設立へ - Renewables Now"
+    },
+    {
+      "articleId": "gnews_a5d2898fabee7141",
+      "headline": "Chinese state media says North Korean leader Kim Jong Un arrived in Beijing for his first state visit to China - ABC News - Breaking News, Latest News and Videos",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:07:29+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWJXeGNmRW9mbkVSTVdYcTJyNnNNTTdfSHJxVUtaMzNQbEhaWFlCcDNCVVN4RElFY252eWVkc3VKRGppRDlIMFlQS3ZEaEE2dHFJS09OSGNOTHR6VGZWZkhySDA5bVhBZkE2Z0NTeHNpZ18zYks4VmpMNllVc0FCeGZBSEZ4c0N1eDR6TW5pMHR1akZ5a2fSAZsBQVVfeXFMUG54cHdaVWh3Y3RmMkFOSVNwZlNVTk9mZkpUVXFVNTUzUGR0a3NtUGpxVEUwMGFleE5iMFRBMnpua3VLN2lSNmQtMzYxRmdZY2pCOFUwd091QWhhbThNN29mQTlZSjZ5RzMzUkpuTWl4UDdIdXdCczBJaEhjYWFUOG5sWWVVMzQ3aTRLYmZZQy10ZDRObWVKQVVlZFU?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ABC News - Breaking News, Latest News and Videos",
+      "headlineJa": "中国国営メディアによると、北朝鮮の金正恩委員長が初の中国公式訪問のため北京に到着したとのこと - ABCニュース - 速報、最新ニュース、動画"
+    },
+    {
+      "articleId": "gnews_90782e565efb691d",
+      "headline": "Metso To Expand Its Pumps Business With Two Acquisitions In China - TradingView",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:05:08+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV18yUzBqcFJfY3VKb2RJejlBQ2ZhQldLRFktWXE2c0wzaEVjSGllWnZrSEJld1BHV1hvbFJUMWxvS1Z3eEYwYnplNGZuTzNhNmdjaVhPOTR4ai1RZENUSkVINTVfdXJDNWUyZ2dlblV5bk02aFNjVjBLaUhPN0tmVXBHTkh5akd1NmZLSDNkV3c1Z2p2Vk5iUkpBMnJDS1VEUDZQdERCcTU5M09vbmV4TVJDdjM3Z1draF9lbEJoM25XYXkwUHo2SUkxWUxHaUds?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TradingView",
+      "headlineJa": "メッツォ、中国で2件の買収によりポンプ事業を拡大へ - TradingView"
+    },
+    {
+      "articleId": "gnews_1192f4de8d784d22",
+      "headline": "吕梁市疾控中心举办全市传染病防治监督执法能力提升专项培训班 - Sohu",
+      "headlineTranslated": "Lüliang Municipal Center for Disease Control and Prevention held a special training course to improve the city's infectious disease prevention and control supervision and law enforcement capabilities - Sohu",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:00:09+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd180amFZUTV2WDBTWE44dGxyam83cmRKR3VqemprLXhvNENpal9HYUdkMEVFTXd5Q1lxTWx3N1BPLTBoSjZxUDN2czQwd1JhSlRCSlN5S1hBN09aclJfNGlTQlJ3eld4X1FBVHVidXNEcHFBRS1Ka2ZDQUVvZG92Q28xZmN6SDFS?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sohu",
+      "headlineJa": "呂梁市疾病予防管理センターは、市内の感染症予防管理監督および法執行能力を向上させるための特別研修コースを開催した。- Sohu"
+    },
+    {
+      "articleId": "gnews_b26a7cc545420abf",
+      "headline": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress - Fortune",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:59:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekIzWXNjbjBKdjF4LXBpei1TVTVodXl4eFpvdHdaOTdCOUZKbFZYT1BDbHhYLUxqQzcxNDZ0MzRSeFdKQTg4N1c5YVJYdmlLeXJFbVpoWjlXZGFHZ0toNUgxUXVlbGViNGQ2MzNJR1A2U0Z6VkdGSmxEUUxnTEthOVpTeFJXSlpOdkE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Fortune",
+      "headlineJa": "Nvidiaの2500万ドルの舞踏会招待と中国でのチップ開発：ジェンセン・フアンCEOは議会で2日間の尋問に直面 - Fortune"
+    },
+    {
+      "articleId": "gnews_19126e3e318011db",
+      "headline": "Trump administration issues warning about dangers of doing business in China - The Washington Post",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:53:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Washington Post",
+      "headlineJa": "トランプ政権、中国でのビジネスにおける危険性について警告を発する - ワシントン・ポスト"
+    },
+    {
+      "articleId": "gnews_e2dee28266b356f6",
+      "headline": "People with HIV/AIDS are obliged to inform spouse their status, or medical agencies will do: Chinese localities' new rules - Global Times",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:32:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zdDUyRlF1bXNyMmNkU2JxYTN5a01abEZUVDhWZ0F3WHlKZEJkRnNoN3loTVZKeVpsRE1ESFg0dGJZaDJ6X1N4N1NJek5EeHRJNFJqQWhZLWlmd0NNaV9kY1VB?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Global Times",
+      "headlineJa": "HIV/AIDS感染者は配偶者に感染状況を知らせる義務があり、さもなければ医療機関が知らせる：中国の地方自治体による新規則 - グローバル・タイムズ"
+    },
+    {
+      "articleId": "gnews_a4d0759e49395f11",
+      "headline": "病例报告下降21.3%，南京艾滋病疫情持续控制在低流行水平 - Sohu",
+      "headlineTranslated": "Case reports decreased by 21.3%, and the HIV/AIDS epidemic in Nanjing remains under control at a low prevalence level - Sohu",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:21:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX3lMNW05RldBNnFWLV9VSjNUcXBQZGdiUGVvY1FEM0oxak5yQlhuM1NuSnAwNHhpWE5aY2RGdjFldHk4VUw3b1lEakZ1YWt6T09aa2FjNmxlcnAxM01MUHRfOXRsSzFXTkFvcWljTmRzcFhKajBIbWZRNjdKU3dnS09LLXNDbFB3bGs0Uw?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "江苏省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sohu",
+      "headlineJa": "症例報告数は21.3%減少し、南京におけるHIV/AIDSの流行は低い罹患率レベルで抑制されたままとなっている - Sohu"
+    },
+    {
+      "articleId": "gnews_3c032509e8c12cc3",
+      "headline": "Train believed to be carrying Kim Jong Un arrives in China - Sky News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:10:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUNwREdDMlJDd3VtQldXcmllRGdPYnBoSlRWTm1LU3hPWEthTHphUGlQN056ZnJTOHc2WE9Ma2drZ09yQkE3UVBEOU5qcERnZTlldHl6WW1NTU5USmFTRjAxWC1WV1hNQ2hJVldHWEtGWFBwR2gyQWJhZnI3cXZEWk1OemNkVXlkUUJJb1FlVWt0UlplR1p0QzdEZnE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sky News",
+      "headlineJa": "金正恩氏を乗せたとみられる列車が中国に到着 - スカイニュース"
+    },
+    {
+      "articleId": "gnews_6b4d861eb597a573",
+      "headline": "流感检测阳性率27.8%，年轻人“中招”或得暴发性心肌炎 - 中国新闻周刊",
+      "headlineTranslated": "Flu test positivity rate 27.8%, young people infected may develop fulminant myocarditis - China News Weekly",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T07:05:39+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZUlRR3NwSVQyOXlSMW51UzJPY3U0TE5UcHU2S0J5LTFVVDltUGtCVzlhS25kOS1kcnBzZG41LTRTUm5LOUJSVUpKSENpLTlRUnJaUWZxSzFPazBNcXc?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "中国新闻周刊",
+      "headlineJa": "インフルエンザ検査の陽性率は27.8％、感染した若年者は劇症型心筋炎を発症する可能性あり - 中国新聞週刊"
+    },
+    {
+      "articleId": "gnews_14f696be52395cd3",
+      "headline": "Watch Washington Warns of Growing Business Risks in China - Bloomberg",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T06:54:56+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzRuTTNha3N2MEJYVzl1TW9UWkRvWTdZWElWNUJsTDc0ZzcwS1ZQYTdUUEQ5ZVByeGZwVFZMQlNVMmZmRWZ0UTdiTEpuV1JFSjNVQjJIal9GWG5PNVlBZ2JRQjgyZHVxYkswRWlSVWhfeVhCaGx3RWpqTm0tMWpSUFM4bnJCZw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bloomberg",
+      "headlineJa": "ワシントンが中国におけるビジネスリスクの高まりについて警告 - ブルームバーグ"
+    },
+    {
+      "articleId": "gnews_ecf1d36a06b4193e",
+      "headline": "North Korean leader Kim makes first state visit to China after 15 years in power - Reuters",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T06:52:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9ZYWlzamM4anBRaUs4eU5KZ2NCbmJRemFMaWlsM3VZeEZoMC1aOEFlRDIySTBaTnlVU2RDSkxVUHJ5WWp2ZTc3Und0QWczaGJwVjZpaW1nck1tSGhGUGxQZmpHck5EZ3pNcUxHTHdRQXJrazE1ZTkyUHQyaWRCZU5RQlJUeEFVc2FsT0J4RFlydkpjMzhWVG9Ud3ptX0pxdkRKclNkOFNGb1lIN2FLa3RlcGxLSThwNm1KaDM0Yw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Reuters",
+      "headlineJa": "北朝鮮の金正恩総書記、15年の権力掌握を経て初の中国公式訪問 - ロイター"
+    },
+    {
+      "articleId": "gnews_bf320ec5b59f062c",
+      "headline": "Kim Jong-un holds talks with Xi Jinping during first state visit to China - The Guardian",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T06:46:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzhDWFpQYmUxN3dydkFDQUpPRDQ5aTFyS3ZUV2pjU3ZDcVg4ZmJxcFUzcC1jczlmazdYQ0o3ck4wR2RkelJDZkJ3UFhpNm9oaDRCNGwtS2tyeFZMNkNjWkxoTmt5YUZOY1UtYmswUFdweEp0SGhsMllMLXpIeHVJdkJrbVY1LThFM1NxX1M4eVV5Q05OMUx4ME43dV9sajM4R2NjQnFmbWc2b3I0TUg0MFZCdGhjQjgzVVJlZ3NpMTRFMk0?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Guardian",
+      "headlineJa": "金正恩氏、初の中国公式訪問で習近平国家主席と会談 - ガーディアン紙"
+    },
+    {
+      "articleId": "gnews_82f6ddf64ca88abd",
+      "headline": "Rising snow leopard sightings reflect ecological recovery in China's Qilian Mountains - Global Times",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T06:10:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DY2UwWjhqM3YzY2hPMWNLZnpaWkRGVG05ODlVbmY3d0FQXzRpOVp1aXUwWGdtaXNySnEyZGFleHplaGtUOTRCTXNmQ29NQjNCdV9jeHBHSWFSN3JzbVA0b0tB?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Global Times",
+      "headlineJa": "中国の祁連山脈でユキヒョウの目撃情報が増加していることは、生態系の回復を反映している ― グローバル・タイムズ"
+    },
+    {
+      "articleId": "gnews_9574332759c5b8ba",
+      "headline": "First global Freelander 8 SUV rolled off the production line in China - CarNewsChina.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T05:35:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjBwLXFKR1E0TXRqaWRYZnNqbkZYNnlHTnNodzQwRGFyQU0wMnNramVaSi1PaHhvaGZJbEJodHo2OEtmQjRhWGVMNV91S05vNkNmOTZCNWREdEJhZDNFbm1MdzVCRDFQaVZZaXZ0VGlMVFliaEgzbUxJVGdjdjlydFdoRFFvUUlfeHlBb2VhdzMwbzMzRF9WQm54RndfMDV2SF9ycnNaZGthUQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CarNewsChina.com",
+      "headlineJa": "初のグローバルモデルとなるフリーランダー8 SUVが中国の生産ラインから出荷される - CarNewsChina.com"
+    },
+    {
+      "articleId": "gnews_389656fe549fc242",
+      "headline": "North Korea's Kim Jong Un in China for state visit with Xi - AFP.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T05:06:33+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wNExZN0dxeklicWhPN2VuUzVkbXhqWVA4UFRxVVdsYkVFZlFoUlh1bmZpVnRrUlZXeElENEs3TUxRVWo5RVVuaGZzRFZzRERNaWRUN2oxR1llR1daRXlmUnlwLUhSbDA5SFZTLS1oUkNNbE5BRDNB?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "AFP.com",
+      "headlineJa": "北朝鮮の金正恩委員長、習国家主席との公式訪問のため中国を訪問 - AFP.com"
+    },
+    {
+      "articleId": "gnews_7512c12709ce1904",
+      "headline": "China calls for the elimination of stigma against people with HIV. - Vietnam.vn",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T05:02:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1lBSHVxbUVUS0trXzVTMGNEbjg3SHVFOVBQbzRNTXZKX1dZMWhBa2QyMTdvYW5qRXNRZVZFdnVKOFozcE45cjJFTGMtNmFNZjRZM0NjNHY3T1lRTWprN3c3d2FWb3Z5WEZhZTBqNE1qU3gxak55QmdCSFNERFhlVG1tdF9UaW1ROEE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Vietnam.vn",
+      "headlineJa": "中国はHIV感染者に対する偏見の撤廃を呼びかけている。 - Vietnam.vn"
+    },
+    {
+      "articleId": "gnews_83e5ee8b5903b45d",
+      "headline": "中国代谢功能障碍相关脂肪性肝炎药物审批中无创替代终点的Delphi共识：以LSM和MRI-PDFF替代肝活检 - 生物通",
+      "headlineTranslated": "Delphi Consensus on Non-invasive Surrogate Endpoints in Drug Approval for Metabolic Dysfunction-Related Steatohepatitis in China: Replacing Liver Biopsy with LSM and MRI-PDFF - Bioon",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T04:08:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0NzkzM3BJMnZwUXotT3h6XzduSm1QRnp1dTBGVzJ5dm1IYjQ3YWdCWENVYVdwR1hnLXZEenNBSE1STjcxSVNybTQyckNUb1l1czdDc001dVhkU3NUVUkxNVQ1YXk3VDlyVXlzMUFB?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Hepatitis"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "生物通",
+      "headlineJa": "中国における代謝機能障害関連脂肪性肝炎の薬剤承認における非侵襲的代替エンドポイントに関するデルファイコンセンサス：肝生検をLSMおよびMRI-PDFFに置き換える - Bioon"
+    },
+    {
+      "articleId": "gnews_7da42a069fd4aad5",
+      "headline": "Doing business in China? Washington has a warning for you - Malay Mail",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T02:54:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXc1emhNOENSeEVRSk1LazZNZ0JoVm5jUEZMQ3BZU0pkSEZ1SlRtV0NHUVpPQXNkMXJwVjl5NFZBcVN6NXZkZ0RodUxoWEJjREhzT3FiRzdzRXFDN2tQc2Y2UlN6S3JETS1RbE1jcHEyakJQRFhPTGhkWEtMYWdDTXgzQkY2QTZPTUtkWTdfTm81b212c1pXY0VkdVVvMzFCcGgzQlBTdTM5NmNmQ2Z2QdIBtgFBVV95cUxOWE9oazBnV2w1OXFFYTNWaEVZMVE4X1l4cXpWUkpoUDItTEhxY21PelYzWERPVUtadXdDcDZJaU9VQ1NKb0JnN0JJUXZNQXBOQXROMXhJcUwtY1BDQlpRdXBnX1FPN3NRUEZGMXZFY2hDczNYQTQtajYyMVljNmVPWFhMWG82SkNuY2Nnc090SW0xb2pZZ0VVZUFENlFsaGx0b3FwVUZvdy1hRGVtQzBDektId05XQQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Malay Mail",
+      "headlineJa": "中国でビジネスをしていますか？ワシントンからの警告です - マレー・メール"
+    },
+    {
+      "articleId": "gnews_142c7f550bee32f0",
+      "headline": "US issues rare warning over risks of doing business in China - BBC",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:55:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRdXNQX1pyZGgtbENFekdSbjFOZDJqSVRSc2FGTGRwakdNS3NnbGs5MWFMMmhoSkc1alY2VTVudG80ZU1naVkyTy1OLXMtV2tzWHQ3cEJCMWZzOUFuWkE?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BBC",
+      "headlineJa": "米国、中国でのビジネスリスクについて異例の警告を発令 - BBC"
+    },
+    {
+      "articleId": "gnews_96777063d2106ad0",
+      "headline": "Xi gives North Korea’s Kim lavish welcome in Beijing, pledges closer ties - NPR",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:47:24+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "北京市"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NPR",
+      "headlineJa": "習近平国家主席、北京で北朝鮮の金正恩委員長を盛大に歓迎、関係強化を約束 - NPR"
+    },
+    {
+      "articleId": "gnews_b67246c0eda48c3c",
+      "headline": "How China contributes to the global fight against AIDS - CGTN",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:42:15+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnVYdHNCalJMS1Q5QkdydTlDc19IdV8ya294emFJOFFVMXV0R0theUFGRmtqVHd1QUQxZDVHNzdzZlhXM1laZFlkcXk1VlI5Sms5R3BxbzdaODZyb0k5Yk9XUTk0d2FIRlhtQjBQTmFTemxQel81dEZpcHVFUlpJUE5EZUNuWFhqQ3hjc2g4SVpLbXlZdTl5dUgzM0QxZ0RVakhhLTg4T0FodkV4YXJxdA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CGTN",
+      "headlineJa": "中国はどのようにして世界的なエイズ対策に貢献しているのか - CGTN"
+    },
+    {
+      "articleId": "gnews_c5c4e72ad462b7c4",
+      "headline": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:25:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bloomberg.com",
+      "headlineJa": "米国、中国における米国企業のリスク増大を警告 - Bloomberg.com"
+    },
+    {
+      "articleId": "gnews_ea314abf46858cd5",
+      "headline": "Kim Heads for Welcome in China Befitting Growing Clout - Newser",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3RINm1sWXZoaXRJYzA5ZXo4b0JIREtZNmNBdVhNMmR5YWI2eERyZGhoLWhZMEVWN0NzNDVYX3RQbllHTjFOa29EMW05WkRKUmFOYjRwVU9peHNhaGVuT3BMM0Y5NmN2aG5HVnBOMUxsRnZRZnpZYW5UUWNfNGxpX1lCanNfYUpraDdmdkFrUlZ4emJvZzEtTFQydw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Newser",
+      "headlineJa": "金正恩氏、影響力拡大に見合う歓迎を受けるべく中国へ向かう - ニューザー"
+    },
+    {
+      "articleId": "gnews_0249c3b05fde0b1c",
+      "headline": "‘Closing the gap’: foreign carmakers are learning how to win in China - South China Morning Post",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T01:00:15+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMmlJNjRfRDcxYnJpdzROQ1Y1bXZnWTc3dXE0ZjdtVmsyQW9USmE1cWM1bFBrZ3ZPa2ozXzRmdzdQRlVoNnBZbWhHVjVmYnpreEN5a3R2LXViM2t3Rks4bUpvQ2ozR2RYcG1XSDlSUS1WcHdZRGJNajFSY3ZBNG9Id2dGQVYxdWFzR2Ffa0xMVEMwdmNCcXpkRmozTWtwUjNubVotUVgxSU5ITVNDMkVrdXFyOXRKc2VqUUN6WWktbm1xQdIBwgFBVV95cUxNRVpmcVFRSUk1X0hSQll5TmVoUmtQQ1ZMSF9qSllIMlp4VUtFQWtyaU5oTG5VNVNadEE1R0ZQTUdhSGpad1lHTnAtQ3hrU2pZX2pXQVpUaDQ1SWwxQkZOTEc4RjJQYV8xb2JwcmIxeXRldVRmOTVBWU5rcHBsZC02ZTBpMGc5NjJzeXZiaTBwNEpTQXppS2lTdmlYMEZ2YVMwMmpxOU5jMFpFYlZvQjYxRUVTRUJBamthOVE5T3NqcGQwZw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "South China Morning Post",
+      "headlineJa": "「差を縮める」：外国自動車メーカーは中国で勝つ方法を学んでいる - サウスチャイナ・モーニング・ポスト"
+    },
+    {
+      "articleId": "gnews_2e848a6f84d3a15d",
+      "headline": "山东这套监测预警体系，覆盖2684家医疗机构、2400余家养老机构和3.29万所学校 - Sdu.edu.cn",
+      "headlineTranslated": "Shandong's monitoring and early warning system covers 2,684 medical institutions, over 2,400 elderly care institutions, and 32,900 schools. - Sdu.edu.cn",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T00:19:26+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRzZOV19GVnBweEZUYzRUWmRWWXRRSWJaVXlJM0xrclRoR1lWSGllbEdDRFZtLWNRWlJ1c1ZhN3lsYTl4MUpsWHllRkUxaDdfV1dXV2R1SEx2dEM4?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "山东省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sdu.edu.cn",
+      "headlineJa": "山東省の監視・早期警戒システムは、2,684の医療機関、2,400以上の高齢者介護施設、32,900の学校を対象としている。 - Sdu.edu.cn"
+    },
+    {
+      "articleId": "gnews_56ec55f19425ec1e",
+      "headline": "US warns American businesses of 'heightened risks' in China over new decrees - Anadolu Ajansı",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T00:02:56+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlFEem45Mm5sWFpqR3lBeEJXNXZyVUpkZTRzcDFFV2hDWXZfMVdGbTlDaHNsOHkxM3JlTmxkN2t2bmg1bU0yOWdCaWpIcFRjM0hKV1RHY2tCb29JSmoxZ3BEVFZfeTNtV3ZEN29RdWY4dmU4TkI2WUN4d3NzTVdQUzBZeGw4bG9kRDY3SHBqRXU5amJIUm4taDN4aE10eTZMTFZ4dndwdFZ4SzJmTFVKWGVtYzR0eGwwbF9oaw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Anadolu Ajansı",
+      "headlineJa": "米国、中国における新たな法令を巡り米国企業に「リスク増大」を警告 - アナドル通信"
+    },
+    {
+      "articleId": "gnews_5db8323e1badfb41",
+      "headline": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T23:56:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Hill",
+      "headlineJa": "トランプ政権、中国における米国企業への新たな「重大な」リスクについて警告 - ザ・ヒル"
+    },
+    {
+      "articleId": "gnews_940228ae21313dc7",
+      "headline": "Peng calls for active action to fight AIDS - China Daily",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T23:46:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DR2RWRGpHUHZwOHd2TExpQUFaRzVwa0x0emxzb1Z2OURvN0FEUTZYX2gtd1FMVU1COExCSXNwbEQ3RTNkVTFmMEVVdkVvc1pYV1JMV0l2T2otME5IUnAtWVh0VEVtZGVLYlpreHl0NjZRNUVFbExPWFFiek85Zw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "HIV/AIDS"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "China Daily",
+      "headlineJa": "彭氏、エイズ対策への積極的な行動を呼びかけ - チャイナ・デイリー"
+    },
+    {
+      "articleId": "gnews_a7b5af988c5b2999",
+      "headline": "US warns companies of 'significant deterioration' in China's investment climate - MLQ.ai",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T23:22:15+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0hGOTA1NmZTWmxXZWc3VmVQQk8xVjhDb204MktkNmhhVy1GVFllbUc1UUdvOVBEMVQxMTJRYXlfUDNQSFZnN01LcHpmY1VoaDBCR2pEOTk5OV9ZT2pCUG9uS0UtLUVyaWUtRTJwS0RkTHRic0lTUW9IU1VMSkZ3dHBGQnoxOEZTQjhVbW9KTEQxSWdWX0wtdlQwVVExUQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "MLQ.ai",
+      "headlineJa": "米国、中国の投資環境の「著しい悪化」について企業に警告 - MLQ.ai"
+    },
+    {
+      "articleId": "gnews_a8f9227d91d551d5",
+      "headline": "Trump administration warns of ‘heightened risks’ for companies doing business in China - TradeWinds News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T22:40:22+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGtiTFFSMVF3aFluOGtSRmhGRE1yV2xXTzVnV0dhaVpzUjNEYXhnSFdpY1RYSkowMkxNSl9UczFMS2FpYWhya0FRZ3dBTk1Jd2NobkpQV1dPYThjOC1qbEdsYTFON2xBMGZWZ0gxQ1B3akZ4by01ZExxVm8wRWN4bFhmZ09SVFZ4YzNGR3M5MFFXaVM5R0l5VnlDT0FKd2pPNU9Qa2JFSnV4bU5EaEY0Z1R5YWhWTWpxeEhOUkxYR3ZlWG1ScHAwUUNmOS04RzVNWWRJOA?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TradeWinds News",
+      "headlineJa": "トランプ政権、中国で事業を展開する企業に対し「リスクの高まり」を警告 - TradeWinds News"
+    },
+    {
+      "articleId": "gnews_7ce9b6503dbba653",
+      "headline": "Feds Issue Warning to US Firms Operating in China - Newser",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T22:17:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2NuUHN6eTYwOWpBc21XMXp3YWRyQ1Z1bXhnQ25LMUZRS3M2dzZFdjA5dGxDTTJkUkROc3JyVDFGYUJ0eUljZkNJUmgwdlJrdWpJR241emY4bTJCeV80c1ZKV0NXOVJDXy1qX2lxZ1A4dGxaQ1pOcXJycnQwQU1pWGV3ZldoMFVCNkFfWVcyUFNRcHFf?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Newser",
+      "headlineJa": "米連邦当局、中国で事業を展開する米国企業に警告を発令 - ニューザー"
+    },
+    {
+      "articleId": "gnews_7cc8683cbe6b599d",
+      "headline": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T22:12:23+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Al Jazeera",
+      "headlineJa": "米国、中国の投資環境の「著しい悪化」を警告 - アルジャジーラ"
+    },
+    {
+      "articleId": "gnews_41566bf849416deb",
+      "headline": "Trump administration issues new warning to US companies about risks in China - Castanet",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T21:05:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUy1TQ1JrSm5Eck4xZG0wM0hQMjhaMEhtNFhYVnM1NXZsRTRqRW1DellWb2xnNFB6RzRkUkJWOEhXV3BhRVFjMlBScElaMkhpNlhzb0wwVGpkNldOeERpNTRfaXBETWozS3dHZFpRNkRRTUJjMTdXUldFVl8wN1daMUZlbDR6V1B1blhSUVRQa09DeExWU3RWcFd5Q3ZrbGhsaDhKdDlPTTJhX1JVZ0t2bWpPMG42NmFGUlZTZzFDRQ?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Castanet",
+      "headlineJa": "トランプ政権、中国におけるリスクについて米企業に新たな警告を発令 - Castanet"
+    },
+    {
+      "articleId": "gnews_c6b8284db3eb262d",
+      "headline": "US Warns Firms of Deterioration in China's Investment Climate - Yahoo Finance",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T20:59:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3NDQi11NU5UZDRqOTAySVZYdU0wYVNESmVzUXhFbWh4ZzRtMkplTWxuR2NEY09yS0pLOWZ1MlF5aWtzWnZHVXZqLWxlNkdJMzhnbW5McnpNLVQwV0xBT3pKeDJSTzNOZlFmX1VLUjhRREZ0NWFqcFk1T3pYRnljd3dCY3lDWTNkZWc?oc=5",
+      "originalLanguage": "ENGLISH",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "中国 (省未特定)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo Finance",
+      "headlineJa": "米国、中国の投資環境悪化について企業に警告 - Yahoo Finance"
     },
     {
       "articleId": "gnews_0b09c76391c4b76c",
@@ -77,13 +1817,13 @@
       "headlineJa": "トランプ政権、中国におけるリスクについて米企業に新たな警告を発令 - AP通信"
     },
     {
-      "articleId": "gnews_caf125c8328b2131",
-      "headline": "US warns companies of rising business risks in China ahead of Trump-Xi summit - Investing.com Nigeria",
+      "articleId": "gnews_b8e01dca3cd97213",
+      "headline": "Trump administration warns China could punish firms for complying with US laws - South China Morning Post",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:27:48+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkRVM3FDa2x0ZThYNVpPTE02azVGTUkwYW1Pcy1xQld6bzA3N085ZUoxWkltWFZBMEh3ZzNVdnRoWktJeGxkS3MwS2lvckF1U01idzc3TVZOeHFTWkxtTWZhZ3ZERzRjWHBTU1ZfekFNOEIwRkVFUHhhMWJZWXNuUGpxdjVnYVVFOU9qRDZUaDEyb3NsdVhRREsxVTJZbEZYeV9YTlFqWUJVWFItZUZfX0lzcS1VLXVyQWt6MWlleEVIYm5tbWc?oc=5",
+      "publishedTimestamp": "2026-11-30T20:39:32+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcUMzWVhGdWxfZjc1Rmp6aTZWU1lOeGFYS0c0a2VlTzdSb2ItaUlZVVVNYUF1MUtBTU1OSWV5TGFCZ2E5N3dNckhNQV9CZURWQkhfbmc4c25BcllZUjZhb0NHU0k4QXI0Ym5DNmszNFh5UVBURS1fUHl4dDJ6ZHJtckYzSFI5RGxvOGV6NWNodDgzcWNoM0ozOVhKQm9FM1d5aFQ5ZEcxTlFsb2ZGckdSaEQ5X2hZTWhKNVVFblBNN2Y2TlNRTWfSAcYBQVVfeXFMUHpVXzJPYTNSZlh2RFhlVmRXM2JJVzFTTUpyeXctelkxMGZHQzJtZzl0NEQ2b01XbDdtc1FPUnFYcjQ5MVBtT1FHc0lJQnBxb3JwaUZhUEJBQTB2VldIcWtDbkxLb0M0eE4xbFZMQ3BnYzZLak9pVnd5SGczTEljRUJkNmpDTTlKcFZXNTZuTm9sVEU5X3lIaUREZTVZT1RuQk1XVmZkeDNqWUlfbHFPZ1hIZUVkTVlld0tndXM5bklRN0sxeGR3?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
         "Infectious disease (unspecified)"
@@ -93,48 +1833,8 @@
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Investing.com Nigeria",
-      "headlineJa": "米国、トランプ・習近平首脳会談を前に中国での事業リスクの高まりを企業に警告 - Investing.com ナイジェリア"
-    },
-    {
-      "articleId": "gnews_b1de885729a423ef",
-      "headline": "Golf In China Takes A Hit As Government Pivots Towards Mass Participation Sports - Forbes",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:21:08+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWJTZHVicmlHQTRHLU1WbVk2dzMwcmV5WEhVaXp1QmpxWkJfUWQtdGlzZzFhX29adTNtU0I5X2xTdGNwb05Ha1UxNF9pSTNVZ2lFSjcwTkFNTzAxaXBfWmRucS1WWlY0Z3BsVnlrZUNLN3JGQm81SF93RmZXaWJmbGx4YlNGaUNvNlBsOW5QS2RVTlkwdHJUVnRBSHIwaGtSVmVucld4dURjWkJDdWNWSmJvNGxhSE1KcVdCdlRwdmU3ZFl1Ylc4QzRTNndJUVh2?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Forbes",
-      "headlineJa": "中国政府が国民参加型スポーツに舵を切る中、ゴルフは打撃を受ける - フォーブス"
-    },
-    {
-      "articleId": "gnews_ea85eb6e920ebeb2",
-      "headline": "Trump administration issues new warning to US companies about risks in China - Toronto Star",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:03:53+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPekxZbjBXVnpFVVZPZldhaU9yQWdSMUNrbkRqQ2c3LUhtNDdjMEJ3cmtrQnl2UVRlUjZSX1p4aHViY2pqb1hZVktlSGVCNGtKemdib0RfSWxQXzNyS05IdDJvYjNpeGUwYUw3LWJobHo1aGdvSEUyUF9MSzNlZDZRTS1tUXppaXgxUjFmZEN5bmhNWTR5TVBndDRfcEtteWNUWlgyQllwRWxKQ2tLaEdhWWJtdFFwNHFnUTlTSWk4Q3ZnRWlaWVRMeWlvMnUxUjBJQU1Dd2g0amRDWm14SWlHWFVEVXFLSDJULVRnVU4xcEZScm8zQ1BqaU5zTlNxd2UtbUhENm1CY0ZOaFF4dEpWN3l6V3VvVW9MWUJCNTMtWmZTTl9SQkxGQVFtZkVsaE5ReDQ1YWRqYmQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Toronto Star",
-      "headlineJa": "トランプ政権、中国におけるリスクについて米企業に新たな警告を発令 - トロント・スター"
+      "sourceName": "South China Morning Post",
+      "headlineJa": "トランプ政権、中国は米国法を遵守する企業に制裁を科す可能性があると警告 - サウスチャイナ・モーニング・ポスト"
     },
     {
       "articleId": "gnews_b6baba100061f90a",
@@ -142,7 +1842,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:00:16+00:00",
+      "publishedTimestamp": "2026-11-30T20:00:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMSGcycld6S0dWcXMwc0xGVnhZR25OM1hUbFpWdXZUQTNQQjBlZmh3WFRpU1pWdW11MVZabUdrai0zbHh6d1dRUXoydUkteTRSRU9kWllOWHAxN3ZQNm12OGZYTDVnd05FbFk2YzB4ZkRiWEU?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
@@ -155,46 +1855,6 @@
       "dataSource": "Google News",
       "sourceName": "WSJ",
       "headlineJa": "論説｜中国に進出する米国企業は要注意 - ウォール・ストリート・ジャーナル"
-    },
-    {
-      "articleId": "gnews_9b7363fead61965a",
-      "headline": "SACRIFICE Announce First-Ever Live Shows In China - BraveWords",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T19:54:15+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnd2Q3RpWXZLNk0waTZDYzNiekRHb242MVdqUUtXMV9BNkI2a0JZY1RNXzMtZHJSbnhYN3ljOXpBYVRMNUM1NElTcUpXaEZ1V0E5WFRha2VrVlpHeU1wd2s0NXVoRFdUR1RYenFaakI4RlR6Smg5SmVNdlEwWV83WThRWHQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "BraveWords",
-      "headlineJa": "SACRIFICE、中国で初のライブ公演を発表 - BraveWords"
-    },
-    {
-      "articleId": "gnews_31e012d52c17c35a",
-      "headline": "Nvidia AI Chips Found in Chinese Data Center Tied to Alleged Spy Alice Huang Were Smuggled from Malaysia - Breitbart",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T19:52:18+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTlAydzdiRncyamp0QmNqR3VZenpYZUpjbjN2TDVhNVVJOUxUNUJWZ0g4eXZRWFRuSVljMlNVQm94aXcwbzF2Ry12ajltWHI2cE9NYjVtcmUzSjNaZTBjYjB2ejl2WEdXTkZrT01TcEd1TGloTHh5SFgyT0g0Z2hKODJ5cDRIWkVCbkNwaUxrOXlZdkdQV2owV2l4clU1SEpsV2ZUdWQ3dDFiRGctXzY0dUV0YUVDUUxkdHZSUVZFOEIzQTRHTXRvaWp1OTM0aDBtZ05HZktNNVVxV0c3dmliRg?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Breitbart",
-      "headlineJa": "中国のデータセンターで発見されたNvidia製AIチップは、スパイ容疑者アリス・ホアンと関連があり、マレーシアから密輸されたものだった - ブライトバート"
     },
     {
       "articleId": "gnews_90ba1af8d0b74da2",
@@ -217,33 +1877,13 @@
       "headlineJa": "習は刑務所を拡大し、敵対者を粛清している。少なくとも中国では、そんなことは報道されないだろう。―SMH.com.au"
     },
     {
-      "articleId": "gnews_0e3af166b74cdda2",
-      "headline": "中國疫情急速上升 學者憂新冠肺炎再現 - 新唐人電視台",
-      "headlineTranslated": "Rapid Rise of COVID-19 Outbreak in China Raises Concerns Among Scholars - NTD Television",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T17:39:02+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wdFVlaDdGZ0hjWHpTV3BvTUxWTzhqVUtRdGktcmZFMlNoSUZUYndDVE1EWW0tRnUxblROWlU5ZXZTUWY5WEVVVkRFMmFIMmlhRDB5RmJqaUQ4TVJRdG1ERdIBZkFVX3lxTE9HSGFrak1fOUtiTnlLRUh2MXdaZFdNNENKSU51SlZLcTZQMElZR0lUNmJXYjdxdWJNcC0tR0FpODBiTUVPVFZBMTJRendGUHBvRkZLb0E1MEM2dEQwamhZaEQ3WUdEdw?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "COVID-19"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "新唐人電視台",
-      "headlineJa": "中国における新型コロナウイルス感染症の急速な拡大に学者らが懸念を表明 - NTDテレビ"
-    },
-    {
-      "articleId": "gnews_1a9efbe14a87554d",
-      "headline": "Oman joins Unesco heritage committee session in China - Oman Observer",
+      "articleId": "gnews_84197ff52393a038",
+      "headline": "EU backs Netherlands in fight over US curbs on ASML’s China business - South China Morning Post",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T17:27:31+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcm5QN216M3FiOXBud1dEVl9Sb3p0VWY4ZzNyU3ZhTTFsWC12Y042U18xcUJoc3ppTmZnMGNfenpMVHNVVGR1dzRMWGlsemxFOE1TWVgwQThYd0I4cmhyUWIxNlhMNnZRSjlkaktvNWN0T0FvOTdiUjFxX09KTEtTZXZjMFBXS2UzMHhZeWJqU09ldTBvR2xMNU95emFCckd2cU1fZtIBWkFVX3lxTE11bEpCaW1KSGw4bHd0RkhqempISEVqZUNvTTJUT1dWVS03ZW5aQ0VSbGpqZ3czblRyNWQtSVNEeFJJUmJhRGhDX1NCeTNNYkN0NzNpVHZyREFsQQ?oc=5",
+      "publishedTimestamp": "2026-11-30T17:29:30+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWNqLWM2ZEJ0TUNDWGdFYXR5cWQxbFpQZ1pVb0VoUVRncUt2dG82dVU5Rlg5azAzUmN1UXdZY3MteDNtWlVjaHVaY05WTGdDTjdtN1gtWnlLTE1GWThjX1BNZ1ZjWldXMlRuQnlFZUhlOWVjX0l3eVlERVJUcm9jajhOQ0J3Y2JNWGhLRWRZTExlbnpwd0tNSnhnUGRicXBzVDRYY2pJeVlVdGlfVUhwQ0xtcU1kVzdHdUV4eUpzeFI0NEU3VVR6UHVxQlJOTjVzQkVsNtIB1AFBVV95cUxNMmxPaEY1S3ZrRTBzT1cxLXpNdUE0VkhHQ3hLVGdJYWpCVmQyRW5pZjhMZFF0WUFCR0xCdWlpZE5tRnZ3ZlB0Y0l1SDhWWGJlUGFaT3J3NXR1MXdyYjBlZXJsZ3lxZDNsMUNFc0FIZDhER2pDOU41Vm9DaXhYMmlkbzh1cjYzTE10YV8tRldMaHRJeFJaQnVLai1tZzJvZUVDem14bl9XMWplZ3lKT1FaeDItNjd3VXFSbFNwWm52enk5WTdKT0VOdU1DM3RmekItWlhVZg?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
         "Infectious disease (unspecified)"
@@ -253,48 +1893,8 @@
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Oman Observer",
-      "headlineJa": "オマーン、中国で開催されたユネスコ世界遺産委員会の会合に参加 - オマーン・オブザーバー"
-    },
-    {
-      "articleId": "gnews_eae484c9b82b41d2",
-      "headline": "Why Is Kim Jong-un Going to China, and What’s in It for Xi? - The New York Times",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T16:00:10+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqVjJoYnNsR0d6Q0xqdjhKRWMzY3FieTdjMWdkemxrYmdWUHBOZmZ0bzl3R3VNYmQxT0hLZ2Exc0t0a1NXLWhrNjhwTXhySHV6c25obHU1MTk4YlJzaHJMTXlQTzhwdzR1NzVKTjBTUUNWNkdRNjA?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "The New York Times",
-      "headlineJa": "金正恩はなぜ中国に行くのか？習にとってのメリットは？ - ニューヨーク・タイムズ"
-    },
-    {
-      "articleId": "gnews_0f6d2d7358b1a5b1",
-      "headline": "Gigabyte unaware how server ended up in China - Taipei Times",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T16:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhek9uV0otZWpXMXlpaVAybFpHcFI1TGx1NVNQakZwMXlEXzIzSl9NcWhPYkQwUnBSNEs0U2VzWmM2RnQ1V19RSnFEZ3hHMmhwMUVuRGotV0RxeENOTnpLQzBBVndMcVNuRi0wQWhOT0hYUTloVDRqRg?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "台湾省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Taipei Times",
-      "headlineJa": "ギガバイト社、サーバーが中国に渡った経緯を把握できず - 台北タイムズ"
+      "sourceName": "South China Morning Post",
+      "headlineJa": "EU、ASMLの中国事業に対する米国の規制を巡る争いでオランダを支持 - サウスチャイナ・モーニング・ポスト"
     },
     {
       "articleId": "gnews_06ee8be5dd68a508",
@@ -315,26 +1915,6 @@
       "dataSource": "Google News",
       "sourceName": "TechCrunch",
       "headlineJa": "台湾のギガバイト社は、中国にあるとされるNvidia製サーバーがマレーシアに出荷されたと述べている - TechCrunch"
-    },
-    {
-      "articleId": "gnews_d06f0ce3e553b805",
-      "headline": "BEU student studying in China under DDP achieves success in international competitions - azərtac",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T15:44:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGNMYVVJVktndkZHei1DLWNWOVhHcVVkaS0xWGNSXzdnbHdqSjJZcjY2dVBxbXg1V1Vua1JreEdSVkJmNFp4TFRfMUVVdXdidkU0eDU0NFdwd3R5R1poalpSZk4zWXhhLS1XeFJLLUM1NWs1bzZuWUhfNTdMSFZ4b0lzVXlLMUI3RGhCVnU0SlF0OEh5QUF3QVpjZ19Ja2RodGhQU3BTN21GXzNTUkp4QzVVSm5MdEtwd2VkczVJaw?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "azərtac",
-      "headlineJa": "BEUの学生がDDPプログラムで中国に留学し、国際コンクールで成功を収める - azərtac"
     },
     {
       "articleId": "gnews_4012ac23ffaf115b",
@@ -377,253 +1957,33 @@
       "headlineJa": "欧米では、AIが世界を破壊すると考えられている。中国では全く異なる見方をしている | ラベンダー・オー - ガーディアン"
     },
     {
-      "articleId": "gnews_2b15b86b398287cb",
-      "headline": "Man sought in China over illegal betting platforms is held at Athens airport - eKathimerini.com",
-      "headlineTranslated": "",
+      "articleId": "gnews_e5b4d4601a5911fc",
+      "headline": "关注“世界艾滋病日”：青岛全市艾滋病疫情控制在低流行水平 - 青岛新闻网",
+      "headlineTranslated": "On World AIDS Day: Qingdao's HIV/AIDS epidemic is under control at a low prevalence level - Qingdao News Network",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T14:54:08+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSERvMUxrekdKX0RCMmNZU1ZXYUpUSm40aEd1UTMyczQwR0s1M1pralM0aWI5XzU4cnZ4a3kzMmRNdWw1SWdQaVNrdXJWRk9GVGZHb0FfcmJEZGRFQlhPYkNCVktmSGVKVHV0Vkc4MWNGQk8xTWZrOU4zTXUwLWpORFJCQVFPbkRBRUQ1NmhGRUl0TWgzbVJhdVVYQjQ3TldNRW9XamtDdmdJanM4MElNV3ZrQXVwem8wV0RB?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "eKathimerini.com",
-      "headlineJa": "中国で違法賭博プラットフォームに関与したとして指名手配されていた男がアテネ空港で拘束される - eKathimerini.com"
-    },
-    {
-      "articleId": "gnews_743af65be3a93251",
-      "headline": "彭丽媛向世界卫生组织2026年世界艾滋病日高级别纪念活动发表书面致辞 - 川观新闻",
-      "headlineTranslated": "Peng Liyuan delivers written message to the World Health Organization's high-level commemoration of World AIDS Day 2026 - Sichuan Daily News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:51:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xMDdDTDMzX1FHNWQ3bDE5d2FaX2JMQ0h0Zk8yY3kxSjgtQVdoM2FVRW9NSEJrdlVGNnVKN1lCSXJjSzREWGh2b2YwSnlOZw?oc=5",
+      "publishedTimestamp": "2026-11-30T14:31:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ydXk2R1lsdXdmUTJ1MzQtbS1ncVpfbzNmYVdESmg4OC12RUI3R0gxeloxY2F3R2ItVFJuZElsdkEtUHZJanh1TVp1NGY5UkU5OS1SUUlZYVZUbGluTFlwZ3lVVkdjQXVQTGMxeFVqTmNPYU9SWlE?oc=5",
       "originalLanguage": "CHINESE",
       "diseases": [
         "HIV/AIDS"
       ],
       "locations": [],
       "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "川观新闻",
-      "headlineJa": "彭麗媛氏、世界保健機関（WHO）主催の2026年世界エイズデー記念ハイレベル会合に書面メッセージを提出 - 四川日報"
-    },
-    {
-      "articleId": "gnews_5a01c1605600f35b",
-      "headline": "Foreign students get a taste of high-quality education in China - China Daily",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:46:40+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBLXFRbzBYRjhDa1dyVkItWGVDczZEelZhZ3ZhMTY2UmZLTkVzdDhhb3R5TmVNNUtQdHlfREV6elhrRm9YT0tDZnR3czNzdG5ob3U1ZExPWXFrN1ZrRWFXWWhJanhUMXo5aV9GTV81V21KYWFmYXRJdzZXRnNNZw?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "China Daily",
-      "headlineJa": "外国人留学生が中国で質の高い教育を体験 - チャイナ・デイリー"
-    },
-    {
-      "articleId": "gnews_091b47ef35b1208f",
-      "headline": "Louis Vuitton: Is a Change in CEO in China on the Horizon? - Luxus Plus",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:43:16+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWI2ckFvT1lvLUVnR3lJSGxMaXdZM1pKYXY3N2hpYjk2UlJraGw5c1NKaEl5cURINnRob19tSXJqUUZpeXFnejJoYlF2RC14TGNXYmhJeThVWmhmTkk1SHp0Z0k1QW01NFBUV3EyUjM4SVBENzBHV0ZQcnIxbG9qSkEwN1MxZ0FsZTRB?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Luxus Plus",
-      "headlineJa": "ルイ・ヴィトン：中国におけるCEO交代は目前に迫っているのか？ - Luxus Plus"
-    },
-    {
-      "articleId": "gnews_df26441ca61c3a6f",
-      "headline": "Chud Thai takes centre stage in China as Thailand awaits historic Unesco heritage decision - The Star",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:18:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2lQRzFZZG9HdHZwRnJfYlc3bHUxZmdxZWFIWFJVcFdOMkxtQmt0N3QzRDY2ZC1ScTUxNVFzd1NKdTB5RmhONkdrMFNkc2RxbWcwZTdfRU0ycjF1aFUtS3F5aThZbU9CZV9oRkVXdzhXNlplQW4xajdubUF1RGh0NlpwRWQ0LVhzTU56dld0eC15bER4ZFVyMGpLTzFUbzVoNTJYbC02dGFhTWxGM1BuUGV6b2poVGctM2Y0MkJqcmFxX0xndkVFN2hWVU9UUlFoejF0VjlaZUpwc0hCRnQtTl9wazlVNHJH?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "The Star",
-      "headlineJa": "タイがユネスコ世界遺産登録の決定を待つ中、中国でチュッド・タイが注目を集める - ザ・スター"
-    },
-    {
-      "articleId": "gnews_f22394a8b3565db9",
-      "headline": "UNESCO conference on intangible cultural heritage kicks off in China - azərtac",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:15:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeEtZRmtFRnRHeWtnaGZiTU40RFhlU2hRbnVYLUYxUk9Xdy03SzZFZDhhZHYwWU9vZ19SdDR0UzgwN2Y5aWFDTkVhN2tGMjB0YzFOR1A1Q2lKVDlDV2FoVjRJUFJISmZoWS0yUVN6LWxHR2JsUDY2T0JyZXBuU3hFazJaMjctT1hNZ0UyR3hETnVuNzhEclZZREJtNVBGa2NPUHExZGxCSQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "azərtac",
-      "headlineJa": "ユネスコ無形文化遺産会議が中国で開幕 - azərtac"
-    },
-    {
-      "articleId": "gnews_6ea812088b396e56",
-      "headline": "中非医药贸易十年增长两倍多，中国诊断企业加速出海 - Sohu",
-      "headlineTranslated": "Sino-African pharmaceutical trade has more than doubled in ten years, and Chinese diagnostic companies are accelerating their overseas expansion - Sohu",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T13:10:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3VyVWdJRjRiZXJlVGFGY2ROUU5hOE9tcVBMSDB4NEhrNlYtYzFiZk8xaTBuRnNKZWpUWFVLVGFqcGdiWjlCX0FzNURKd2JVcXBuSWx6VlowMWoyZlNldVYtUEgtMEFFRTVCYWVqRzByNVhKRld4d0pCY0NWX2tRMUItZkZTQnhXVEI0?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Sohu",
-      "headlineJa": "中国とアフリカ間の医薬品貿易は10年間で2倍以上に増加し、中国の診断薬企業は海外展開を加速させている - Sohu"
-    },
-    {
-      "articleId": "gnews_c95650268efa8ecf",
-      "headline": "‘Up There With the Commies!’ Joe Scarborough Mocks Hegseth While Reacting to News of Xi’s ‘Purges’ in China - Mediaite",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T12:31:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWxtSDhNU1ByeFZsQnlNajZCTkU5ak5UX2RIWDk3TGdVckRZNGllbHFQemNYR2UwQW9LRzY4MW11a01nM2tvQUQ2ZnN4dWpIeXRHMWIxOFhVWnVEcWRLbG1udnVEa0Fxb3BhaEVyRDJ6cnlIZTB2S2c0Z0pFcHBrOWlpMnpHaEduZF9uQVlGZi1sWGVwaFVJMDFwSEVNX3ZIZVVQb19VRXpldVRaZ2Mya2JpbElqMnllMC1nTVQtTWFSTnBrVXBEOERtbVh2eHlHRUE?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Mediaite",
-      "headlineJa": "「共産主義者と同じレベルだ！」ジョー・スカーボローが習による中国の「粛清」のニュースに反応し、ヘグセスを嘲笑 - Mediaite"
-    },
-    {
-      "articleId": "gnews_a800073e9ccc7905",
-      "headline": "Order books open for long-wheelbase BMW i3L in China - electrive.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T12:30:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdllReGptZFlUQmhOVmFpb2Z3elc5TmFiVFpiaEp0V2lyQ1dMaVZjVnkyeGlUcWpmTlg3TDYtX1pJNkFHYkVlNHl3MXFueTlHSVRfdGN1cFd0TFJMV2l1bTVtWHJfOVVzUURwRUYyeFptazVGVFljekUyOGlzN1ZXMVhFQUZhNTJCeEpJUXEwOTZoRkY3?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "electrive.com",
-      "headlineJa": "中国でロングホイールベース仕様のBMW i3Lの受注を開始 - electrive.com"
-    },
-    {
-      "articleId": "gnews_c8f15a2eecdd66d2",
-      "headline": "VIOOH Partners with Miniview Technology to Expand pDOOH Media Network in China — LBB - LBB - Little Black Book",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T11:57:58+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlJRdnp5TUE5N1kyVW5SaXR5ZEdLUHdLNHdSUWJtUHZIcDRQbVBMNno3czdFa2laY3JrNVBxNEdIQk1zaENkeWpySXMwQUhhQXdFekM3cnh2QUdmeWpRZi01MDhZRGJVbV90cnpnNzZMNF9YeXIyQXVpd1NhRHFiU0ZlYmt2X3BndkVVdWlTOVBhWlNVY3g2dEV1b0Ffb3YtQU9DTVNRSW9zLUx1R0FCd182WEdwak9qRy0zU2VLUQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "LBB - Little Black Book",
-      "headlineJa": "VIOOHがMiniview Technologyと提携し、中国におけるpDOOHメディアネットワークを拡大 — LBB - LBB - Little Black Book"
-    },
-    {
-      "articleId": "gnews_855cc9794963034d",
-      "headline": "Zeekr builds its millionth vehicle in China, with the second 500,000 taking less than 18 months - CarNewsChina.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T11:32:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaU42TFlvVm9CajRuNzFXcTZsb09YdXVheExlQmhRVks4Tks3R0d2LVZNWmlBRXlFOURlOXhGZTMzbmx0dnl0d2lGTjBTYTFDNENjUzJuVGhCZFpsRHNjeTBldXpXWmRpd0VmQkMzNC1HZllpTWJ0alpUX0hmSDVVWm9QV1RlSEJnOXVKV2tTbGN0OEJmZ241Z0Q3NzZxbHVpZlh0bG1nUmlNcHFvVzhpUm11bXZJSEZIdk5kbVJaQWF1S3lZUDQtTUJOWEMtUmpRV0ZKb3ZR?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CarNewsChina.com",
-      "headlineJa": "Zeekr社、中国で100万台目の車両を生産。次の50万台は18ヶ月以内に生産予定 - CarNewsChina.com"
-    },
-    {
-      "articleId": "gnews_b53a3198e3e632b3",
-      "headline": "一份政府文件 半本是药方 山东这份防治方案干货满满 - Sohu",
-      "headlineTranslated": "A government document, half of which is a prescription: Shandong's prevention and control plan is packed with practical information - Sohu",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T11:05:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejVQVFVMX0lzbmpUc0hlUlM3X1lzeklNQ1NERGJiVFIwSVdWeHRyUkZoc21zYlI2eF9hSlpLZ2U1YTVnRG9KWE1lMEJ6NUdBajJtcmg4Q0ZjUGRoczRFWldaWFBxQXFpbGZsekdZa2dlLXlaekVpNkU1eUtqM0J6MVVmeTZtam9P?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
         "山东省"
       ],
       "dataSource": "Google News",
-      "sourceName": "Sohu",
-      "headlineJa": "半分が処方箋のような政府文書：山東省の予防・対策計画は実践的な情報が満載 - Sohu"
+      "sourceName": "青岛新闻网",
+      "headlineJa": "世界エイズデーに：青島におけるHIV/エイズの流行は低罹患率で抑制されている - 青島ニュースネットワーク"
     },
     {
-      "articleId": "gnews_b4c8aff60046f79d",
-      "headline": "Zeeshan Ali Lands in China: What Pakistan’s First Astronaut’s Flight Means - Around Prague",
+      "articleId": "gnews_775426cdf39019ce",
+      "headline": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride - CNBC",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T10:55:59+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUlZpcEd1VkMwRlAxRUlHTGhLRDNlOVE4dW5saS1FTkdVLWxuNHQ0SzlqWjVkYVBZQWpCSm9pSmRYTDFYT3VzZ19JWjhET2oyYi1WTXVPYVlxY3VndkRSZXJzSjBVbkQzR2RWZzhWVmdlRGJ0YUhuQjV0MVFSNVo4aWQxMGFWdmo0eWU5dHMzRVlsTEFDNGZpMm5JQmRxTEZJMFhYTnJmT0t3XzhfVXhaVw?oc=5",
+      "publishedTimestamp": "2026-11-30T10:30:01+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExhbTlWdUdTUF9NODFlUVFrejc5Z0tYb3ZHTDNHNEdiOEREMl93MlpnUUxWV2tLS1Z1bm53QlN6cTVUa2RDTEh2VHFMeVQ2bkZ1cGhWazdtcngxSGUtejk2UmxwZlBQYy05cXoxRWpGdWlMOWRvMlpPYk5vbUFHQ05yX040U0XSAYwBQVVfeXFMT2lqMlJOdERlTjdtcy1UYjZKN056azNkdVRILXBkeVlCWTFzVGFQeGxCa2dhWUxMVnhSS282UkhVTTdTSzBEejJXaDVLbEl6aEpCRTdVZjhiNWlHMjZJN0tsdmhuZXUwVTZteTlHeFJ3N0VpczNMZEF3QW5xMEZwblRka2NwUkNaMlhWOGE?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
         "Infectious disease (unspecified)"
@@ -633,88 +1993,8 @@
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Around Prague",
-      "headlineJa": "ジーシャン・アリが中国に着陸：パキスタン初の宇宙飛行士の飛行が意味すること - プラハ周辺"
-    },
-    {
-      "articleId": "gnews_fd63b0d93c38b0c4",
-      "headline": "Geely Monjaro Plus i-HEV SUV with 4.62 L/100km fuel figure to launch Dec 6, starts at 23,700 USD in China - CarNewsChina.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T10:26:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTZsdWpFQVBjV285TTU2QUVnYnVoVldTODE1TlRZX0syRFlUVkRKX01hMmFGSnVrbVFkVDFBb0dDLUgxMTJ0S1FhMG1BMmlXVkVacEJSN1RBcmprd0JRcmZ6X2dWakxfYS1tSWRqbWpRb3gyX2o3eE5PVnRwVWtaU0M3ZXJFMjBUVU9JVmVJX0QtNHBlLUtZekNrWnhYd2ZBX3RIVjEydzdlQUJmM2ZtcUlQeExXWkZTSU1FcFNNWDFhZVZobG1mb1h5Sl9faUlPNlhUNjc2TQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CarNewsChina.com",
-      "headlineJa": "燃費4.62L/100kmのGeely Monjaro Plus i-HEV SUVが12月6日に発売、中国での価格は23,700米ドルから - CarNewsChina.com"
-    },
-    {
-      "articleId": "gnews_9229ba2b8ddc3441",
-      "headline": "BYD Shark reached dealers in China ahead of the launch on Dec 2 - CarNewsChina.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T10:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXFNZ2JRYjVwelI2QXZjV3dzR1JsM0t4djBzNUtwWHlWejFURFFRaHhRbjI1dTBhRnR3N0NFMHdSUVk0UzBIRnI0QzNjQTVVSXJYX0lmdlZ2RkFWRFpxWDIxNnNJOWlrcmw2V1hCWXV3X0RJeWIwS2VRTTdhekRHNzktQ1lRb25SRHhLM2dnZThGS2xoV1NJbXQwaVJITFpTblE?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CarNewsChina.com",
-      "headlineJa": "BYD Shark、12月2日の発売に先立ち中国のディーラーに到着 - CarNewsChina.com"
-    },
-    {
-      "articleId": "gnews_959793e370a7ff92",
-      "headline": "Regime Rejects KIO Proposal for Peace Talks in China - The Irrawaddy",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T09:49:04+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHEtZDhoXzRiNEpwa0tLVjd4OGZWRU8yQUstS3Q1aDNoTU5pbjJmVHhTT1ppemdrMkx0R1B0cU9PQlI5TVFQSzFsR2J1c1M4TktFOXhRUGxaS3NKSVBMb1NCM3lFM2lwMVc0aVF1ZzNjZktvZ2lzNEpzb0xqWHR1QnI2T0hwVXVDcU1wMlRpMFJlOTJ5S3JhV25PZUp0dw?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "The Irrawaddy",
-      "headlineJa": "政権、KIOによる中国での和平交渉提案を拒否 - イラワジ"
-    },
-    {
-      "articleId": "gnews_35e3cfa33d0768f8",
-      "headline": "Whiteness man makes name for himself in China - Shetland News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T08:48:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeW9NZnlmTzQ2SmZwLTE1cWplQmQ5LTdGQzByUDRjSTlyVzhOYmRkUTl0M2NMN3VkQWhpUTIyNV82U2RSby1wNXBBREVKUmFtYnRtajB3Q0pUSkxIWUhhaFFsc1VYRENxTkpFWEpack1EaFZ4SlRPcXh6QmZjRUdhakE3eWxseHBmTklBQg?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Shetland News",
-      "headlineJa": "白人男性が中国で名を馳せる - シェトランド・ニュース"
+      "sourceName": "CNBC",
+      "headlineJa": "ジェンセン・フアンCEOは今週、議会に出席する。苦境に立たされたCEOは厳しい試練に直面するだろう - CNBC"
     },
     {
       "articleId": "gnews_afae8abac80c2fb7",
@@ -737,174 +2017,33 @@
       "headlineJa": "【証券会社特集】山西証券：豚の屠殺と低価格ブロイラーチキンの投資機会に注目 - 証券スターニュース"
     },
     {
-      "articleId": "gnews_7b337f0e30deaddf",
-      "headline": "从国家队“新冠零感染”到国家标准执行：222纳米波走过的五年 - 凤凰网",
-      "headlineTranslated": "From \"Zero COVID-19 Infections\" in the National Team to the Implementation of National Standards: Five Years of the 222 Nanometer Wave - Phoenix News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T08:10:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02VWpPckdJQnh4T0FBTFFJYmd4NUUwS1h0aEE5NHB3WUVJZU9POXRKZDVSY0UwXzlLZUJjQ1V4ZUhRcHFkN1M4aWJlaGM?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "COVID-19"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网",
-      "headlineJa": "代表チームにおける「新型コロナウイルス感染ゼロ」から国家基準の導入まで：222ナノメートル波の5年間 - フェニックスニュース"
-    },
-    {
-      "articleId": "gnews_5d1f6351f2ad3d26",
-      "headline": "34年间全球登革热病例激增34倍 - 西藏自治区科学技术厅",
-      "headlineTranslated": "Global dengue fever cases surge 34-fold in 34 years - Tibet Autonomous Region Science and Technology Department",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T07:48:29+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XTnFzZXB3YzdkX1ZUY1NBcFpTRVhCWXBkamRoOUR2U1RBMFdUdk10ZHVuSHlDSTZJZTBLNzhCWGk3SVpZYkxqVk5WTk01UlJ2eFpHZnN6WmhLYlAtLXA2NzV2RGxIMndPbUZmNmFYQVVMUQ?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "西藏自治区"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "西藏自治区科学技术厅",
-      "headlineJa": "世界のデング熱感染者数が34年間で34倍に急増 - チベット自治区科学技術局"
-    },
-    {
-      "articleId": "gnews_29ef4a47f7f4824a",
-      "headline": "江西疾控发布12月学校健康风险提示 重点防范流行性感冒、手足口病等 - 凤凰网江西",
-      "headlineTranslated": "Jiangxi CDC issues December school health risk alert, focusing on prevention of influenza, hand-foot-mouth disease, etc. - Phoenix.com Jiangxi",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T07:34:03+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpbVZFcnZXdElMR1FEa25kNXZoSXpRUk5iTGlwd2pTM2U5MlF3UzJWWF81VkpvM1BFTUVrNERGd0E0Sm16Z01XOGp3?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza",
-        "HFMD"
-      ],
-      "locations": [],
-      "states": [
-        "江西省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网江西",
-      "headlineJa": "江西省疾病予防管理センター、12月の学校保健リスク警報を発令、インフルエンザ、手足口病などの予防に重点を置く - Phoenix.com 江西省"
-    },
-    {
-      "articleId": "gnews_2d3875310bb1cd83",
-      "headline": "十二月份福州这些疾病值得关注，请注意防范！ - 福州新闻网",
-      "headlineTranslated": "These diseases warrant attention in Fuzhou in December; please take precautions! - Fuzhou News Network",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T07:29:40+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DUnpxUDJjQy1OX0loSTJRXy1VN3IxQjI2dUQ2OTdJUFd1LTVQTlZwQW03cTA3QVZweU45b3E1SGl6YV9Nd3A0OUllWWlkNHZHWVFRVG9VeVI0NUVuZlkyeVpIYUI?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "福建省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "福州新闻网",
-      "headlineJa": "12月の福州市では、これらの疾病に注意が必要です。予防措置を講じてください！ - 福州ニュースネットワーク"
-    },
-    {
-      "articleId": "gnews_df36194610006b30",
-      "headline": "这几种方法不仅不能治疗流感 有的还起反效果！很多人还在做 - 北京市人民政府门户网站",
-      "headlineTranslated": "These methods not only fail to treat the flu, but some even have the opposite effect! Many people are still doing them - Beijing Municipal People's Government Website",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T07:06:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zYVloQjhYeFNlTzdSbUluYXg5ay1xb1huYWRhcjNwVkpwU1U3Q0VkWDRGXzdnUlFPb0IxQW9XUC1QdzhmRmlqWTVmWW94Vzdkc0ZvU3FHTF8zeHFIVkhNSkhXYmRNQlVCNEQzV0RKOXlMbG55ZnVSZlQtODhCWHM?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "北京市"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "北京市人民政府门户网站",
-      "headlineJa": "これらの方法はインフルエンザの治療に効果がないだけでなく、中には逆効果のものさえあります！多くの人が今でもこれらの方法を行っています - 北京市人民政府ウェブサイト"
-    },
-    {
-      "articleId": "gnews_c2a256ffc6a75e9e",
-      "headline": "学龄前儿童为什么容易反复呼吸道感染 - 衡阳新闻网",
-      "headlineTranslated": "Why are preschool children prone to recurrent respiratory infections? - Hengyang News Network",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T05:57:02+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQXNjekRPTUxIcXZGb09kM1VWMkIxUXlYWjlaazlDdzl4VTN2N2V1WnQ0V1dkQ2ZMTWc3a2FaQmJWdHpXN0FjeFR2XzNlUm9rNW52RXlWX0RUUGJhLWhhOGhGaWE?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "衡阳新闻网",
-      "headlineJa": "なぜ未就学児は呼吸器感染症を繰り返しやすいのか？ - 衡陽ニュースネットワーク"
-    },
-    {
-      "articleId": "gnews_d6cef73d3f99b758",
-      "headline": "美国为什么不进口中国鸡蛋？除了关税还有个特殊原因！ - Sohu",
-      "headlineTranslated": "Why doesn't the US import eggs from China? There's another special reason besides tariffs! - Sohu",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T05:43:32+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWExTU4xSXpJZTE2by1GWlN3Rnk5YlVRWVVxTWttZElMQjNKTnFQbUYyS01tbkk4dVlidmppTHdrLUQ4Z3dZX0JvYXJ1UHlxc2pDLTVBOEUzQ3NhVHJRdGV3ZC1fYkRxTkN2MWt0aEhJYVNuRTlFR1ZXaGhXaXpmS3lpNlk3eDBpX1pCLQ?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Sohu",
-      "headlineJa": "なぜアメリカは中国から卵を輸入しないのか？関税以外にも特別な理由がある！ - Sohu"
-    },
-    {
-      "articleId": "gnews_2298db609e538cd4",
-      "headline": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China - Yahoo Finance",
+      "articleId": "gnews_617aaeda14c72d26",
+      "headline": "Gene Variant Helps Malaria Mosquito Adapt to High Temperatures, Study Finds - Chinese Academy of Sciences (CAS)",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T05:07:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHpybDFSU0J4SlFnS014OUpFRTI3WXY3ZzJGaHRmUWQ3eHVNRkNmdlAyell1U05ZQlQwbV9hcFYyd19UVW9zd3d5QmZXbUxfSVpFaFBraE9OS21aeTZNSmY4eG4xU3NaVF9vc25iTHE3dVljemkwNFkyV0lGTU9PSWJfb1BCdVpiYkRiU01sUG4wc2dSRU56T2lxdw?oc=5",
+      "publishedTimestamp": "2026-11-30T06:25:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1VRcUlWMW5WN0NqSHNnN1pjWjh2bFQ0bklwczhudHJTSjc0aURfOUxNaC1BUl9EWVYwZHhJU2FraEVOaDZMUDZRQW1aV04yT3pGVWlhNXMyTmo1RXpQX2NaclFNN0xHQjY1VUdUMGtacHROajJ1M0dWc25aOUN4MA?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
-        "Infectious disease (unspecified)"
+        "Malaria"
       ],
       "locations": [],
       "states": [
-        "台湾省"
+        "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Yahoo Finance",
-      "headlineJa": "台湾のギガバイト株、中国でのNvidia製AIチップ禁止をめぐる論争で下落 - Yahoo Finance"
+      "sourceName": "Chinese Academy of Sciences (CAS)",
+      "headlineJa": "遺伝子変異がマラリア蚊の高温適応を助けることが研究で判明 - 中国科学院（CAS）"
     },
     {
-      "articleId": "gnews_82b67fdbe1bf7363",
-      "headline": "JLR is struggling to sell cars in China – but it's not alone - Autocar",
+      "articleId": "gnews_b51c1f54991fe15e",
+      "headline": "Kim Jong Un to visit China at Xi Jinping's invitation - Daily Beirut",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T05:04:18+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWS1IYmU1S3JpX0NrbkRvTFVPMzdPVFJIZGJuNmlrRTlaSloydHVrZUN5RjhLTHhUd3NoYnFmUFNieS1pYUdfT050QWtGN0c0STRHVGd3Vm52SUo4SkEza1FhcHhrUGpsY3ZYQ0hmcHo0VFNfWkpIQmktY0hQT1pwcmpsaDRwaUo0eFdRNTdvRlY5UFJmb3FqRC1peFRPcTBoSmR2STNMTQ?oc=5",
+      "publishedTimestamp": "2026-11-30T06:23:36+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0hFS01rSnF4alBZdkowa1ZTRmdaRC1Ub0F1djB1Mm1pbnkxRWZ4d2NPX0I4T29GYUd1empNTHZ1TmN0UUhLcTA1YlVnNnJZNUxxZ2NYZnpXNUJnM1VuYl9mUmxrUDlZTGdEVXk3MlVfRWJGdVlkemJIcDYwQUhOTGF0YVZXZzdUNGFfVUJoVQ?oc=5",
       "originalLanguage": "ENGLISH",
       "diseases": [
         "Infectious disease (unspecified)"
@@ -914,88 +2053,8 @@
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Autocar",
-      "headlineJa": "JLRは中国での自動車販売に苦戦しているが、それはJLRだけではない - Autocar"
-    },
-    {
-      "articleId": "gnews_f194acaa11871a98",
-      "headline": "Who is Doris Tsao, the world's leading brain scientist leaving UC Berkeley for university yet to open in China? - VnExpress International",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T04:49:20+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVNCdHh5dEEtQ3ZpSnVwZlk2Sk5jUXdscEFHUkh3b1hTX0ZyZUV3dkxMbUhqWmxHZjN4cDVuRGYwMVp2VHBCMlhuSm9oSzZCTmlzUldIcmQ2QlVRTXBGbnRUTC1raHZoNDdRSmphN25uam11Ukg0ZjY3NDZ1MlNNTWFrQWUwejVEaVdZc1g0NzVXa0xIWWZBcXVaeExKNVFJTFA2OGZxR3ZRTEFHdWdqdjdyUkxPcFpLUVBkT01XOWwyb3JicWNvVExBU0pPSk9JS0dCbXBBYzRwZ05vVzd2TkNEQ1Axc1EtOEdBNldBYV9GQ0ktd2JVb2preFZINTQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "VnExpress International",
-      "headlineJa": "世界をリードする脳科学者、ドリス・ツァオとは一体何者なのか？カリフォルニア大学バークレー校を離れ、中国にまだ開校していない大学へ移籍するとは？ - VnExpress International"
-    },
-    {
-      "articleId": "gnews_4781274a2df45fe7",
-      "headline": "Gigabyte traces AI servers found in China to Malaysian customer - Free Malaysia Today",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T03:25:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUZCeUo3RmlUdTNOcEg0c1pCMkxIbEFxb0I1Vkp3OVZMTkhCdEdoMTVwYmhXVnVkU2dEcVNvZFRwc0twaVN5U1JVaENmbUFPWTJiNm92VU1iLXVDSmk5OEVSaUZQbnhoeE5PNC1NUE9lYjlVLWVlSWZfVXR5RVBnbjZMYVAxOU15LXJLanlFTzhfOVFhS0txVnhiaWNnS3A2N01QUjV6ejRhOXFHN2NWdmlsU3RQd3M5ZUh1RnVqSGRKUQ?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Free Malaysia Today",
-      "headlineJa": "ギガバイト社、中国で発見されたAIサーバーをマレーシアの顧客と特定 - フリー・マレーシア・トゥデイ"
-    },
-    {
-      "articleId": "gnews_32d8094cae37f6ca",
-      "headline": "China's factory activity contracts for a second month in November as economy falters - CNBC",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T01:39:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITG5HSzZWQ3JoQWRJZGVRRHVBRE5XNTRJbk5YZW1qR0lGZU91UVlORTlBYjYtb2FSUFZ1OHYyM2FBRHNXOVN1R09NN1N3OFBLR3RjblJCWHdweFVJYkJVbndpdHlWdWF6U0h0NmV2bmnSAXZBVV95cUxON0g2NkVDUERYWWh4a1ZtQjRUYjF5OGlfMHlmdGVHVmtLMDhyekJVT2JmbnNObUF2ZVJVMFNOamF6SGlWQjNJNjdkcEtXQm54NVdnV0d0TEVVd3RrVlpHY2lYVi1oMnA1WE5uNHQyYWtRcmdGVkNR?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CNBC",
-      "headlineJa": "中国の製造業活動は11月に2カ月連続で縮小、経済の低迷が続く - CNBC"
-    },
-    {
-      "articleId": "gnews_2f0332b03d92a6e7",
-      "headline": "中国肺炎链球菌种群动态与抗菌药物耐药性的基因组监测：GPSC1驱动的多重耐药负担与血清型3谱系扩张 - 生物通",
-      "headlineTranslated": "Genomic surveillance of Streptococcus pneumoniae population dynamics and antimicrobial resistance in China: GPSC1-driven multidrug resistance burden and serotype 3 lineage expansion - Bioon",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T01:25:08+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Wlh6bERLVU40RFdSejVyVHN4ek9ZX3doRnhNbmNBWnFXekxJMFhOYk5YVmNJVmNQaHR5UVJYRG1obFE0ZGJGV0xLekUxSThGYnEyT3YwQ3l0ZDRKVHQ0bE1uWEhXVjh3dElXb01R?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "生物通",
-      "headlineJa": "中国における肺炎連鎖球菌の集団動態と抗菌薬耐性のゲノムサーベイランス：GPSC1による多剤耐性負担と血清型3系統の拡大 - Bioon"
+      "sourceName": "Daily Beirut",
+      "headlineJa": "金正恩氏、習近平氏の招待で中国を訪問へ - デイリー・ベイルート"
     },
     {
       "articleId": "gnews_8694ba70dd38aeb6",
@@ -1018,126 +2077,6 @@
       "headlineJa": "台湾のギガバイト社、中国で流通していたとされる禁止対象のNVIDIA製チップをマレーシアの顧客にまで追跡 - ロイター"
     },
     {
-      "articleId": "gnews_c3a98ef42f7010bb",
-      "headline": "全球多个国家和地区出现麻疹疫情反弹，我国情况如何？ - 凤凰网",
-      "headlineTranslated": "Measles outbreaks have resurged in several countries and regions around the world. What is the situation in my country? - Phoenix News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T00:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzeW9QT1gxZG9qWmpHUGlGN243eFFoWjBwVXl1dzBwUEJudmlvV0VyNjBWMEM1V0I4VXlNZ1ItXzl6UElmd1ZQZHYwbUE?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网",
-      "headlineJa": "世界中のいくつかの国や地域で麻疹の流行が再燃しています。私の国ではどのような状況でしょうか？ - フェニックスニュース"
-    },
-    {
-      "articleId": "gnews_88c75eb5e7b6b2d9",
-      "headline": "山东疾控：12月份，需重点盯防这些疾病 - 凤凰网山东",
-      "headlineTranslated": "Shandong CDC: These Diseases Need to Be Closely Monitored in December - Phoenix.com Shandong",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T23:45:45+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4VzJYWGs3OHNqS3dfUDRSZWhhNERlU1dabmhVcmRNSkRHXy0zS3JWc2lLTUVnZDZfZnUwV3UzV2trZFUtMUxvdFRR?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "山东省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网山东",
-      "headlineJa": "山東省疾病予防管理センター：12月はこれらの疾病を注意深く監視する必要がある - Phoenix.com 山東省"
-    },
-    {
-      "articleId": "gnews_1bbaae541fe2a85c",
-      "headline": "黄金与瘟疫：金价攀升背后，致命传染病的死亡阴影 - 纽约时报中文网",
-      "headlineTranslated": "Gold and the Plague: The Shadow of Death from Deadly Infectious Diseases Behind Soaring Gold Prices - The New York Times Chinese Website",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T19:18:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0Z0T0dCd3pZM095X01PY09tbUFFVGZLcmYwSHJBeU15RDNMekFndVJpWVBIc2RqY2pGeTRVaHREM2pNMkhZbHMxbzVFc1U0Q0QzNkdKQXBHbjFCZjI4RF9ISTRhSzR6T0tFZ1pGQ1I0MVROZC1WU1N0N0dxQy1GeEE5X0dGMFJxVHhJTEZmcXFMY2FwR2dZ?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "纽约时报中文网",
-      "headlineJa": "金と疫病：金価格高騰の背後にある致死性感染症による死の影 ― ニューヨーク・タイムズ中国語版ウェブサイト"
-    },
-    {
-      "articleId": "gnews_31e040c452c2900a",
-      "headline": "Xi’s Politburo Purge Is More Than Political - Bloomberg.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T18:01:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTlVvWWFmYlNobTB5b3kxaHBHVGFxMV92TndVY05EX05iV3J2eUpzSEduS1U5ck1Wd3IySlBsYlZIenAwUUg5RjdWVUo0WVl6bXRmWkJ0UkF0Qmd2ZmZGcGY4MG5BeUFqY0ZkOVpvZHFVOGtPMlNLWDl2cFg3em1sa21xTk9MaFlWMTIxVjBuTWg4dndJWlFTWGVZY3RCYjM1UGNOSjlGRVJpZw?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Bloomberg.com",
-      "headlineJa": "習による政治局員粛清は単なる政治的なものではない - Bloomberg.com"
-    },
-    {
-      "articleId": "gnews_14853503239afa67",
-      "headline": "2026中国企业500强揭晓：国家电网领跑，千亿级企业增至275家 - 第一财经",
-      "headlineTranslated": "2026 China Top 500 Enterprises Announced: State Grid Leads the Way, Number of Enterprises with Over 100 Billion Yuan in Revenue Rises to 275 - CBN",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T17:07:03+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxVTZ2SUlFRjVHWlE1QmYyaXc4SktOMGpFa3ZjbEE0VHZQRDZPMDhpdEJ4Q3BUZzd3ckg2X0htTG1vMkx1TGJYeUo0UVBEMFRnbjJ3aA?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "第一财经",
-      "headlineJa": "2026年中国企業トップ500が発表：国家電網が首位、売上高1000億元超の企業数は275社に増加 - CBN"
-    },
-    {
-      "articleId": "gnews_b90dcdc661ba975f",
-      "headline": "34 年翻 34 倍！全球登革热蔓延速度远超预期 - Sohu",
-      "headlineTranslated": "Dengue fever has increased 34-fold in 34 years! The global spread of dengue fever is far exceeding expectations - Sohu",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T13:39:53+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzlfanVSZkJxTzl1MnEtLUQ0TFR1MkdORGJyQUJWRDZqTjZXU2VFRFhGR0hYRER6a3Rfd2w4a3lLNURZRV91ZGs5OFJLRkhhMHNRVGZIX0pOQm9mWlZuTXQ0QWZZZmNqeXlFRTNFTGVFXzlhbjJJTnF3WkpOak9WLW5EMjlIWG05LUFSUA?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Sohu",
-      "headlineJa": "デング熱は34年間で34倍に増加！デング熱の世界的な蔓延は予想をはるかに超えている - Sohu"
-    },
-    {
       "articleId": "gnews_05f46ed67d7919e5",
       "headline": "62人冲破1000分，四川省传染病防治法治知识网络竞答即将收官，快来冲刺夺奖 - 四川新闻",
       "headlineTranslated": "62 people have scored over 1000 points in the Sichuan Provincial Online Quiz on Legal Knowledge of Infectious Disease Prevention and Control, which is nearing its end. Hurry and try your luck for the prizes! - Sichuan News",
@@ -1158,24 +2097,44 @@
       "headlineJa": "四川省感染症予防管理法知識オンラインクイズが終盤を迎え、62名が1000点以上を獲得しました。賞品獲得を目指して、ぜひ挑戦してみてください！ - 四川ニュース"
     },
     {
-      "articleId": "gnews_1e7f778640b24d77",
-      "headline": "流感进入流行季，三种毒株流行意味着什么？专家提醒 - 温州新闻网",
-      "headlineTranslated": "Flu season has begun, what does the prevalence of three strains mean? Experts offer advice - Wenzhou News Network",
+      "articleId": "gnews_fca5f03801db1f4c",
+      "headline": "山东印发冬春季呼吸道传染病中医药防治方案 - ThePaper.cn",
+      "headlineTranslated": "Shandong issues TCM prevention and treatment plan for respiratory infectious diseases in winter and spring - ThePaper.cn",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T08:21:50+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Xa1lEb0ZpWExGWjk5MzYtNHRKT0h3OTNPNmNDMjhublo2VXUxcm1lTnVEV3VTVjVQajA3V3ZGT0dQNkxLbm12S2hBbXpoVnJxMUI5UGVudHBfLV91V3RxRE4xZmpvdw?oc=5",
+      "publishedTimestamp": "2026-11-29T11:30:34+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRY29xN012VG5jaFcxU1RGQTZjVTZtOE5xLVZWdkJNMVJhU3d0bmluemlac0l6M2s5bElDWHFNY2tNa0tMTTFkbW13M0oyUFJSRzJiNm1MZlRjUEpKZ3laWA?oc=5",
       "originalLanguage": "CHINESE",
       "diseases": [
-        "Influenza"
+        "Infectious disease (unspecified)"
       ],
       "locations": [],
       "states": [
-        "浙江省"
+        "山东省"
       ],
       "dataSource": "Google News",
-      "sourceName": "温州新闻网",
-      "headlineJa": "インフルエンザシーズンが到来、3種類の株が流行していることの意味とは？専門家がアドバイスを提供 - 温州ニュースネットワーク"
+      "sourceName": "ThePaper.cn",
+      "headlineJa": "山東省、冬春の呼吸器感染症に対する漢方薬による予防・治療計画を発表 - ThePaper.cn"
+    },
+    {
+      "articleId": "gnews_6e00d9105ecd6619",
+      "headline": "官方版！山东发布冬春季呼吸道传染病中医药防治方案 - 凤凰网",
+      "headlineTranslated": "Official Version! Shandong Releases Traditional Chinese Medicine Prevention and Treatment Plan for Respiratory Infectious Diseases in Winter and Spring - Phoenix News",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-29T08:31:59+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81cVc2Tk54XzVPdHJERERzaXhLcjdFeEoweGk1cVJtRWMyUWl3Vnc0V0hqVTRROHdWbmU5X0I0OUJZdlljdzZUTE13a3E?oc=5",
+      "originalLanguage": "CHINESE",
+      "diseases": [
+        "Infectious disease (unspecified)"
+      ],
+      "locations": [],
+      "states": [
+        "山东省"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "凤凰网",
+      "headlineJa": "公式版！山東省、冬春の呼吸器感染症に対する漢方薬予防・治療計画を発表 - フェニックスニュース"
     },
     {
       "articleId": "gnews_60e1f3bee3b14ccb",
@@ -1198,24 +2157,24 @@
       "headlineJa": "上海のHIV/AIDS流行は依然として低い水準にとどまっており、母子感染は17年連続でゼロとなっている - 上官新聞"
     },
     {
-      "articleId": "gnews_7c1cf3bff973623c",
-      "headline": "In northwestern China, a small wildcat stands up to a giant wind farm project - Le Monde.fr",
-      "headlineTranslated": "",
+      "articleId": "gnews_93ac16af8bf2095f",
+      "headline": "流感疫苗市场变天了！最新流感疫苗接种指南只推三价流感疫苗 - 第一财经",
+      "headlineTranslated": "The flu vaccine market has changed dramatically! The latest flu vaccination guidelines only recommend trivalent flu vaccines - CBN (China Business Network)",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T02:28:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGE4c0M5aTlrdVdqaldHWGtLZjJUYkstX2dqUVk5dFF2OHNESmJEeHNGVjhKOGFQQ3JkNWs0NVgzSDdOSFE0NnhvSE42akc1anhuWFcwUzJ0ZmpvbEM1cVBXMEY5UnZlT0FJRDJRNkJKN2ZOWVZSVndKUlR4ajZBZHBjaExKUm1uMjNqYVJ3Q3RLV3R0dUR3M3M2QnBuMURFaVVHd3ZYUzVMRVZJQUU1YVZ1c1ZORHRaaTJjRW01VFpqUXJDSXFteS1LUVZUeFh4NHB1SF9tQkhWZi1zVFdCMXBjZnc?oc=5",
-      "originalLanguage": "ENGLISH",
+      "publishedTimestamp": "2026-11-29T05:14:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04ZlU1LVphdHYwTWNkMXFDd0R2d0RhRlVhN24zOWVITGprTVBwSXFGbHVndE5WaF9Gak1fTlJLTjl0YldZa2hpQ2UtRmVpWDI4?oc=5",
+      "originalLanguage": "CHINESE",
       "diseases": [
-        "Infectious disease (unspecified)"
+        "Influenza"
       ],
       "locations": [],
       "states": [
         "中国 (省未特定)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Le Monde.fr",
-      "headlineJa": "中国北西部で、小さなヤマネコが巨大な風力発電所建設計画に立ち向かう - Le Monde.fr"
+      "sourceName": "第一财经",
+      "headlineJa": "インフルエンザワクチン市場は劇的に変化しました！最新のインフルエンザワクチン接種ガイドラインでは、三価インフルエンザワクチンのみが推奨されています - CBN（中国ビジネスネットワーク）"
     },
     {
       "articleId": "gnews_f69d9fe05ccb4ff3",
@@ -1236,167 +2195,6 @@
       "dataSource": "Google News",
       "sourceName": "Sohu",
       "headlineJa": "世界中の多くの国や地域で麻疹の流行が再燃しています。私の国ではどのような状況でしょうか？ - Sohu"
-    },
-    {
-      "articleId": "gnews_4d9e50428abb21c6",
-      "headline": "官方版！山东发布冬春季呼吸道传染病中医药防治方案 - 凤凰网山东",
-      "headlineTranslated": "Official Version! Shandong Releases Traditional Chinese Medicine Prevention and Treatment Plan for Respiratory Infectious Diseases in Winter and Spring - Phoenix Network Shandong",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-29T00:23:30+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84eHZBRGpFYzB1Mi1HWUVjUjFtNVh5V0FPMXV1RHZSQ0c0NkpfV1lzZ1drNFhwYXAxd3huS0FMdVZfcThfSjlEMllR?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "山东省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网山东",
-      "headlineJa": "公式版！山東省、冬春の呼吸器感染症に対する漢方薬予防・治療計画を発表 - 鳳凰網山東"
-    },
-    {
-      "articleId": "gnews_d8a7a9e80da75ee6",
-      "headline": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election - The New York Times",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T15:09:10+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUZNUlpLS29KZXdtek9BVUlqWENESXN5VUJRZGh1eWRPbDBIOVNSUjQ1QTc3Q0QycWwyRXo0eXN2SHRWQmVEYllBS0pkTDRORjlPWXMtVGdLQUhxZW1jdXp1R01GUmtsQzgwNWVYOFBQM0tFejRDcXV6WjFiSlhxbE1UMHY1Zw?oc=5",
-      "originalLanguage": "ENGLISH",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "北京市",
-        "台湾省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "The New York Times",
-      "headlineJa": "北京批判派候補、台湾の重要な市長選で敗北 - ニューヨーク・タイムズ"
-    },
-    {
-      "articleId": "gnews_68ab9141e227070d",
-      "headline": "内蒙古边关民警用坚守筑牢祖国北疆钢铁长城 - 腾讯新闻",
-      "headlineTranslated": "Border police officers in Inner Mongolia build an iron wall along the northern border of the motherland through their steadfast service - Tencent News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T13:35:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PV2NwamtqWU1UTmFnZEd4Y21WX1pvZHR4ZlJrQWRBa1dCR0NJcDByTktPc1pWSjR6Um1ueTNlMExfY20tZm9tbU5RVFVIcmJVMzJiTVd3?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Infectious disease (unspecified)"
-      ],
-      "locations": [],
-      "states": [
-        "内蒙古自治区"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "腾讯新闻",
-      "headlineJa": "内モンゴルの国境警備隊員は、揺るぎない奉仕を通して祖国の北部国境沿いに鉄壁の壁を築いている - テンセントニュース"
-    },
-    {
-      "articleId": "gnews_e60be8cf59bcd81f",
-      "headline": "新华健康丨流感疫苗接种前后有哪些注意事项 - 中国网新闻中心",
-      "headlineTranslated": "Xinhua Health | Precautions Before and After Flu Vaccination - China.com News Center",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T12:43:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MZ3FyQ2hPMmwySEZidi0yZ0hHaWxKeWM2emRiTk0zTHR3bFFzNFBOOUEtYTNWcGk3ZjFMckFoRFBfYkZ6cHhJaVBvNFl2djJaNW9TR0xtQnYwdDZOZlU3d3NaT1RmdzVWX0dJ?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "中国网新闻中心",
-      "headlineJa": "新華健康｜インフルエンザワクチン接種前後の注意事項 - China.comニュースセンター"
-    },
-    {
-      "articleId": "gnews_b3663e3121520408",
-      "headline": "流感疫苗接种前后有哪些注意事项 - 中国新闻网",
-      "headlineTranslated": "Precautions before and after flu vaccination - China News Network",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T12:42:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfQnRvZ1NIYnJmbXFLNHNiWnVqLV9fLUZlckFDOHJtYmtlbFZFMGxFQkI4dlJqSTB3M3cyaUlrQmVzcHNaQWk5SEtyZktIU3RyVTN3VUhBY1h0aGlGV0xGQUViN2dGVFJSRWhVVU04RWVFQ19BU2c?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "中国新闻网",
-      "headlineJa": "インフルエンザワクチン接種前後の注意事項 - 中国新聞網"
-    },
-    {
-      "articleId": "gnews_873f3e0236229c5e",
-      "headline": "新华健康｜流感疫苗接种前后有哪些注意事项-中国吉林网 - news.cnjiwang.com",
-      "headlineTranslated": "Xinhua Health | Precautions Before and After Flu Vaccination - China Jilin Net - news.cnjiwang.com",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T12:16:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wXzdRX0tnN25yWnpudlB0RHBfVlZnNG90VG5JTktreUU0ckJYODlmRnBaMU11WVMyV0RkN0xWdUs2SUF4aWNnc0NYcVJoZTZabnZudjVweEM4dXlzY0xZ?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "吉林省"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "news.cnjiwang.com",
-      "headlineJa": "新華健康｜インフルエンザワクチン接種前後の注意事項 - 中国吉林網 - news.cnjiwang.com"
-    },
-    {
-      "articleId": "gnews_7308682875373334",
-      "headline": "得了流感到底怎么用药？这件事做错反而加重病情→ - 中国日报网",
-      "headlineTranslated": "How should you take medication for the flu? Doing this wrong can worsen your condition → - China Daily",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T11:15:55+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51VGtzcVJnVWNaVk9faEdHYmFaV2o5UTZzUHloaTlLOTZET0prd1Nlakx5QS1NbGdUSEJKS3lsUWMwam0zUXNUNVV5UjhtbkdYeWZhbF9EajBwTENaelRqcFFUaVM3WFRnOURrSklLd21ESDZuT3g0X1lCRU4?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "中国日报网",
-      "headlineJa": "インフルエンザの薬はどのように服用すべきか？間違った服用方法は症状を悪化させる可能性がある → - チャイナ・デイリー"
-    },
-    {
-      "articleId": "gnews_915323c7eed5c7c9",
-      "headline": "6~71月龄都可接种！手足口病疫苗选Vero还是人二倍体？ - 凤凰网",
-      "headlineTranslated": "Hand, Foot, and Mouth Disease Vaccine Available from 6 to 71 Months! Vero or Human Diploid Vaccine? - Phoenix News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-28T08:10:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hWXY1eUw2ZDM0MUJRXy1IZnJsaTFVTnAxRXNwQ1JxY09nLWtlMmtRd1dZS0RaaThfNEpYSkNfUTZIMkJJMTJLZEtCbV8?oc=5",
-      "originalLanguage": "CHINESE",
-      "diseases": [
-        "HFMD"
-      ],
-      "locations": [],
-      "states": [
-        "中国 (省未特定)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "凤凰网",
-      "headlineJa": "手足口病ワクチン、生後6ヶ月から71ヶ月まで接種可能！ベロウイルスワクチンかヒト二倍体ワクチンか？ - フェニックスニュース"
     }
   ]
 }
