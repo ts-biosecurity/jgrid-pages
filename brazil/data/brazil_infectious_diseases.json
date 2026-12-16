@@ -1,53 +1,532 @@
 {
-  "generated_at": "2026-12-15T21:21:18.562651+00:00",
+  "generated_at": "2026-12-16T21:18:23.099430+00:00",
   "date_range": {
-    "start": "2026-12-12T21:21:18.562651+00:00",
-    "end": "2026-12-15T21:21:18.562651+00:00"
+    "start": "2026-12-13T21:18:23.099430+00:00",
+    "end": "2026-12-16T21:18:23.099430+00:00"
   },
-  "total_articles": 35,
+  "total_articles": 51,
   "translation_status": {
     "status": "ok",
     "languages": {
       "en": {
-        "requested": 35,
-        "available": 35,
+        "requested": 51,
+        "available": 51,
         "missing": 0
       },
       "ja": {
-        "requested": 35,
-        "available": 35,
+        "requested": 51,
+        "available": 51,
         "missing": 0
       }
     }
   },
   "state_summary": {
-    "Brasil (estado não identificado)": 14,
-    "Pará": 8,
-    "Goiás": 5,
-    "Paraná": 2,
-    "Sergipe": 2,
-    "Rio Grande do Sul": 1,
-    "Alagoas": 2,
-    "Bahia": 1,
-    "São Paulo": 1,
+    "Brasil (estado não identificado)": 22,
+    "Bahia": 2,
+    "Pará": 7,
+    "Alagoas": 5,
+    "Paraíba": 2,
+    "Goiás": 9,
+    "São Paulo": 3,
+    "Paraná": 3,
     "Minas Gerais": 1,
-    "Espírito Santo": 1,
-    "Paraíba": 1
+    "Sergipe": 1,
+    "Espírito Santo": 1
   },
   "disease_summary": {
-    "Dengue": 20,
-    "Mpox": 4,
+    "Mpox": 16,
+    "Dengue": 22,
+    "Chikungunya": 3,
+    "Doença infecciosa (não especificada)": 8,
     "HIV/AIDS": 1,
-    "Zika": 1,
-    "Chikungunya": 2,
-    "Doença infecciosa (não especificada)": 6,
     "Yellow Fever": 2,
-    "Measles": 3,
-    "Influenza": 1,
-    "Avian Influenza": 1,
-    "COVID-19": 1
+    "Measles": 3
   },
   "articles": [
+    {
+      "articleId": "gnews_825f688a3f23d904",
+      "headline": "Brazilian director’s death at 30 puts mpox outbreak in spotlight - The Straits Times",
+      "headlineTranslated": "Brazilian director’s death at 30 puts mpox outbreak in spotlight - The Straits Times",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T21:02:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2E4RUt6RnhMT1BpYU93bjVBT3RfMWpyWFEySkNuYWtQY1dvUHhVZTlvVWpDOEV1MEZHd3NBUElqcDFPMmZ2cXZZaThoY2Z1ZFM1ZWU2LWtqQUs2T0swVzJkd3lvbUd3bUFpWWZZOGRnaGtuelR5N0w0TE9JMU4zN0U0dWhycnNOb0ozQW1nUmxyUGVFTWVURG14RTBEQndkMExqYUw5dmI?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "The Straits Times",
+      "headlineJa": "ブラジル人監督の30歳での死去がMPOXの流行に注目を集める - ストレーツ・タイムズ"
+    },
+    {
+      "articleId": "gnews_fb9863f651331767",
+      "headline": "Brazilian director’s death at 30 puts mpox outbreak in spotlight - Internazionale",
+      "headlineTranslated": "Brazilian director’s death at 30 puts mpox outbreak in spotlight - Internazionale",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T21:01:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYm1BSzdnemw0NG5xU1R1WXRzLTBZY1dHSXlkbUQtSFppUTBabjRCR08yTnctelE2U015SE5UWmM3blNEVURva2QxMmV4a1dJeXR3Znk4a19sMGhyaWNZUnQ3Vmt4OS1LS2VaLXZ1STdMYUtScmwxX0xvOXJJQmppYTBxbXQwQ2FMVVVyaFFhV1R1NVlreVlNVEpjOVBGRVFKMGkxVE1wajR2WDQwcUgwbkE1V2Q5ZUFVdXB5UzY5N1MwSVBzOGZZ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Internazionale",
+      "headlineJa": "ブラジル人監督の30歳での死去がmpoxの発生に注目を集める - インテルナツィオナーレ"
+    },
+    {
+      "articleId": "gnews_e3ea17cf4e4aecf5",
+      "headline": "Mpox: Brasil chega a 3 mil casos em 2026; o que explica o aumento? Infectologista responde - Brasil Escola",
+      "headlineTranslated": "Mpox: Brazil reaches 3,000 cases in 2026; what explains the increase? Infectious disease specialist answers - Brasil Escola",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T20:46:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPREJ6MnNSeTBaLURBeUpLR1ZTcFQxNzhjeDJ0d20yc2o4MzBGWTJvZmxmTEFxekZRbHo4RTBFc0c0dVNiNWRSS1otOHpIcWVpTm8xSjBaOFB0RWRPbjBOSDRzdGY2cFFmWURtcGNvZmRpTnJnM2J5Vm03Smx3Q1BlYjd3RWcwWUh5S0M3cXp1b01naE5pY3FjU1VqUWphWlEtUE9DdjhpM1FVR005QW5VZ2V6SkbSAboBQVVfeXFMT1UxX0E2elF2T1VqWFJlQnJrN1g2dElHSGtid3AxTDlzRUNFbDc3VVZobkJMaFVfeWJwak15dU15bEgxMWpXdmlBSDl6OUw2NkpITXJndmlTOGdHUy10c081b3JLdDM1dEZuZkRvN01KVGZJUWZfajhlMEtMX2R0NU5iUE5kVVpQbjFsX1BsUDRZY05zNHBQT3gyMVVKQzVscjNvaWs2QUVodVJIUzE2QnFSTmI0b256NUhR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Brasil Escola",
+      "headlineJa": "多発性痘（Mpox）：ブラジルでは2026年に感染者数が3000人に達する見込み。増加の要因とは？感染症専門医が回答 - Brasil Escola"
+    },
+    {
+      "articleId": "gnews_0748ba25d3660bd3",
+      "headline": "O que o El Niño tem a ver com o avanço da dengue pela América Latina - Folha de S.Paulo",
+      "headlineTranslated": "What does El Niño have to do with the spread of dengue fever across Latin America? - Folha de S.Paulo",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T20:44:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODNmZGxpWEFMZklGSWo4NjhHSnNTT3o1aTBjWGU4SmFkQTREdmVTZkw3Y0pxQl9xSms5YWJQTk9OR0taME1tWlR2d29CVEloMUxWdFA3bk9lYUFRZ2NLM3ZRS0x5azRQb3dxMy0ycHFuNlJ1VUxaeTR2NFlhMjBHRV9ETHN3YnNRNTZJVy04V2N3T05CZkJxU2djaWM5eE9VNHM0WTgzUmVrZUJTSHVobzNqUGY1MzJ1YUpmX2J1VUd2M2h3Q3laVg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Folha de S.Paulo",
+      "headlineJa": "エルニーニョ現象はラテンアメリカ全域におけるデング熱の蔓延とどのような関係があるのか？ - フォリャ・デ・サンパウロ"
+    },
+    {
+      "articleId": "gnews_83c3e96eef9c9371",
+      "headline": "Boletim semanal das arboviroses registra 24 casos prováveis de dengue - reconcavobahia.com.br",
+      "headlineTranslated": "Weekly arbovirus bulletin reports 24 probable cases of dengue fever - reconcavobahia.com.br",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T20:03:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmtEcFdDSjJWbXVfX1FjWGg1WGprVjhIMmpjeGRQdVlzbXRIZUYyM2pWeDBvQl9xU29IR3lxT2o4VTcwcFM2WXNWU0dWNEpJVGd2YjByM3lqbUlxY0tGcnNjUVdBeG5CdXpYNWRfZ21DTTd3V3NZQ3hraFVBeXRIM0pkaVYtTmd5NDhfRDhyZlVYME10MjlFSnY5ZDB0c3hXTUJkWHB6YlJzRm5PSmNmWE9mcw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "reconcavobahia.com.br",
+      "headlineJa": "週刊アルボウイルス速報によると、デング熱の疑い例が24件報告されている - reconcavobahia.com.br"
+    },
+    {
+      "articleId": "gnews_f734e2c48028c9d3",
+      "headline": "Casos de mpox quase triplicam em 2026 e chegam a 2.932 no Brasil - Poder360",
+      "headlineTranslated": "Cases of MPox nearly triple in 2026, reaching 2,932 in Brazil - Poder360",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T19:57:38+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFduT0dvMmxCOU5ia3ZmRmFNRFpJTnZzS2lpcGxBYlVPTk9aWDdkaE92WVE2bFNVcm9LWVU1dWM5cGtrdkx2UUtvV240MlZtR0dzTHVNbnRTY2w1N1BKa0dlYUpIemRkYUotV2l1Uy1lYno1Q3pDX0FmdWo2VFl1RWp6WFFDbHcyOThBLUY5ZThDZnQyNEkyZWZoaUhtVmdoRGpiUWw1OGg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Poder360",
+      "headlineJa": "ブラジルにおけるMPox症例数は2026年にほぼ3倍の2,932例に達する見込み - Poder360"
+    },
+    {
+      "articleId": "gnews_801f035b5beee069",
+      "headline": "Mpox avança no Brasil, mas vacina não é indicada para toda a população; entenda quem pode receber - noveen.com.br",
+      "headlineTranslated": "Mpox is gaining ground in Brazil, but the vaccine is not suitable for the entire population; understand who can receive it - noveen.com.br",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T19:21:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkx3Wm9MdHBZRy0tTzlYVV9VbE9wTjdNVi1mREczaklXTUE0eDNDUTM2VWd6cGhGSy02MWZfdXdnWUZqTG1MUVA4LUwtWndXbjJrVmZ3ZFRwdDhsd1ZXdjFQVmZYM2VzSi1jMlJNVVZ2WG9jLW8tSXBPdGt4RjVINUJEcEZxM2RjemFpQmJodFE3bnprd0JNWGVtRHB6eXQxMmVxLW1VMndxOWF4dk5Lb1ltR29WazRVbE8zSVVXYTkydEt1Zjd6bENFYTI5Zw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "noveen.com.br",
+      "headlineJa": "ブラジルではMpoxワクチンの普及が進んでいるが、全人口に適しているわけではない。誰が接種できるのかを知ろう - noveen.com.br"
+    },
+    {
+      "articleId": "gnews_cd5a2ae492a0bc0f",
+      "headline": "SP confirma 2ª morte por Mpox do ano; estado já contabiliza 932 casos - CNN Brasil",
+      "headlineTranslated": "São Paulo confirms second death from Mpox this year; state now counts 932 cases - CNN Brazil",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T18:37:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl95MElhWGZSQURoc2lDck1OYm90UmlQaHdHSWNXMTBuVjd3U2FYc2lGQmpDN21qQkZ2STM4SHFFTzNobW94WVd1UjZzNUJ5ZTF2azRuV3g4RXR3U3FQQzJmMmdZeElodHlvdnlOM3lBSjBJMUlNZWpjNnRaQnBwYl80bzdZZkFreGw5QzBtU2RyVzI5WkstV21yR2FQTDMtVlBOaDROdw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CNN Brasil",
+      "headlineJa": "サンパウロ州、今年2人目のムポックスによる死亡を確認。州内の感染者数は932人に - CNNブラジル"
+    },
+    {
+      "articleId": "gnews_feec2488c7152d2d",
+      "headline": "Prefeitura de Maceió intensificou ações de combate à dengue em 2026 - Portal AL 7",
+      "headlineTranslated": "The city of Maceió intensified its dengue control efforts in 2026 - Portal AL 7",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T18:23:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNek1yUkZmWWprZlFzNlVGV01iZ3pOV2duN2gzNHBaTFhQQmNOXzZ4V0Mtc1lSYXhOQlBxVk9YbmdfQ1ZOUndfZVpsOFhHWW03STJidGNYUk5iU1llQ1hQck9VTlFSbHdIZENYN0doUFV6dEtDT1hIZnFONWNPdkdkbmRXNmdiaGctc1dRdC1GYms3Q1RZVXhEUg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Alagoas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal AL 7",
+      "headlineJa": "マセイオ市は2026年にデング熱対策を強化した - Portal AL 7"
+    },
+    {
+      "articleId": "gnews_9f6d70d959001775",
+      "headline": "Casos de Mpox aumentam 650% no Vale do Paraíba em 2026 - CBN São José dos Campos e Vale",
+      "headlineTranslated": "MPOX cases increase by 650% in the Paraíba Valley in 2026 - CBN São José dos Campos and Vale",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T18:06:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFJJZXkwX0NTZkhlUDNSMHZmZm8zQU9TQmEyLVNJQng4c3dIMy14SlFzRDhyTEV5bmkyQ0tReVhFYkxxblB1bVZDVi1tNC1fYXhCWjVnTFBraHJRWnAtSk11Qm0zM2I3RjQ0dUpydUNpdjhfbFhmOE1sbS1ySW1NWXdvdEt4ZHoz?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Paraíba",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CBN São José dos Campos e Vale",
+      "headlineJa": "MPOX症例は2026年にパライバ渓谷で650％増加 - CBNサン・ジョゼ・ドス・カンポスとヴァーレ"
+    },
+    {
+      "articleId": "gnews_469203ba09f516f6",
+      "headline": "Calor e chuvas aumentam risco de dengue e chikungunya e exigem atenção redobrada em Goiás - Curta Mais - Goiânia",
+      "headlineTranslated": "Heat and rain increase the risk of dengue and chikungunya and require extra attention in Goiás - Curta Mais - Goiânia",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T15:50:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiYW1WemZoYktuOEk3SEhuZWtpOTJxN1RETUF5ek1obFZVYi1NbTgtLXhGdXhVX1BIRVBwRXdVVmM1NHluMmJ6UTVkWG04bDNsdVhUUm5OZGVWX04wWkd6NEFMalpzMVZpcXR1N0dtYw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Curta Mais - Goiânia",
+      "headlineJa": "ゴイアス州クルタ・マイス（ゴイアニア）では、暑さと雨によりデング熱とチクングニア熱のリスクが高まり、特に注意が必要です。"
+    },
+    {
+      "articleId": "gnews_9aafb6ea0f66c7fe",
+      "headline": "Suspeito de tráfico e porte ilegal de armas é detido no Santos Dumont - BNews Alagoas",
+      "headlineTranslated": "Man suspected of trafficking and illegal possession of weapons is arrested in Santos Dumont - BNews Alagoas",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T13:35:54+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU5ybExSX1EwcVdVdVBvNkZTcVUtSXJNYm5mdXdFUnBtTFFXWGhyeGk2eE5XdVJzelk5cmRydFIyTkZzVzNMcG9JR1V1SDhibi1KMFE3OE9aQTFjT0FPaFlxMG42Tk44UGRhZ3VzT3pzX1lwdnZiVHRNR09mcHFEek5ZbmZrcmh5WW1LUkk5eFVlVUI0ZzZkWTI1UkhfOFpwei1wWS1BVFM3WWJTa0NJQnpQRDRGQk8tYzdnRXZPQU7SAcYBQVVfeXFMUHMwQ3p4WFZnQVc0RTN5dEFCR21GTko1bXJtemNFcEtweEFNSjNtYnR0UkJYTEx0QWphWTJDMW5Gd2FDbkF2WjVLRERKdi04T1BZeDdyTW1zVzV6Q19iUEFsN0JCWXRkU1hFRlVEbVZyaGVRb3VEblk5bU9DUG9YWUQ1ZTl2dFhJeTNoNlA2TktFTjVkWnIyUWN4ZVhweDd3SEI0V0J1X3hKUHo1a1loUFlld0xCb25vb0w3V0xHT0FYQVI3aVJB?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "São Paulo",
+        "Alagoas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNews Alagoas",
+      "headlineJa": "麻薬密売と武器の不法所持の疑いのある男がサントス・デュモンで逮捕される - BNews Alagoas"
+    },
+    {
+      "articleId": "gnews_a6dc7a191fe32daa",
+      "headline": "Maceió intensifica combate à dengue antes das festas de fim de ano - BNews Alagoas",
+      "headlineTranslated": "Maceió intensifies fight against dengue fever ahead of end-of-year festivities - BNews Alagoas",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T13:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVR1QlVqempMbmpweXc5VnlUR0IySW9mOHNJUUhtbnEzcmFRNTQ2N0FiM3ZsREJFcFNvb1RqUDFSQkdEeVotc25YcGxVMXZRT2Z4YzlCbF9NTm9hQWtZdHhYNlNyZGh5OUdtY2ZFMFhRMzAwV241eGNCWlJjRGowU2UyU05UOUt4Wm9qQ0lCdkkwUFNjejRheExxMFZGbVE2TTA4RUpqMFhFUVRxMFR3bTk1cWVXSHdHUno0Z2ZrbkfSAcYBQVVfeXFMTTk5bFQxLUVVaWtxVVFqeERZcGRtU1ZkTzN6LWZ0TzB2OVdtV0hlT19ONlBGa0tzdldzeXAzM1c5ZzNnZjNiLWRMZmRmYmEtQ1V3X3NzUExuNi1XeG51bTMyN2x3NGc4bFB1NDM4UVUzM0I0MFM1S2FrNG1INnF0d2dxbmhIZUlwRmdYdVNrdkh1VENXTy1yWHhobDFEUTMtdEtrR2ZZWWdGNnp4c001OXh6VU0wWnhWX3hVQW1MRmx5MTlnWlJn?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Alagoas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNews Alagoas",
+      "headlineJa": "マセイオ氏、年末のお祭りを前にデング熱との戦いを強化 - BNews Alagoas"
+    },
+    {
+      "articleId": "gnews_b0dc55148b5913f9",
+      "headline": "Motocicleta roubada: Dois homens presos no Benedito Bentes, em Maceió - BNews Alagoas",
+      "headlineTranslated": "Stolen motorcycle: Two men arrested in Benedito Bentes, Maceió - BNews Alagoas",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T13:03:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3RpclZ5SUtSdlozUUlSaXd5SmNzSk9TVWtfSXNtSFFIYl90cHZ1VW1RU3Azc016dWItaWdJOGI4Uk1RTWUyZE11cTlvZ3RBWHRYcGpqejltTHdjU0poVEdOeWpGZHZhTmJKQk9Ua0pXb3ZOTEEtOG5ZaUs2eGQ0RUxtOTJFRW1MU0JBQzRMd3FyeUFqcjJjS2pRQVFmNURpbDZURE9KWFJnRWNJU1B3bDl0YWtxT3ZpQ29qZF930gHDAUFVX3lxTE85NktRVFBSbEdaa1ZnNF9MSzBHQzlHbzFkWWVjRFl5R1NLRm01UXZtbFhHczdyTlVYaWJ4WFZxTzdoUXkyZkxTRk9vbWV6RWs2NVBldjhZb3F1NjFnbFcyRTVhamVjeFhUTjhTME42RzJTMkRnd0pYUE1JMHpQb3N6NVc5dGY5Vm81bGo0a2h1VzBmUGpqSFRCUVVPbnd2ZGpBVU9OYlVJSmNxZmkzV2FGbm1VLUJRWWtydnlEVnYtX1k3Yw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Alagoas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNews Alagoas",
+      "headlineJa": "オートバイの盗難：マセイオ州ベネディート・ベンテスで男2人を逮捕 - BNews Alagoas"
+    },
+    {
+      "articleId": "gnews_9a9fc11fd474f360",
+      "headline": "Tecnologia da Fiocruz contra dengue vai beneficiar 11 bairros de Maricá - Gazeta 24 Horas Rio",
+      "headlineTranslated": "Fiocruz technology against dengue fever will benefit 11 neighborhoods in Maricá - Gazeta 24 Horas Rio",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T13:00:27+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDY0a3hLTnlWSXllVDd0eC1RYmVlZUpZYkNnMkoxaDk2YklGRnFBc2FVS1pQZUJZS2NReFZVTU1QOHNRaFVITmVHY3JtRTE0WjFhTDBsZy14c21lUGFjTjRIWXhKcDg5TnE2NkVBemNIVUZSMHZGLWJnbUYwdG51Q3NMM0Y3VmJSblFoVmowWktsT0t1RVQ1OW1fZjVkTXE1TS1UZ2xlLTNQYUxpT1VFamJIeGs?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Gazeta 24 Horas Rio",
+      "headlineJa": "デング熱に対するフィオクルスの技術はマリカの11地域に恩恵をもたらす - Gazeta 24 Horas Rio"
+    },
+    {
+      "articleId": "gnews_3c5082a677aac20e",
+      "headline": "Casos de mpox no Brasil quase triplicam em relação a 2025 - Gazeta De Varginha",
+      "headlineTranslated": "Cases of MPOX in Brazil almost triple compared to 2025 - Gazeta De Varginha",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T12:03:39+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmF0UW5JYnAwTjNtQlRoQ0pCcm9BT1VoMUd3ZUZjVXZadTg3Z0IyWEtHWXBKc2x0UHBScVR2SHVxa3VqVjVHS1lHNTBvMks2NFV2cVRfSmFmVkZ0WVpseEhFNkhsUEJkZ0lPWXBQZjV1aFlmczljc2s4aXNvbTNTcDNSTjY5QXRIQU5ZQ25VeFVMMlJObHNNSjhOZTFKOGcxemNJLVAwWUNKTXpj?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Gazeta De Varginha",
+      "headlineJa": "ブラジルにおけるMPOXの症例数は2025年と比較してほぼ3倍に増加 - ガゼタ・デ・ヴァルジーニャ"
+    },
+    {
+      "articleId": "gnews_063e5f6ea195e0a1",
+      "headline": "Mpox: Brasil registra quase 3 mil casos em 2026, número é quase três vezes maior que em 2025 - Portal UAI",
+      "headlineTranslated": "MPOX: Brazil registers almost 3,000 cases in 2026, a number almost three times higher than in 2025 - UAI Portal",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T11:40:44+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnd6Rll3akMzNXM4M0FyU2RPZzdHY201dGN6a0RXaHpjTl96OTBfUjVmU0hMTDBuelFXeHJ1cl8zLVVNWEJiM3k1V0dPVmR0OW5ULVdlTXM2NXZ0ZmsyMGxZXzlGYnJXbURLTDJIZGsyTnhSRk5Gc2g1TTE1MExmam9Dc9IBiAFBVV95cUxPMnowNnV3SjFFOGlXbGVWQUY1WEd3MWZ6TlIzVlpxSXF5SllaRWk3VWk0cm91MmNtSlZtREtuUmYtRWQ5cjRuRy11NV91RmRFY0Jrc3NYd0pBMFhMTW1jX0JDLVBqYUM5TENEanJFLW5kdnVxRGgyeG9tSlVwN3hYRWowdU9lYVBf?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal UAI",
+      "headlineJa": "MPOX：ブラジルでは2026年に約3,000件の症例が記録され、これは2025年の約3倍の数となる - UAIポータル"
+    },
+    {
+      "articleId": "gnews_041fef17a3fa6b69",
+      "headline": "Brasil registra quase 3 mil casos de mpox em 2026 - BNews RN",
+      "headlineTranslated": "Brazil will register nearly 3,000 cases of MPOX in 2026 - BNews RN",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T11:11:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0hqNkM4bkQ0YjJaMS11LWd0Vy1MVDVTNURVVWFqM3NXdFREZFRFa1pmTDhnYU9sM3VfSTltdDVGUEJDVDZjNlNYRHMxYlUtRDlnaF9ZN2dDanVGaVktNWtHRElBSW4yTTJWSTBZWXJhTlNLeS1zVEJWM0UwcjdtTWYtT1ZGbThtUndjbzg1TUpQSGV5WnpPcHRucGHSAaIBQVVfeXFMTXFIcHZUV3V0QVNxTjB5YUxPSEdyZjhNTGNVWjh6OFA3eE9VTHo1enpKYVlXSmhhWmlxdEhiSGtZMXBLS3IzWnpReHFvNjVkQndTVlA2dEd6eGE3ZW9fZVVodUxiWEVQTDR2WjRSQmdEY2NzZGR0Nld5VS1JakV4NGFZRWkxcUw1YkcwZldpbVU1REZfWGY0NTZGYWNzakt1Q0lR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNews RN",
+      "headlineJa": "ブラジルでは2026年にMPOXの症例が3000件近く登録される見込み - BNews RN"
+    },
+    {
+      "articleId": "gnews_f8819a7022e62672",
+      "headline": "Brasil registra quase 3 mil casos de mpox em 2026 - Maringá Post",
+      "headlineTranslated": "Brazil will register nearly 3,000 cases of MPOX in 2026 - Maringá Post",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T07:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORno3ZWhDV0cwei13cjJ4RXNKb0NRY1JVWUl1Vlh3MUwtczh6Y2NUNjBmSlNIYnp1UG1aVWxOb2c1bXlfb2FZUV8wU1pLbkttSHFwTTZxVWJIZFItQUlRSF9yR3ZQaFZSazZuUEFNaFNzS1BSTHhVS1gyd2ZrRzNfbXJxU3pnQ01xX0FHMjJCajJ5dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Paraná"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Maringá Post",
+      "headlineJa": "ブラジルでは2026年にMPOXの症例が3000件近く登録される見込み - マリンガ・ポスト"
+    },
+    {
+      "articleId": "gnews_4c63829ff7fe0959",
+      "headline": "Mpox: o surto da doença no Brasil e quem pode se vacinar - BBC",
+      "headlineTranslated": "Mpox: The disease outbreak in Brazil and who can get vaccinated - BBC",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T03:36:37+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDZ3Qxal92Ri1yLU1nekpwV1lKUXNaTHRFRG9ySFB6aEl4SjRRM3dkTkx4emg4Z3hIdXc5cmpUaWs5STNSRDdNNG1xUEZVQndMTjVkNUZpWHZnSnRSQ3JzRk5uSdIBaEFVX3lxTE5ZaWg4QkpHNXlQQlpxWUJOS3BRR0ZjeTBWbzl4THl0eENvSUpUSTFnOVh3YVpIdzNRekdaSzRhRWowdjJ4NE1qLV9QNkJ0SkYzVmcwdjNGWTZFSmZiOTV0QU1vVWZaUENi?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BBC",
+      "headlineJa": "ムポックス：ブラジルでの病気の発生状況とワクチン接種対象者 - BBC"
+    },
+    {
+      "articleId": "gnews_e4f72ab1333e9358",
+      "headline": "Período chuvoso redobra alerta: agentes de endemias intensificam ações de combate à dengue - TVC Brasil",
+      "headlineTranslated": "Rainy season heightens alert: public health agents intensify dengue control efforts - TVC Brasil",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T23:05:51+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVAwRXZzV2JsOUZLRW05X3VZbjJxbURWejNKZ0w2LW5hdWZxT1c2bVl2SS0xUnk5V3NieHAtR1phYXJBUVUtTXdtNWU2alYyZEozUTNsTU9naGFBVEtjWG1iV3BBV2ZmU0lBVEdMZDBqUVh2aWlkcnVFcllGOEo5TjRQb3liYjNxRlBEYmh5dTU5NllFcWdyR2Q0cnBPZGRja1YxVUVaRlhGSWhXcUFDdkx4b1RIamt2REgzRk1SM2FNTjNIUmlr?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TVC Brasil",
+      "headlineJa": "雨季到来で警戒レベル上昇：公衆衛生当局がデング熱対策を強化 - TVCブラジル"
+    },
+    {
+      "articleId": "gnews_e088ef4b0996314a",
+      "headline": "Goiás paga R$ 213,6 milhões em bônus a profissionais da educação - Diário do Município Anápolis",
+      "headlineTranslated": "Goiás pays R$ 213.6 million in bonuses to education professionals - Diário do Município Anápolis",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T21:58:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWVZN3FQZjF1eVRJeDU5QzZhdjBZY3lwaDZLWGhHUUZ0RGpTZ2NCVFJIOHJXdnZXSTBvRmctM3ozNzdCNEg3WHBRNTdydEtJdTdJZndDU0Q5MXlhOGVFam1WMVd0YllyN1dscXZDRjZENFRSdU1oSElGWFRwN2N4TnZnMEVQREVIYmVibXdobFAyQVdRN2ozT092b3BKMkNubVVOcFYxcFl0UTg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário do Município Anápolis",
+      "headlineJa": "ゴイアス市、教育専門家に2億1,360万レアルのボーナスを支払う - Diário do Municipio Anápolis"
+    },
+    {
+      "articleId": "gnews_9ace2ae5f13a0a3d",
+      "headline": "Mpox: Brasil se aproxima de 3 mil casos no ano; quatro mortes confirmadas - CNN Brasil",
+      "headlineTranslated": "MPOX: Brazil approaches 3,000 cases this year; four deaths confirmed - CNN Brazil",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T21:31:45+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFBEbHZUS3Q1NzFXR2w0c1pmaHIyYnZucVhpXzlSaXBxY0NObWJyZTNPOVdxOFlMbzQ5NDBpU0Z1TTVKRXgwUTNtOHJ2bDFjYTQ4V2tyeTRaNGstMGxheFU3LVhvdjlIVlFQenJzcGZoTFV1cXN2SUJmZG5jR2hyX19nd2RMRnoxTUxPTmg0X2F0bTRHMW1seUNUbGhYWTMtV2dacjVIcDB5TGFKcDlERWlvZ0tQZzIx?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CNN Brasil",
+      "headlineJa": "MPOX：ブラジル、今年の感染者数が3000人に迫る。死者4人を確認 - CNNブラジル"
+    },
+    {
+      "articleId": "gnews_9930e1b22ab677d4",
+      "headline": "Médica, técnica de enfermagem e presidente de fundação são indiciados por surto de infecção ocular na Paraíba - ClickPB",
+      "headlineTranslated": "Doctor, nursing technician, and foundation president indicted for eye infection outbreak in Paraíba - ClickPB",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T21:23:25+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wbHZqU3l1TVZxZkg1X01NX0NmMGhvSEZRdWRMUVJmYjBRajZ1SUs1VmZfRklZSHY4NHQyVUIzVEpjemhJSWdMLTRHb05DWDZEemxXQUV4cG45clJwa3JzMFJCNFoyZFNfRGtCQ2h3S283elVramdocg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Paraíba",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ClickPB",
+      "headlineJa": "パライバ州で発生した眼感染症の集団感染で、医師、看護助手、財団理事長が起訴される - ClickPB"
+    },
     {
       "articleId": "gnews_95a86a7fc998edbe",
       "headline": "Casos de dengue aumentaram mais de 12 vezes no mundo em três décadas - Afya | Home",
@@ -69,24 +548,24 @@
       "headlineJa": "デング熱の症例数は過去30年間で世界的に12倍以上に増加 - Afya | ホーム"
     },
     {
-      "articleId": "gnews_0263447cd16d73d6",
-      "headline": "Mpox no Brasil em 2026: veja o balanço de casos, mortes confirmadas e quem pode tomar a vacina - Muzambinho.com",
-      "headlineTranslated": "Mpox in Brazil in 2026: see the balance of cases, confirmed deaths and who can get the vaccine - Muzambinho.com",
+      "articleId": "gnews_52ce708a7ada7395",
+      "headline": "São Paulo confirma primeira morte por mpox em 2026 - Portal Terra da Luz",
+      "headlineTranslated": "São Paulo confirms first death from mpox in 2026 - Portal Terra da Luz",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T18:17:14+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUzBQbHNFS21MaS1mazZ1LVEya2c5eENuQ3l6Umlwc2pmYTdPcTZ5ekJOUFkyU2ZJNTlqa0t3aEFUakxBcGFwUXVHMXVRTzhGRzdRVEVNa3VhMHFQV3pEaUIySHpKMmpwdFQ0bTU0Vi1XX2p0cmZPUEJBY2RLcHN4UGZ0OV83Znlsb2NhcjBtQktkUjNqa3RCaG05OXNKb19uM1NzUGc2d010a2EzbVVOal9CUnlOUW9PQ1BqSl9iVzVwa2FJV0VKQzZR?oc=5",
+      "publishedTimestamp": "2026-12-15T18:34:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWg1eHhVaVpBd1dfZUxjRWw4RGNEQXN3TWlNREtfQ2NJa0UySmNvTnBZdzFidUJvX1RTeHNTUnhKYmRfMTVldEhiWHo1T1BPeFZiVUhnU09HQjhXVFhOOEk4TGZGaTNMcXRYTnFQX1hScmNlOG9tS05yVTZwQ0tzcHItRWJ4a3BPRDFDSjZ5amd2YXZkcDI0cm84ZHZ2dVRC?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Mpox"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "São Paulo"
       ],
       "dataSource": "Google News",
-      "sourceName": "Muzambinho.com",
-      "headlineJa": "2026年のブラジルにおけるムザンビーニョ感染症：症例数、死亡者数、ワクチン接種対象者に関するバランスをご覧ください - Muzambinho.com"
+      "sourceName": "Portal Terra da Luz",
+      "headlineJa": "サンパウロ、2026年にmpoxによる初の死亡者を確認 - Portal Terra da Luz"
     },
     {
       "articleId": "gnews_7ed84db07e62186a",
@@ -107,28 +586,6 @@
       "dataSource": "Google News",
       "sourceName": "InterTV Web",
       "headlineJa": "「赤い12月」は、ブラジルがHIVの母子感染対策で達成した歴史的な成果を強調する - InterTV Web"
-    },
-    {
-      "articleId": "gnews_d644a2705b0c5c63",
-      "headline": "Contagem inaugurou uma biofábrica para produzir mosquitos Aedes aegypti com a bactéria Wolbachia, tecnologia que ajuda a reduzir a transmissão de dengue, zika e chikungunya. A estrutura foi aberta na segunda-feira (14), na Unidade de Vigilância Ambi - Instagram",
-      "headlineTranslated": "Contagem inaugurated a biofactory to produce Aedes aegypti mosquitoes with the Wolbachia bacteria, a technology that helps reduce the transmission of dengue, zika and chikungunya. The structure was opened on Monday (14), at the Ambi Surveillance Unit - Instagram",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T15:25:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WazR3Qmt4V1NMNG0wQ0Ytdl8ycXhKY2Z1OG9ZSER5NkFzTV9zTHgxR1JzckFXazVEVWRuT3NtZ1RMdjRzOW94SXhiVDNZZURtM1E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Zika",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Instagram",
-      "headlineJa": "コンタジェム社は、デング熱、ジカ熱、チクングニア熱の感染拡大を抑制する技術であるボルバキア菌を用いてネッタイシマカを生産するバイオファクトリーを開設した。この施設は月曜日（14日）、アンビ監視ユニットのInstagramで公開された。"
     },
     {
       "articleId": "gnews_f3d1ae2509a58bc0",
@@ -211,6 +668,26 @@
       "headlineJa": "保健当局はカショエイラでデング熱の症例が増加する可能性があると警告 - ラジオ・ファンダンゴFM102.5"
     },
     {
+      "articleId": "gnews_d7d94c88e391cc5c",
+      "headline": "Mpox: com morte em SP, Brasil chega a ao menos 4 óbitos confirmados em 2026; saiba em quais estados - O GLOBO",
+      "headlineTranslated": "Mpox: With death in São Paulo, Brazil reaches at least 4 confirmed deaths in 2026; find out in which states - O GLOBO",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T13:25:46+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbnVYSWZlTjVMaDdsX00zMEx0c0ctNzhUQy1pN3U4d0Nxelc3LVV2aHZscmhqOFJ6TGl2bG1mWWJPQjVWR1dlamdQcXVSLUJuTjkxSDhqcGNNblF6T0ZpcmtBdGFEeG1GS3BQVWVSWTdwQTBuclpoNmZneHhlUGMyOEQtT0pjZ3NyZ3JUeVBkQW1fUV81MDQ5eVJYTG1fbXRoWnV3UEh2T0NtMjlVSU9TQmR3UUdYektwM1RPeU1NdU1uekNyQm1ZU2kwd9IB2gFBVV95cUxOZ0dhVEFGTXBuMGU1VmUtbnNVQW96dlJfaFRxQjNKUXpRUHZibkhpRmRralZYWGhVMTdOSzBZblVTUWR5Zm1iT19sRWRVU3gtbDdiYmlQMFI0TTV3VUFIOWlvajB1MzM1R3dJRlRmdmhlYlE5aFJ0Z25YUVRSMzRpOFU1Q29NdVNRQUNLa3ZNNkdBMGNUVkNVaWw4bkk3TEt1aUVKeGFJd0IxN3loODQ0NjhHaWlZalI4ZjFaWU1sbnZxNEdWbXgwWDJDV1RKZk11c3U2TUt1NmhoZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "O GLOBO",
+      "headlineJa": "多発性痘：サンパウロでの死亡例により、ブラジルでは2026年に少なくとも4人の死亡が確認された。どの州で発生したかは？ - オ・グローボ"
+    },
+    {
       "articleId": "gnews_56309309b6f54a5f",
       "headline": "Férias: Paraná alerta para risco de sarampo e febre amarela e orienta atualização das vacinas - jornaluniao.com.br",
       "headlineTranslated": "Holidays: Paraná warns of measles and yellow fever risk and advises updating vaccinations - jornaluniao.com.br",
@@ -225,8 +702,8 @@
       ],
       "locations": [],
       "states": [
-        "Paraná",
-        "Pará"
+        "Pará",
+        "Paraná"
       ],
       "dataSource": "Google News",
       "sourceName": "jornaluniao.com.br",
@@ -253,45 +730,24 @@
       "headlineJa": "2027年のデング熱：エルニーニョ現象の警告とブラジルにおけるワクチン接種状況 - CNNブラジル"
     },
     {
-      "articleId": "gnews_c1fbb73e8b095460",
-      "headline": "CONVITE À IMPRENSA (Lançamento do Plano Municipal de Combate à Dengue) - Prefeitura de Aracaju",
-      "headlineTranslated": "PRESS RELEASE (Launch of the Municipal Plan to Combat Dengue Fever) - City Hall of Aracaju",
+      "articleId": "gnews_cd3074d6ae8fc2b2",
+      "headline": "“Tempestade perfeita”: três fatores elevam risco de dengue em Goiás em 2027, alerta pesquisador da UFG - Mais Goiás",
+      "headlineTranslated": "\"Perfect storm\": Three factors increase the risk of dengue fever in Goiás in 2027, warns researcher from UFG - Mais Goiás",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T05:55:40+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSnFnYWhwWFpjSXFNSUpIYnlNOHNUcHo3aHBHSm54Q0RkNl96dHhwNEp3amlWVDBmbFphbm9kSWFpS0FRT3BNNXRSRHhKc3BCWmRZLUhpdU1uRnBKV09UVTB0M1VHeWpLMFVQSVBkQU1IWEVRYl9iTmdVMmRJNXM4QTI5QVFIZEx3OHlfczV1blJ5MktfVEFOZnBJRVlSMVlNVkVMZGM1ZmtWc25BQUltNm1DOA?oc=5",
+      "publishedTimestamp": "2026-12-14T23:21:47+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnBrT09xbFZWTkhrMDRGQ3NrbEMwblVqaUNpMFZENkxVZ1JFelNOa1F4SW1jRFExNHJUakZNZXEyWUpJUHpYT0VldHVyVVpSNTlwdUxxUW9URjVHZUZWRjQxcmZ0b2dhYzBjM1JMbm5WemRSZXB0M0ZwYXZhMEZyQ0VFeFNwUVU3Tk1CTWMxRUtMRUNWNWh4Z1dON3ZFa3pPZjN5aFpzelFxeTRheWFxMWlzd0hWdnpnVGpzWDk5d3E2bEwtTk1Ra2pWUkpTN1M1THc?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
       ],
       "locations": [],
       "states": [
-        "Sergipe"
+        "Goiás"
       ],
       "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju",
-      "headlineJa": "プレスリリース（デング熱対策に関する市町村計画の発表） - アラカジュ市役所"
-    },
-    {
-      "articleId": "gnews_a39e40449927b79f",
-      "headline": "Porto Alegre utiliza três tecnologias simultâneas para combate ao mosquito da dengue - Rádio Pampa",
-      "headlineTranslated": "Porto Alegre uses three simultaneous technologies to combat the dengue mosquito - Rádio Pampa",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T00:30:30+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM0VFcm1IemJLeGFVZ0l6MG5fRkRMSk13SmxVTk9NZTF3c1FCbVY5QkpEaElEZEJSbU5xRmgzTnlHMldhWEY0eGNGMWprbnhyZ3g4ZXMwUDhlc0MzVGlneHRsY0duOXo3el9pNjgta0Y1bUYtdHczSUlRWmkzNHJ0Wk44a19TOTM0QUg2Z0tuMnlDTVJ5bjYtQW5nc0Q4QWpTVFBpTEpUS2ptMi1ycnlNcWtqUUFEZw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará",
-        "Rio Grande do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Rádio Pampa",
-      "headlineJa": "ポルトアレグレはデング熱蚊と戦うために3つの技術を同時に使用 - ラジオ・パンパ"
+      "sourceName": "Mais Goiás",
+      "headlineJa": "「パーフェクトストーム」：UFGの研究者が、2027年にゴイアス州でデング熱が発生するリスクを高める3つの要因について警告 - Mais Goiás"
     },
     {
       "articleId": "gnews_f00da24604a5efc8",
@@ -348,52 +804,12 @@
       ],
       "locations": [],
       "states": [
-        "Paraná",
-        "Pará"
+        "Pará",
+        "Paraná"
       ],
       "dataSource": "Google News",
       "sourceName": "Band News FM Curitiba",
       "headlineJa": "パラナ州、休暇中の麻疹と黄熱病のリスクについて警告 - バンドニュースFMクリチバ"
-    },
-    {
-      "articleId": "gnews_158dedddaefa9100",
-      "headline": "Impacto do El Niño: Peru decreta 90 dias de emergência sanitária após aumento de casos de dengue - ND Mais",
-      "headlineTranslated": "Impact of El Niño: Peru declares 90-day health emergency after increase in dengue cases - ND Mais",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T18:03:10+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zb1docW5hSFd5UEphZXZtZk9PeUZ0eXE3bXhZc0pwVFQ5dnRGdUlTaHFxci1sR1B5QXZHa3g2djhMLW1aTGFKMzk2Sk5wMjdiNVVQNjQzVERrWkNXeTFfS2xPcExyNW5TdTVIOHNaUmFsQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "ND Mais",
-      "headlineJa": "エルニーニョ現象の影響：ペルー、デング熱患者増加を受け90日間の健康緊急事態を宣言 - ND Mais"
-    },
-    {
-      "articleId": "gnews_8aee3343c12031dd",
-      "headline": "Médico pede liberdade após mãe afirmar que pode ter matado a nora durante surto - estadaoalagoas.com.br",
-      "headlineTranslated": "Doctor requests release after mother claims she may have killed her daughter-in-law during an episode - estadaoalagoas.com.br",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T18:00:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObG5DaXQ0emoxRHZHZFFPSVBjenh3UDZQbWpBLXRIaktrbTFxVlJnMzA5OEdHcFBzbVZ1VTFuSURGaG84ZGNjQndQWWQzcUJrc1N3RHYxcmN1MXpjdHkwQ3BOYkNvTG1ZdmY3eWpSODdSZUJpNXM0OTJxam8yVVpsX1pnWm1sazVGM3Z5eFh2d0t0MzdBazlLMnV3cVc2Yk5WdFI4OVNjWGpkSFVpLS1LbFNOM0FjZGdTcGhMSUNR?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Alagoas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "estadaoalagoas.com.br",
-      "headlineJa": "母親が発作中に義理の娘を殺害した可能性があると主張したことを受け、医師が釈放を要請 - estadaoalagoas.com.br"
     },
     {
       "articleId": "gnews_67d9219664572923",
@@ -414,26 +830,6 @@
       "dataSource": "Google News",
       "sourceName": "bra1.com.br",
       "headlineJa": "エルサルバドル、デング熱警戒態勢に突入、医師会が警告 - bra1.com.br"
-    },
-    {
-      "articleId": "gnews_34bd89cc5163f7ad",
-      "headline": "Infectologista explica as diferenças entre limpar e desinfetar e mostra como cuidar da casa - bra1.com.br",
-      "headlineTranslated": "Infectious disease specialist explains the differences between cleaning and disinfecting and shows how to take care of your home - bra1.com.br",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T16:01:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd0hEdlVXVkU2eUhJZnRFSjRyRjBhM2gwZnpjY3dDdzZoNmlvR2RFX3JqeTVWb1RPTWl4TWoySkZXS29MN1Mwb0wwcEhFdjlaMERvUDBlVzRKS3hmLS15YnlQdWNqc3UwNTBfeHpDMXJGaVp2MVhwbGo3UHc1ejJab3hpMmVQU1c0NThSa2hQQ0Jmd0RvYlcwMVAzQ3J0b2VscVdrQ3I0WTRrckxiZVhSWWhLQkF1Vl9LZ2VnX2IyWklyQ2w2eklsTWl6TQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "bra1.com.br",
-      "headlineJa": "感染症専門医が清掃と消毒の違いを解説し、家庭での適切なケア方法を紹介します - bra1.com.br"
     },
     {
       "articleId": "gnews_9e7c78e75056f513",
@@ -514,6 +910,47 @@
       "dataSource": "Google News",
       "sourceName": "G1",
       "headlineJa": "ベロオリゾンテ市、デング熱ワクチン接種キャンペーンを強化 - G1"
+    },
+    {
+      "articleId": "gnews_c64f120cfc0a56d5",
+      "headline": "Goiás registra terceira maior alta do turismo no país em outubro - Diário do Município Anápolis",
+      "headlineTranslated": "Goiás registers the third highest increase in tourism in the country in October - Diário do Município Anápolis",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T12:35:18+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVpOZFF0bHItVVppQ2ZFaF9uSHhLR25YX3VmYjNTMTlIQjF5NGhScE5teERnQVA4MEo0MFM0UGpweFFTejRWN3ZMcTJYdGprSEVYVlFsaUU2cUpvSUlFTVNZdzd3UlR3U2x2UEc1YkQxaXIyRGRIRWloTFN3V3JSNWFiaEgzdnhhc0JxdXAyZmMzVjhBTUN0SF9PNnozZFlnY3RDZ1pIMmo4aERs?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário do Município Anápolis",
+      "headlineJa": "ゴイアス州、10月に国内で3番目に高い観光客増加を記録 - Diário do Municipio Anápolis"
+    },
+    {
+      "articleId": "gnews_1bb9ed25548166f0",
+      "headline": "Combate à dengue e à chikungunya começa dentro de casa - Mais Goiás",
+      "headlineTranslated": "The fight against dengue and chikungunya begins at home - More Goiás",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T12:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzB5d2MwcDk0MGw0OTl6d2RlbzFiWGVoSFlHaG5BTmNoYUgtVU1ZQVBseUpqU1VDaVFiSTR4N3o2YUZDdUh1RGhfWVhVQ1lDUlFfLWRIci1OZGFuZ29oMGVZV3dNZ0pzakVsMUtfMllMZUhmZXlGOHNMM0FXeXdWdGRhRE0yekdvUU5hSmJhYlgzdUxmQnNOeGh0YlFKQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Mais Goiás",
+      "headlineJa": "デング熱とチクングニア熱との闘いは家庭から始まる - More Goiás"
     },
     {
       "articleId": "gnews_0df4cadf1b85ffce",
@@ -634,130 +1071,6 @@
       "dataSource": "Google News",
       "sourceName": "CNN Brasil",
       "headlineJa": "PAHO（汎米保健機構）がエルニーニョ現象によるラテンアメリカの健康への影響について警告 - CNNブラジル"
-    },
-    {
-      "articleId": "gnews_e9da7f58570cd70c",
-      "headline": "DGAV alerta para \"risco muito elevado\" de disseminação da gripe aviária - RTP",
-      "headlineTranslated": "DGAV warns of \"very high risk\" of avian flu spreading - RTP",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T22:41:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeG1tWDdxZDhpZm9ra3ZUcXZwWXBUUmhYSGJwYXBhVFNlcjJ3c0NiZDZmOGlVNEN5SkE1cmg2UnE3QUw4LU9QNkFLWWlSWkJlbjh4TnVDVDEyZW9pSDhmNWN3VWlUMjYxSEw4WHNkRnhqa3hDMGtCMExRU3VwN2c5RWdiVUdQOWJERGJWZ2VPTEY3R3JaX01MNm1hSERGNi1jTEluMWVTY0RkaEtFOXEyejIwWlJEUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Influenza",
-        "Avian Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "RTP",
-      "headlineJa": "オランダ鳥インフルエンザ協会（DGAV）は、鳥インフルエンザの蔓延リスクが「非常に高い」と警告 - RTP"
-    },
-    {
-      "articleId": "gnews_0722d17a6a04b361",
-      "headline": "Mpox: conheça os sintomas e saiba como prevenir a doença - - Portal Diário do RN",
-      "headlineTranslated": "Mpox: Learn about the symptoms and how to prevent the disease - - Portal Diário do RN",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T16:03:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWxHYUpKNUZZdDBCN01xcVhmOEpPZmcwSThESW9jUG5fVlpIb1NuUWxGeHVzR25Xcnl6VXRMMUkxclZlbTJjU0dxYzZNekg5eWdQSXA1cjQ5cUVjUmVIMC11VjJxc3RfMWpWbUxrT3JoMXF4UnBrTk45VlFSTkV0aGVhQldLNVZ2N3c?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Diário do RN",
-      "headlineJa": "梅毒：症状と予防法について学ぶ - Portal Diário do RN"
-    },
-    {
-      "articleId": "gnews_d17a9dec98c5fa0d",
-      "headline": "Veja os temas de saúde que mais cresceram nas buscas do Google em 2026 - Estadão",
-      "headlineTranslated": "See the health topics that saw the biggest growth in Google searches in 2026 - Estadão",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T15:56:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2RtWGp4cVdRcHBKb21DV2VITm9pdGtuVnZUaTlWX2Z3QTV6ekFmX3VHQlZJZUNPMDlZNnluX1N1OHBvOHZPU3RJVG9tbHA2SDlnS184QzlaMDNfQWVTSHM2ZUdiSHZEck0yc2hTSVFSVG9IeUxaRUZlRm12YlJ6QzJPYzZZbXBpTHMyaUxJcEdZNGtZV2VseVByeWxXcUNWd1ZqbEFSdlRZbTY0YlVOVDFZNEhaWXBLNEEyTFZ3TV9VQzVidnRV0gHMAUFVX3lxTE1KeGFLWmtwRHdDWE9ad3FpQkxwWTZDNEFjcnh6ZHJsNzNIWnRhQWpfTG1fdXdacWIwSUJBWENHNGJIZ2ltMlh1blhfMlhKbmxHVnVHNVdlMThrMDJ6U0JaRlV3Q3B5NDBVT1JCLTV2dFh5UGVJWV9Yc05vRkQ1R09paDJST2VJYjNTMVpVYWdVNl9QQnkwZDk4UDJtOGFBanFjQUFjczE5b0MzN2cxa0JtUWUzazF3VkFyWkc0cnZKMm95cVE3NGp5eGRXRw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Estadão",
-      "headlineJa": "2026年にGoogle検索で最も増加した健康関連トピックをご覧ください - Estadão"
-    },
-    {
-      "articleId": "gnews_787b6c37a914ba60",
-      "headline": "Covid-19 no Brasil, mpox, dengue no verão, saúde pública, prevenção de doenças, Réveillon 2027, turismo brasileiro, temporada de verão. - www.portalviu.com.br",
-      "headlineTranslated": "COVID-19 in Brazil, MPOX, dengue fever in the summer, public health, disease prevention, New Year's Eve 2027, Brazilian tourism, summer season. - www.portalviu.com.br",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T07:43:51+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjJaU1ZIUENIRy1PSEd2ZUhWWmNsbFcwb21LRGFVd2NqT0sxMk4yX3pVaVdDeXdsN0syNXoxTUJ2bHotZExhaHN4cG1xd0tkQ0dNOFVHM29aMHlpcGRsdnpwYTJrWkZiZklaYlBTX2JlTDdTVzdqdTdhRFdnT2FaS0tLNE50aklvTl82WWk5NHpKdG1ORE9YQjNtOU42NnlxZDlBQWp6TjM0YnpQSHlHeGVRb2pyQ0htc1NGVWxVMW45a1RsVmNXb21iRXhvcDA5d3IzLTAtanctd3BnTnZVdHBsRGJ6U0l5ckhJZG0wcEROaFc3RDdZNjJIZmtkUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Mpox",
-        "COVID-19"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "www.portalviu.com.br",
-      "headlineJa": "ブラジルにおけるCOVID-19、MPOX、夏のデング熱、公衆衛生、疾病予防、2027年の大晦日、ブラジルの観光、夏季シーズン。 - www.portalviu.com.br"
-    },
-    {
-      "articleId": "gnews_1d380da4c865f471",
-      "headline": "Paraíba registra mais de 8,6 mil casos prováveis de arboviroses e 16 mortes por dengue em 2026 - Portal Ponto PB",
-      "headlineTranslated": "Paraíba registers more than 8,600 probable cases of arboviruses and 16 deaths from dengue fever in 2026 - Portal Ponto PB",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T04:37:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnJ0Tk82b2NVcDBiQzk1b19BRGlveHF0RkFLZ1o1V2tMTEhhY29PWDN4dWg3NDl0RlZzZjVHd0ViN2Fmay1DSjhVZUpkODlpS003cnFiLTJKSkRWQm1JcXlTTzlJUnBURE5hb08xT2F5aE5NVDVpQ0s5bUtzbC0zckZpUm1zNUlSSVVqalVYY2hXTlQ1TzhOUkl6aVBkb2NZYlcxdDUxWkwwN2ZNck1NTGh5SGlLM2NReFhmQVo2UW5DMUdSY1FmR3pTZU1JcXV4dExRVlctei1TV1pLY1I3M1Z6dzJEbnc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Paraíba",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Ponto PB",
-      "headlineJa": "パライバ州では2026年にアルボウイルス感染症の疑い例が8,600件以上、デング熱による死亡例が16件発生したと報告されている - Portal Ponto PB"
-    },
-    {
-      "articleId": "gnews_c1bcad52e9b2a499",
-      "headline": "Influenciadora internada com dengue grave precisa de doação de sangue em Goiânia - G1",
-      "headlineTranslated": "Influencer hospitalized with severe dengue fever needs blood donations in Goiânia - G1",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T22:50:42+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNmJhaDEzUy1qOU5ETWlTWGtTVDZuQ1VIbXlHVWpfX3FRLU80ZDI0U2wzTkh0WGV2T1JBeWVUekFDV1dMdFRQRDhtNWF6cmZnN0EzeFBBTHhxRlVzRG5mZ3RzeGlvdV9fbmIxMzNkVF9DMmRMMDlzeDNnbzBrOFZpMkF3T0xudEQ0dmpneUFSaVFPWHBnVklSTHpwQ2R0eGpldmZBMUI3aTdYUGtOZk94SHVoakQ4aWpaaVdKTW90NVFyRnFrbk16ZThBOURLOVpzeWR3a3lqTlg1TFVSZS13blh0d3pOaEpVWlJodkI0SXNyeGPSAfMBQVVfeXFMTzZiYWgxM1MtajlORE1pU1hrU1Q2bkNVSG15R1VqX19xUS1PNGQyNFNsM05IdFhldk9SQXllVHpBQ1dXTHRUUEQ4bTVhenJmZzdBM3hQQUx4cUZVc0RuZmd0c3hpb3VfX25iMTMzZFRfQzJkTDA5c3gzZ28wazhWaTJBd09MbnRENHZqZ3lBUmlRT1hwZ1ZJUkx6cENkdHhqZXZmQTFCN2k3WFBrTmZPeEh1aGpEOGlqWmlXSk1vdDVRckZxa25NemU4QTlESzlac3lkd2t5ak5YNUxVUmUtd25YdHd6TmhKVVpSaHZCNElzcnhj?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1",
-      "headlineJa": "重度のデング熱で入院したインフルエンサーがゴイアニアで献血を必要としている - G1"
     }
   ]
 }
