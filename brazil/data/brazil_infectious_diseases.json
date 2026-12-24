@@ -1,55 +1,584 @@
 {
-  "generated_at": "2026-12-23T21:18:05.412125+00:00",
+  "generated_at": "2026-12-24T21:17:51.333203+00:00",
   "date_range": {
-    "start": "2026-12-20T21:18:05.412125+00:00",
-    "end": "2026-12-23T21:18:05.412125+00:00"
+    "start": "2026-12-21T21:17:51.333203+00:00",
+    "end": "2026-12-24T21:17:51.333203+00:00"
   },
-  "total_articles": 80,
+  "total_articles": 79,
   "translation_status": {
     "status": "ok",
     "languages": {
       "en": {
-        "requested": 80,
-        "available": 80,
+        "requested": 79,
+        "available": 79,
         "missing": 0
       },
       "ja": {
-        "requested": 80,
-        "available": 80,
+        "requested": 79,
+        "available": 79,
         "missing": 0
       }
     }
   },
   "state_summary": {
-    "Pará": 17,
-    "Brasil (estado não identificado)": 33,
-    "Amazonas": 10,
-    "Goiás": 8,
-    "Mato Grosso": 6,
-    "Santa Catarina": 2,
+    "Amazonas": 18,
+    "Bahia": 1,
+    "Brasil (estado não identificado)": 24,
+    "Goiás": 11,
+    "Pará": 15,
+    "Espírito Santo": 1,
+    "Santa Catarina": 3,
+    "Rio Grande do Sul": 2,
+    "Mato Grosso": 3,
     "Sergipe": 2,
-    "Mato Grosso do Sul": 6,
+    "Mato Grosso do Sul": 3,
     "Paraná": 2,
     "Distrito Federal": 1,
-    "São Paulo": 2,
-    "Rio de Janeiro": 1,
-    "Rio Grande do Sul": 1,
-    "Amapá": 1,
-    "Minas Gerais": 1
+    "São Paulo": 1,
+    "Rio de Janeiro": 1
   },
   "disease_summary": {
-    "Leptospirosis": 3,
-    "Dengue": 44,
-    "Measles": 6,
+    "Measles": 11,
+    "Doença infecciosa (não especificada)": 8,
+    "Influenza": 3,
+    "Avian Influenza": 2,
+    "Dengue": 39,
+    "Malaria": 8,
+    "Leptospirosis": 4,
     "COVID-19": 1,
-    "Mpox": 20,
-    "Malaria": 6,
-    "Chikungunya": 6,
-    "Doença infecciosa (não especificada)": 6,
-    "Tuberculosis": 1,
-    "Meningitis": 1
+    "Mpox": 16,
+    "Chikungunya": 2,
+    "Tuberculosis": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_804ab9d1221f50c7",
+      "headline": "Sarampo chega a 48 casos no Amazonas, todos no Alto Solimões - O Chefão da Notícia",
+      "headlineTranslated": "Measles cases reach 48 in Amazonas, all in Alto Solimões - The News Boss",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T19:35:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnNmVhMGlHbU5nSURRUFVEU0kxQkNsRy1KVS00aVRRbHVXMzQ3OTdxSUhsNDU4S2tOYWRfY2ZlOURQMnZsV3o2YXF4UUhuMk9sUUpyLUVoQ0hTcVY4OFZlU0ZqcFdYX19GUlNRRTgyTjNfUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "O Chefão da Notícia",
+      "headlineJa": "アマゾナス州で麻疹患者が48人に達し、すべてアルト・ソリモンエス地区で発生 - ザ・ニュース・ボス"
+    },
+    {
+      "articleId": "gnews_f18778fdee96d918",
+      "headline": "EGRESSA DE MEDICINA CONQUISTA POSIÇÃO DE PESQUISADORA NOS EUA - Bahia Econômica",
+      "headlineTranslated": "Medical School Graduate Secures Researcher Position in the U.S. - Bahia Econômica",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T18:22:54+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelhseUhjdFU4Nk1zdXRCSHFNMzYzbV9oakNjUmhWYnVSRjJGaTV3cVZEcWViS19lMHliZWgyUXd1c3ItWjM4MUxrX3R4T0lqN2wtRk9ONE1WakI3QUZ0V0hqSExZbDQ2cFhTOExEUWRiSUFEOE0tOElhTzIwQjE2QTVGbE53TlJBS2NZUGwxVmpmRFFhdWVpVG9jNU1RVEFvazdvTnJDN0Jfa19xNVh6eHNiMA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bahia Econômica",
+      "headlineJa": "医学部卒業生が米国で研究職に就く - バイーア・エコノミカ"
+    },
+    {
+      "articleId": "gnews_ae329e529d89a408",
+      "headline": "Gripe aviária: França volta a ficar livre da doença, diz ministra da Agricultura - InfoMoney",
+      "headlineTranslated": "Bird flu: France is once again free of the disease, says Agriculture Minister - InfoMoney",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T17:53:21+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDlRd3U5TTJ1UndRYWlRSDlNUlFWMk1HcngtNVM1T2lhWEJGbXNIcGlKZnA5d1B3dkN1S0pKUzRUXzkyc0RVWkpuTEhxU0ZQQUlNZ3JOVHJHSnc2LUhjdmdyQjhuZk5tUVA5OXpHaVhxY1hrVFZickkzbHlTTnFDTUFMUVlFUzdiMWNXRGVFWl9rbFhiOEJwWHA4dW5NX041Y3EwS1IxR08xZEdodzVfa2o4YXpwaWxi0gG-AUFVX3lxTE9LN3VQNUlQSnFkSHhBRVRnMmxHMGVvU1BEZ3ZSZGMtY2Q0cS1uNWRiR3pTVHdPM2ExckU2RFh4WG5sVnlHOXNUZmJTQ1JRYW9uSVNrVzN3cFhtbU5MWWNidU9zZ3l5OUdxdFFJMFhWWndVcmJDNGVsR18xdF91M2hCWGtYQVRDY1NZb3dwZVNQSG93RDNKWl9HMG9RazBzaWYtaTRya2RuVnNaUGlFV29jU1U5eHFvblVzdGRhYUE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "InfoMoney",
+      "headlineJa": "鳥インフルエンザ：フランスは再び鳥インフルエンザの発生がなくなったと農業大臣が発言 - InfoMoney"
+    },
+    {
+      "articleId": "gnews_eb247eaca21e8b6e",
+      "headline": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura - Canal Rural",
+      "headlineTranslated": "France is once again free of avian flu, reports Agriculture Minister - Canal Rural",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T17:27:32+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3cxWWJxS1lScnhINUN1dkh1ckpHS2NPYnBrZ09MU0prYmZzZVJsazhBeEswWkZLNi01RlJyQkJLNlpqWFRDTlhteGFwS0ZtYnh1Q3hvbE40WEY2OHNNU1plU3ktSTgwZnZzUWltZHdWc3d1Tmx1bkFKbEtrUTcwMm44LWVuVjkwOFdYN1g3UHQ5SUU1Y2t4RWZiODNRUm5nOGFjUTdkUTZXbmRRUmtkd2RDNURheVhCSDljZg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Canal Rural",
+      "headlineJa": "フランスは再び鳥インフルエンザの発生がなくなったと農業大臣が報告 - Canal Rural"
+    },
+    {
+      "articleId": "gnews_0877f0109b3b71a9",
+      "headline": "Goiânia retira 327 toneladas de pneus inservíveis das ruas para evitar descarte irregular - Jornal Metropolitan",
+      "headlineTranslated": "Goiânia removes 327 tons of unusable tires from the streets to prevent illegal dumping - Metropolitan Newspaper",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T17:24:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczlFRkZhUFJXZHJHUDdyRWpZUHUzRDdVZ0FqSWNMUVNhM2lUdkdnYnlhN1ptbjhMZkplbjYydlRhNUZONzFncEhCMWtBWmRCQl9ZZWZ4ZXZwNUtxS2w5M1NMNk9LZEhXNEg3ckxJYkxSQ1JaVlMtRGwtcmZ2dVhKRXFXMXJBWUxWRnc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal Metropolitan",
+      "headlineJa": "ゴイアニア市、不法投棄防止のため、使用不能タイヤ327トンを道路から撤去 - メトロポリタン新聞"
+    },
+    {
+      "articleId": "gnews_2155e8c736f62a99",
+      "headline": "Amazonas chega a 48 casos de sarampo e reforça vacinação - Correio do Povo Penedo",
+      "headlineTranslated": "Amazonas reaches 48 cases of measles and reinforces vaccination - Correio do Povo Penedo",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T16:33:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2tZNE1yTWVYWEVWRi1rWWVDWWJkVTh6SDJ6aDZjN2xjckZJRDJva1B5T2tiVXNyV0h0dUlTZjlCOFZkV2FVMUpaSmZHa3I4bGwzbmlLYzdXZFBKSDhpb0M2Q2FmVFFid0d3VTlxdEpjZ2JESnJrNjdBS0FHWG56enV1R3hWa2xZQTFHd0hWWUtaRXNGMVB5OWI1VDVlZUJ4TlJtcTE5TjRBN28?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Correio do Povo Penedo",
+      "headlineJa": "アマゾナス州の麻疹患者数が48人に達し、ワクチン接種を強化 - コレイオ・ド・ポヴォ・ペネド"
+    },
+    {
+      "articleId": "gnews_c5e9f3e0f119b09b",
+      "headline": "Dengue no Espírito Santo: mais de 20 mil casos em 2026 - Tribuna Online",
+      "headlineTranslated": "Dengue fever in Espírito Santo: more than 20,000 cases in 2026 - Tribuna Online",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T16:05:27+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFJuOXR5NC05TnIwaFlEMGlIUWpselZTSktTQlF4QkxKa2tJZlQxUUp5SjV5VWgyenRObmZLU0dtXzZLQlBKQ2dBTVlFbDdIS0paZkU3eGtlTWdsUHVDNHZKYXpNWm05MXRDZVdndzVxZWdZVXE4UFd3aF9yVnMtVnh3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Espírito Santo"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna Online",
+      "headlineJa": "エスピリトサント島のデング熱：2026年には感染者数2万人以上 - Tribuna Online"
+    },
+    {
+      "articleId": "gnews_033dbbb5195e5c79",
+      "headline": "Sarampo avança no Amazonas e chega a 48 casos confirmados - Portal do Holanda",
+      "headlineTranslated": "Measles outbreak spreads in Amazonas, reaching 48 confirmed cases - Portal do Holanda",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T14:19:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamd2V3VkN0plOHNNOENHVGNKaG5aZG93YVQ5TjBoNHJNbHJaTkUyOS1rUEJSOGxCN0l3Vy1venM4eTNCQmhBcGRHR2JiQWtVR3oyUkVpQTl0WE5qMGxmV0I3QzR6NlVLX0UwV3EwUVh6Z3JBNjZSR0tONVhmTGZtVzNPV3plSUxrV0VfN1pUdHZTZTA1ZzJqakVwVjhNU1g4WVh3X1U0eG5jdw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Holanda",
+      "headlineJa": "アマゾナス州で麻疹の流行が拡大、確認症例は48件に - Portal do Holanda"
+    },
+    {
+      "articleId": "gnews_7122fb63c2903097",
+      "headline": "Sarampo no Amazonas: veja quem deve se vacinar e onde encontrar doses - Rede Onda Digital",
+      "headlineTranslated": "Measles in Amazonas: see who should get vaccinated and where to find doses - Rede Onda Digital",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T13:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXdETkcySldnbW9CRFVwMHgzblNTQ0JQRHgzNEh4a2E4WlhHaEZ6ZzhTT2EwWEc0U0k0bkRfOTkwMXEtRlRoemJfVV9uaXZzN3doVlRVNm5aeTV2VkdhT1VvUlNPdmhrZ1o2c2dVaTdFd2xVWjdhOHZocTBhdDRhZlcxSThkSjFNc284Q3ZFcnhnYWRJTldCRy1Pa0NXbTZya0FQWFhPVElWMDNv?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Rede Onda Digital",
+      "headlineJa": "アマゾナス州における麻疹：ワクチン接種対象者と接種場所を確認 - Rede Onda Digital"
+    },
+    {
+      "articleId": "gnews_d8a35513b3e493cb",
+      "headline": "Governo de Goiás entra em alerta após aumento de 190,6% nos casos de dengue - Diário Goianiense",
+      "headlineTranslated": "Government of Goiás puts on alert after 190.6% increase in dengue cases - Diário Goianiense",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T13:34:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFo2M0dfbmJlMEZrTjhXLWMtcmpOZi1mTmdDUVJ4a3dtR0pLTUQwWlRta2dTLXFpWXU1N01DVVFpME90aFBxMGN4V0xWZGhlb0YwYkNLRW03SWNFVVZSX2c2am9BQTNZd3VnUmg5MVRSMDhEVnoyMjNCVlpWRkRMcHU1aFA3Z1YzbS01RFN5dWZmM2E4dW82bTMzMTVTTEoxa3EyeHlFOXRjWmxkUTluSTRQSThNTzRzelE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário Goianiense",
+      "headlineJa": "ゴイアス州政府、デング熱感染者数190.6%増加に警戒 - ディアリオ・ゴイアニエンセ"
+    },
+    {
+      "articleId": "gnews_4f306abf0a8b660c",
+      "headline": "Novo caso de sarampo é confirmado em Santo Antônio do Içá; Amazonas soma 48 - Toda Hora",
+      "headlineTranslated": "New case of measles confirmed in Santo Antônio do Içá; Amazonas state totals 48 - Toda Hora",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T13:28:54+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDRYd092d01tT3prOUdWZXVRRUo3ejBhbWFfYzJ2ajlDTndFVUphVVlKaGtNYWRyanNsbzFOeWZGaUVHUy1HMkVJdTdVTEJEaWpSQmdTemdydWxPQzdDMlNPcXNJb2hhd3UyQW5XR0FIWkNHMm4tZWZCdWhPUnUxWHhvSWRpSktBTkFGVjRQUk1wdm5nT1N2VWpFUGg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Toda Hora",
+      "headlineJa": "サント・アントニオ・ド・イサで麻疹の新たな感染者が確認された。アマゾナス州合計48 - Toda Hora"
+    },
+    {
+      "articleId": "gnews_626f62cc934cc6ba",
+      "headline": "Dengue: casos em SC mais que dobram em novembro, e verão acende alerta - Uaaau",
+      "headlineTranslated": "Dengue fever: cases in Santa Catarina more than double in November, and summer raises alert - Wow!",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T13:28:26+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWpYLWR5YVo2YWVqTEYwc0N4MmpIN2hTM3VINXU3SGx4YzNCc2V2RGl6X0g0QXFQbGdSMnZtODR1Y2Y1ZXp4WGgxZ0t6bUEwTndoUFl3c3ZLbGZMSy03aVZWblhCNXh5ZkhnVEpvVmlnWjg2Y0I2bnpVVDJNbVdMNlhUb1lZNGQ0bGJ3QnZnZ3VhbDBZQXVSMkE3ekdFTXZPX2dRbGE0T2xPeS1z?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Uaaau",
+      "headlineJa": "デング熱：サンタカタリーナ州で11月に症例数が2倍以上に増加、夏に警戒レベルが上昇 - すごい！"
+    },
+    {
+      "articleId": "gnews_fa2c985f5c14989b",
+      "headline": "Amazonas registra 48 casos de sarampo; quase 90% dos infectados não estavam vacinados - G1",
+      "headlineTranslated": "Amazonas registers 48 cases of measles; almost 90% of those infected were not vaccinated - G1",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:56:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRzktYm9GYUNmd2lVSTFGOUZrTXgtX2Z5QkNfRlZNNkxtODNXRmYwMW1RdmRXVkxUejViZW8xRE56T0c3RldCU1J0Y1FpY2kyNVlGWWFFQUlmTnBiUjBza2VtRE45YmVETjNUZExPTXBRczRES1ozRnVEV2lGdHV0Tk5jS0NuUlRHbXZoNTJ2VldqOG0tWGdyRVcxR2w0VnZoRmdvR0tKd2xMTDg0d3AxQXVqQV9LVkNNWVVEWUw2SHdxYzA0TnpkZ1BBdXF4dkFlQl92N21heDdQSWJXZzRNOXln0gHwAUFVX3lxTE5RMHY2RGRfb2JhY0ZjbVNRMjFCUm02eFJNNFE2TFBlVUFZUTMxaG84TEVaWlpwMksyMG1pSjJpS0FyeW1nVWNiVVo1R254WVZ2WlZLSjBqZFN4UDVTdV9mZkZweW42cjk2UmlUSEJZalB1UWpyS3ZkT3hLZEhiVEozTm81Q01CdVU2ai1FSnVjVVdaZUIyQlpzMTJvM2ZOaGdkbGMtcWpLUVNmRGVRSTl6NVY5bWYwa0tkeEhkWW45NEx2S29Ka1l5d2k1MkozUVRnbG8yRkVpTVRheGcxR2VHOTNjcUFzcm1YSVd0am5tNA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1",
+      "headlineJa": "アマゾナス州で麻疹患者48人が確認される。感染者のほぼ90％はワクチン未接種だった - G1"
+    },
+    {
+      "articleId": "gnews_48a9abe92cb9b7f8",
+      "headline": "Por que a dengue tipo 3 é uma preocupação para 2027 - Sulinfoco",
+      "headlineTranslated": "Why Dengue Type 3 is a Concern for 2027 - Sulinfoco",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:21:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0lxallfeEw1TXJ6S1ctVzJHeGtURi1PNmRpTGdYcDE5Z2xRUHVZUjFYeUtZdFZ3aVQ2ZFRkeEpVamd3M1Exa200SkRJYlBpOW5YU2FJUFV3eGI3ZjU0Ym1jaUo4ZG4tMldXUFA0S18yZWctNWxhZXpiV3VvM01BSHRiVVRhWjZp?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Sulinfoco",
+      "headlineJa": "なぜデング熱3型が2027年に懸念されるのか - Sulinfoco"
+    },
+    {
+      "articleId": "gnews_70ddd4125c61b2f3",
+      "headline": "Amazonas reduz casos de dengue e malária, mas sarampo preocupa - BNC Amazonas",
+      "headlineTranslated": "Amazonas reduces cases of dengue and malaria, but measles is a concern - BNC Amazonas",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:07:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQam5tMlR4T1pyV0VtSDlYaklCNmxjV3BTanR0QmlsdVdhbWljVkZkcXhuVWtlQVlBbmppd0h3bldnYnR6eXptbGg2c3hSdGFabXVxczhtbGp6Z1FJRGEyUnlfbklYQ3FSVGN5YzV2WF9kQUNrYk9OczBFNk5iTGlKdjJNS05NLWNoQUVacjFDWTVUdE8ycThQQ0NOZHNkcDQ0OEE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Malaria",
+        "Dengue",
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNC Amazonas",
+      "headlineJa": "アマゾナス州、デング熱とマラリアの症例は減少したが、麻疹は懸念事項 - BNCアマゾナス"
+    },
+    {
+      "articleId": "gnews_eddf3f922b929a17",
+      "headline": "Verão aumenta risco da dengue no Brasil - Imagem da Ilha",
+      "headlineTranslated": "Summer increases the risk of dengue fever in Brazil - Image of the Island",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWVnMmtfU0YtRkstam9scDN5QUxCT0trMkFwaTZUVWZZaFlXb3JDQ0psYmVRal9hUkg3V2N2OHJyWVIyVlc1M1ZoSUl5eFU2RWctS3hPcm1zR1p5R1ZzeTcyN3d0bE9mQUdBeHl2aG0temtlLUwzazZrc01xRV9NY1dJRlpIXzZl?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Imagem da Ilha",
+      "headlineJa": "ブラジルでは夏季にデング熱のリスクが高まる - Image of the Island"
+    },
+    {
+      "articleId": "gnews_8bbed6d4e398e0dd",
+      "headline": "Calor e chuvas de verão acendem alerta para dengue em Santa Catarina - ND Mais",
+      "headlineTranslated": "Summer heat and rains raise dengue fever alert in Santa Catarina - ND Mais",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T09:00:52+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1ZCeDlsV0RlcXkyQjdlY210aU9ZYkNXVUZSWUxlYmVhUnQxRVJGYVhPbHdfOUdqc1NWOXpQTzZFeERWMk12eE9EdVFEcjJWQVlaQVpUbkZCTk1aWGVYQk5vU0djVElLRXIzUjM1c0tlajFneHE0TElhUEJyekh4blZOV21RSUE0emp6ODNWRm5hOWx5eUNTVVJ5SGk4dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ND Mais",
+      "headlineJa": "夏の暑さと雨により、サンタカタリーナ州でデング熱の警戒レベルが上昇 - ND Mais"
+    },
+    {
+      "articleId": "gnews_1ae4ef85cdafeb7e",
+      "headline": "Férias sem dengue: veja quais cuidados ter com a casa antes de viajar - Tribuna Online",
+      "headlineTranslated": "Vacation without dengue fever: see what precautions to take with your home before traveling - Tribuna Online",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T01:01:13+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMlVqYlVVNkp6T3hSZHdQVUQ0S2QzMGY1cF9DMnpWLXpnQmxBVXQ4QXc5YVlCM3Z2LXVPZTg5M3lOOVpfVktFenc3VS1ZVEN5blJFX25xQllTbko0UlFTanJ1QlJyN1FqNzRyYlNpTHVxQXdvZ1ByNlNlUGVUTk5xRWlTZ3pvanl1dFBqWmNIXzdrSkJfRFoxQXk0SHh4ZEl6SHhaNTBzcDd0RlljN3Y5X1o0by1uMFJxQUZSdlo4SzRickk?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna Online",
+      "headlineJa": "デング熱のない休暇：旅行前に自宅で取るべき予防策を確認しましょう - Tribuna Online"
+    },
+    {
+      "articleId": "gnews_a8a8e358c4f34188",
+      "headline": "Com queda da malária e dengue, Amazonas amplia vacinação e enfrenta seca e sarampo na fronteira em 2026 - G1",
+      "headlineTranslated": "With a decline in malaria and dengue cases, Amazonas expands vaccination efforts and faces drought and measles on its border in 2026 - G1",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T01:00:41+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbGdFX0xfbmVtdFhXZFBTS3NaSk9yaENvTzRJZ1lSeWp2dmwyX0Nrby1LMTNKNGtYenloSGJZSElOUVpOQkhsejliOFRGUTlmMFF5WHBkNkdvbzJHdXpyOTVEUmVHYklMeUVSZFk0ekpKZEFjTWUtb1VEQWxtcXpPU2pfRGlfdFNYaEZ1NkhnZG9CdFkxUXpSZ0lxQ214Vm5NQzlfUmFfZ2JqV2VTUm5JbTVpWGRBb1pZM2daTDVjWm1QWXJDazBvY2NqQ21NM1VhMWR5T1BGVGRVdl9EWDJjdkJTYWZPY09uRmdGV1RiN2p1Z9IBgAJBVV95cUxOUU1zWVo2ai15Rk9ZNVRGN3kzZTdleU1pdVRweVVZMFBjN05VZm9WWnVua2txdVNPbGFWUzIwUUhLMzhfcFhpT29KQzk3d3N4ZDdFOWZIc2tvNEJlRXhhc0o4aEhaNDBOZlpJOFp2NmFUMTNLUDR2SnRBeFRWMkNzMGtzS3ZkTFZQQTdhQVlQUnhKWDJSYmU2a1ZDUkl1ZDA3ZXZCRktoQ2h5NF9mWW55WGczRW95SV8xVjUzQi1GN1kzdXlSTmMtLXFVQTVNTDhFWXJWc0NVT3JsT2dUTzVROHFCMkNvV0Z1VDRxV19zTlhsaGk2VlJvODNWSnNibHVX?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Malaria",
+        "Dengue",
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1",
+      "headlineJa": "マラリアとデング熱の症例が減少する中、アマゾナス州はワクチン接種の取り組みを拡大するが、2026年には干ばつと国境地帯での麻疹に直面するだろう - G1"
+    },
+    {
+      "articleId": "gnews_8a280cc7d671abc3",
+      "headline": "Governo de SP confirma sete casos de leptospirose em Atibaia - Jovem Pan",
+      "headlineTranslated": "São Paulo state government confirms seven cases of leptospirosis in Atibaia - Jovem Pan",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T00:12:42+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWdNaGltOTlUbnlEcFFwYUxiLUlJWlJpQmhtcklaT0ZfNjl4VEJ5aHVmSDJES3ZwcVFrMmpucks2MWsxX2M1S1lXbWZjM3FiVjZMbzdkVG9JUlAxNVMyRVhPTjlPQ01jV09BV3Q1OWR6bEFQc3RleE1qbW1teDRIUndhMFhfVWQ2dDl6VkVsV0pHWHpHTGVr?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jovem Pan",
+      "headlineJa": "サンパウロ州政府、アチバイアで7人のレプトスピラ症患者を確認 - Jovem Pan"
+    },
+    {
+      "articleId": "gnews_cc3eb3ad4deaff5a",
+      "headline": "Por que a dengue tipo 3 é uma preocupação para 2027 - Nexo Jornal",
+      "headlineTranslated": "Why Dengue Type 3 is a Concern for 2027 - Nexo Jornal",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T22:52:33+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBWekRNTzg2UzlaUzlSbEZ6WFFIMzVOVnpjMEpSMVdJbDZWa2NFSS1uWkVnUFlTZ2d2cUxhMEUtV1pmR3lqUldCQldMbUhUUGJuNnJNQ0FlTjJ0RjBvT2F3ZnB5cy1LLTlwcDEyZEIwU1pFajB6dF8wc05mMEwwbzQxaWtldw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Nexo Jornal",
+      "headlineJa": "2027年にデング熱3型が懸念される理由 - ネクソ・ジャーナル"
+    },
+    {
+      "articleId": "gnews_ff8ed2496e7372c9",
+      "headline": "Fumacê volta às ruas de Goiânia contra a dengue, que já soma 40,5 mil casos no ano - Enquanto isso em Goias",
+      "headlineTranslated": "Fogging returns to the streets of Goiânia to combat dengue fever, which has already totaled 40,500 cases this year - Meanwhile in Goiás",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T22:25:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTzYwNC10UlBpU2JGV1I4S296WW1yVXJWeGhlcnRyT0E3X3EtTFBpSkljVzBqWk8zV2RDSVhJbkhaR1BiZUg4ekxtYkN4QTcwSTdEeklNa2p5bVNxMF9ERFdLSVZKdVBfOGJucnpBSG9FN1lURFhKbkhTY0E0ZHVJRDlPS1JrQUVIX1pEZ0JhTHhTOFZvS2RoVUFFTERTd3IzenZjcXBKYzlMUHludmRvM09PekhHZ051eXJpUFlzQlBUOWM3R3M5T200WWNxLXZIMUNyZml0Z3FZdFR4eGtyaDd6T2dyUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Enquanto isso em Goias",
+      "headlineJa": "デング熱対策としてゴイアニアの街路で再び噴霧消毒が行われている。今年のデング熱感染者数はすでに40,500人に達している。一方、ゴイアス州では"
+    },
+    {
+      "articleId": "gnews_51ea3dcc7bc53940",
+      "headline": "Viagens de férias exigem atenção redobrada contra a dengue, alerta Saúde de Porto Alegre - Terra",
+      "headlineTranslated": "Holiday travel requires extra caution against dengue fever, warns Porto Alegre Health Department - Terra",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T21:41:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNX2dva0E4UUNJTkVwbS1aTHRhSXVIbXRaUFlTbVZ4c0J2V1c5Mng1UktCSzFjX3hvQ3B1cUU4c2gtNHM3aW5CUk9KeThLSmNVb1dXT0JtRklVcUJUd3h1NTRkWFdFdE9OY0tUSXlieGJQZ1VWcVpkQXFheVRKRGc2MEJLcUZpMnZldmRUVy1udlN3RW9mRVR3WElMSXlPTnlwSFhjVTBpZDUyV0J0YlZ0M3JFRWdjSkd4WkFpa2MtdmxkTFgtUm02aXUyTzhCcVljOVY4eGdWcEI0QzBoQ0RTZks1R2NvNnNCLURXZWFzU0dNblprQjV2U1BZQlBHdkdFMlJxSg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Rio Grande do Sul"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Terra",
+      "headlineJa": "ポルトアレグレ保健局は、休暇旅行ではデング熱への特別な注意が必要だと警告している - Terra"
+    },
+    {
+      "articleId": "gnews_51e3327e59f8d750",
+      "headline": "FVS-RCP atualiza cenário do sarampo no Amazonas e reforça a vacinação - REDE BRASIL DE TELEVISÃO",
+      "headlineTranslated": "FVS-RCP updates measles situation in Amazonas and reinforces vaccination efforts - REDE BRASIL DE TELEVISÃO",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T20:44:20+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2JkRFR3TmZFU2x5SC1nbzBJZmZuTWREbVF6OE9vOVpLR1lZcjh4bkREQ1ZGWExTVmdBOEpfYW1zUlpKWnNoTHZzUWtJLWJDc2ZPakhNWXl0MU9CdEg5Nk45R2VKSm5POTg5cGhkb2pPc09UVmNBNjA5SEZnaGkxUUZsVUh1OHFYdmE5cV9oWGRadHpUclRwNHplT0tUZklUcTU2TmFB?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "REDE BRASIL DE TELEVISÃO",
+      "headlineJa": "FVS-RCP、アマゾナス州の麻疹状況を更新し、ワクチン接種の取り組みを強化 - REDE BRASIL DE TELEVISOO"
+    },
+    {
+      "articleId": "gnews_563ce9fb59963449",
+      "headline": "Governo de SP confirma 7 casos de leptospirose entre participantes de corrida na lama em Atibaia - Estadão",
+      "headlineTranslated": "São Paulo state government confirms 7 cases of leptospirosis among participants in mud race in Atibaia - Estadão",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T20:37:44+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3I2Y3ZLMUoyWEFCdjFaMktqYzhLVjF4enJFM1ctQ0gwa2dBTER5ZUhUZUFPZHVyOVo3M0dhUTZ4X2pqRkxfQS1EWGI4NFJRWEVTQlREZnhOMHQzcGRtZUZ2cHJnWmlWekZ6Z1h2aGlPUENHeGk0b3VJSTJ5b25IYjhTTGpzbnFBWXh3NlJoSHFnR25ab01EX2FWZFJSa2piNFBXbGNNRV9ha1F1b01CWWVEVTdKVVN1V1ZmTjUwZ3hpYUdwYjJIZ29Qa19laU1jU3FVb0sybHQ5cjN3Tzhj?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Estadão",
+      "headlineJa": "サンパウロ州政府、アチバイア・エスタダンでの泥レース参加者７人がレプトスピラ症に感染したことを確認"
+    },
+    {
+      "articleId": "gnews_834f4e7fcbaf142d",
+      "headline": "Prefeitura de Goiânia inicia fumacê em bairros da capital contra a dengue - estadomaior.com.br",
+      "headlineTranslated": "The city of Goiânia has begun fumigation in neighborhoods of the capital to combat dengue fever - estadomaior.com.br",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T20:31:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXZFeU83V2ZoRko1WFJ3a0NWYW92bFNWNkRON2ZUdExwTWNZbzY2eHNrb2ZCNzJXSzRESUppZVU0SG1KZlNXT29pYjF4cW8zcmgwVFdqdk1GM2VLVkRUMXMwUkk5QkU0V2VkdEN0TDBZbEs1b215dHlUMHZsQXhkeHhpWHRObkQyWThDTm9XXzNNblVyOExKcnJaN2Z2TWhhTjc4YXFCYjBmX0huODloeDZldnRhUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "estadomaior.com.br",
+      "headlineJa": "ゴイアニア市は、デング熱対策として市内の複数の地域で燻蒸消毒を開始した。- estadomaior.com.br"
+    },
     {
       "articleId": "gnews_b585dfafde5e0645",
       "headline": "Verão começa com El Niño forte e alerta para leptospirose, dengue e doenças do calor - O Cafezinho",
@@ -70,26 +599,6 @@
       "dataSource": "Google News",
       "sourceName": "O Cafezinho",
       "headlineJa": "強いエルニーニョ現象で夏が始まり、レプトスピラ症、デング熱、熱中症などの病気に対する警戒が高まっている - O Cafezinho"
-    },
-    {
-      "articleId": "gnews_f2d043e463cd9522",
-      "headline": "Período de chuvas exige atenção redobrada no combate à dengue; veja como prevenir - Jornal O Semanário",
-      "headlineTranslated": "Rainy season demands extra attention in the fight against dengue fever; see how to prevent it - O Semanário Newspaper",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:53:27+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX0dCRUlqUG40STFJOWViZk41T1dvWnQyVTg4VWpGRWYzeHFXU3M2bnNlQ0JIdXY3RkFVcWVrRVRpazJjTTJQMzVkZkFaSU9GdS15aVcxbC1XaFpBUlZTemV2ZDJ6RGVDSHJEblktQURYSEpRdlVUbGstUnVWRF9EY0pGVmM3cExSSDBmM0pEY00tdmlLSnhtTG4yN2lldk5nR2ZxUGRSMVhFdGh6THhHbXIxT1YxckVz?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal O Semanário",
-      "headlineJa": "雨季にはデング熱対策に特に注意が必要。予防方法をご覧ください - オ・セマナリオ新聞"
     },
     {
       "articleId": "gnews_6b855bedee927d81",
@@ -137,7 +646,7 @@
       "headlineTranslated": "Brazil could register 860,000 cases of dengue fever in 2027; El Niño worries authorities - Rádio Metrópole",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:46:38+00:00",
+      "publishedTimestamp": "2026-12-23T19:44:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemYyMVAyV1FOcXRtLTNTY0tPZEpFMVBmRzlLSHFLSVdDNnhPbGs1V2NrQm9zNG0wUlRHNjVyWGs5NUxXLTF3SVUxWlZSUzRqeDFJelNxc2RMcklhV2syV2RnQjBzRDRTM3NIWFBybzlBNUNBSlA0LWRPUnY4WFVtLWpOOTdVTEF6RlctaHhYZ2hRVlVKSkw4dHB3MURhVTNnbVJ0bmdTcXQ3Q1Q1M2xJcnQ1LVBIaEJzZXBCTEpKekR5emp4NlJwcm9R?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
@@ -232,24 +741,24 @@
       "headlineJa": "ゴイアニア市、デング熱発生率の高い地域で燻蒸消毒を再開 - メトロポリタン新聞"
     },
     {
-      "articleId": "gnews_da6ba97639eb3d8c",
-      "headline": "Governo de Goiás reforça vacinação contra a dengue |… - Prensa Mercosur",
-      "headlineTranslated": "Government of Goiás reinforces dengue vaccination |… - Prensa Mercosur",
+      "articleId": "gnews_4e72c6960719a9a0",
+      "headline": "Prefeitura de Goiânia inicia aplicação de fumacê em bairros da capital - goiania.go.gov.br",
+      "headlineTranslated": "The city of Goiânia has begun applying insecticide fogging in neighborhoods of the capital - goiania.go.gov.br",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T16:56:58+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnROWlhRNXdEcWdkeUJCRnIxdVFmRE80Wmx0TUZ4SXFBRUdHbDJ6VWxQc2l4QkdqM2l3RXV4eVFwX3pzQkpVbzZiNDN1azBQbDJJa0E5RlkzbVlIcGlybS1YbjFTTjZpRnpLRU1pOUI2cXNmQWM2ZEJUY3JCd3JldTBJUkxybzZIU2J4S1EtVXpTYTg?oc=5",
+      "publishedTimestamp": "2026-12-23T17:04:07+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXl5SUtRUlQzTlNtdkE2Q2FMUmxvS3lzMk5lYXdVZTNnNmEwSWNQZkg4enplUFQ2MC1RdTh4SWVnejNTZW42WVFMTGZ2NTRKQnJsdVJTZGJLZ0ZhamMydTFUNVVsZFQxM0VaUXEyVmd6TnpQNm1WQXJEVVczS3pmNjNIdzBEN1YxaVB1Ulp6aVFwUmpKbXY5akMycWNQM1JJZWNDdUFYblpqUQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue"
+        "Doença infecciosa (não especificada)"
       ],
       "locations": [],
       "states": [
         "Goiás"
       ],
       "dataSource": "Google News",
-      "sourceName": "Prensa Mercosur",
-      "headlineJa": "ゴイアス州政府、デング熱ワクチン接種を強化 |… - プレンサ・メルコスール"
+      "sourceName": "goiania.go.gov.br",
+      "headlineJa": "ゴイアニア市は、首都の各地域で殺虫剤の噴霧散布を開始しました - goiania.go.gov.br"
     },
     {
       "articleId": "gnews_2415a9f4c107f7af",
@@ -270,26 +779,6 @@
       "dataSource": "Google News",
       "sourceName": "TV Brasil |",
       "headlineJa": "サンパウロのデング熱患者の40％は高齢者であることが判明 - TV Brasil |"
-    },
-    {
-      "articleId": "gnews_3326061f6e6a5c0b",
-      "headline": "Surto de sarampo atinge região entre Suíça e Alemanha - 23/12/2026 - Equilíbrio e Saúde - Folha - Howl.link",
-      "headlineTranslated": "Measles outbreak hits region between Switzerland and Germany - 12/23/2026 - Balance and Health - Folha - Howl.link",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T15:24:58+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16TjhUZXVjb0dCdWdnYUgtcm4zXzd4aUFvN054NDJHU3dMSjJsdnptQUo4NTEydXRJbDcw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Howl.link",
-      "headlineJa": "スイスとドイツの間の地域で麻疹が流行 - 2026年12月23日 - Balance and Health - Folha - Howl.link"
     },
     {
       "articleId": "gnews_c431d98e4234b8a9",
@@ -333,6 +822,26 @@
       "headlineJa": "ブラジルでは2026年に麻疹の症例が3,379件記録される見込みで、ワクチン接種キャンペーンを強化している - アギト新聞"
     },
     {
+      "articleId": "gnews_dc9a1f5bbdffbc54",
+      "headline": "Por que o aumento de casos de influenza aviária nos Estados Unidos representa um risco para a avicultura brasileira? - Food Safety Brazil",
+      "headlineTranslated": "Why does the increase in cases of avian influenza in the United States represent a risk for Brazilian poultry farming? - Food Safety Brazil",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T10:30:19+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTTZ1NHg1NmdreDdwVWs1NFBVYmFvaDBzOE1GMGJfelRfd0tUejdiODhrUVJBbnVIU2xTb19XN1ZscmtCN3U0U3BqdmxMX1A1RnVSdHJ2cFFvTk9SNmh4V0RZU2tVLTBUamtFQVFFVkJhbENsdWJQWnNpRzB2YVpXVU1PSWlyalJXclQyWjY2VXo1TXVROHNUYzNDZktLaHZJbmZ2RENzc3R6MGVMQ214cEN2QW9JMzl5dDdrbGdyX1RmY0xQcWdiM05lRzRlaHBXeG1EUWh1R2dCdWtfY1E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Food Safety Brazil",
+      "headlineJa": "米国における鳥インフルエンザ症例の増加は、なぜブラジルの養鶏業にとってリスクとなるのか？ - ブラジル食品安全局"
+    },
+    {
       "articleId": "gnews_10068ef4f0d7a01b",
       "headline": "Santa Catarina tem mais de 1.600 casos confirmados de dengue neste ano - G1",
       "headlineTranslated": "Santa Catarina has more than 1,600 confirmed cases of dengue this year - G1",
@@ -351,26 +860,6 @@
       "dataSource": "Google News",
       "sourceName": "G1",
       "headlineJa": "サンタカタリーナ州では今年、デング熱の確定症例が1600件以上確認されている - G1"
-    },
-    {
-      "articleId": "gnews_1ae4ef85cdafeb7e",
-      "headline": "Férias sem dengue: veja quais cuidados ter com a casa antes de viajar - Tribuna Online",
-      "headlineTranslated": "Vacation without dengue fever: see what precautions to take with your home before traveling - Tribuna Online",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T07:00:36+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMlVqYlVVNkp6T3hSZHdQVUQ0S2QzMGY1cF9DMnpWLXpnQmxBVXQ4QXc5YVlCM3Z2LXVPZTg5M3lOOVpfVktFenc3VS1ZVEN5blJFX25xQllTbko0UlFTanJ1QlJyN1FqNzRyYlNpTHVxQXdvZ1ByNlNlUGVUTk5xRWlTZ3pvanl1dFBqWmNIXzdrSkJfRFoxQXk0SHh4ZEl6SHhaNTBzcDd0RlljN3Y5X1o0by1uMFJxQUZSdlo4SzRickk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna Online",
-      "headlineJa": "デング熱のない休暇：旅行前に自宅で取るべき予防策を確認しましょう - Tribuna Online"
     },
     {
       "articleId": "gnews_bf08f90659d0c343",
@@ -494,26 +983,6 @@
       "dataSource": "Google News",
       "sourceName": "Prefeitura de Aracaju",
       "headlineJa": "移動式デング熱対策隊が蚊との戦いを強化 - アラカジュ市役所"
-    },
-    {
-      "articleId": "gnews_a622e2b49ea73545",
-      "headline": "Cuidados com a Dengue - G1",
-      "headlineTranslated": "Dengue Fever Prevention - G1",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-22T23:25:52+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcklHTEF0eGRPTFprZUNpb0JSMWpQS1E0aVFiTmRrNEp4ZzVKMnBhMDhXZEVKSjVyRU83TDRaUXAtaUtUMnJSbU45TWoyTWVRRU5pVlNGWE5xV3p2SWJRdU5iWG5ZYk9xUnowX3VUelU1b0RwZUYyR2I4aG1LSk8taXlSdGJzUVR0LWczSy1BRnk2Y3dGSWhWTENxS3FHSU1zVS0yeXFjaWtQRGfSAboBQVVfeXFMT3VwX2JvWkN6SExEM2FWemR1TlY0YVRDSURrZ3hGTlNuUzF4SUVidm9ERVZwekJQVm1HYlFsbkhidkVGUE8xdlhsVU5VT1JxSTBQVDdwNndkQ1NyZXpEcHJnMGpyTjUxQnBmNWlKbjFlUE1LVUtUNUZrdUkxSzFockRvWC1yZUFOVkZZbTlCcms5U2RKVlM1SER6Nlp0NFRqV3Z5bG82MUx3NjFGcHJtYks1ejBoMGhaTWdn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1",
-      "headlineJa": "デング熱予防 - G1"
     },
     {
       "articleId": "gnews_798f450ad1adf6cc",
@@ -698,13 +1167,13 @@
       "headlineJa": "ブラジルにおける梅毒：保健省がワクチン接種に関する緊急警告を発令 - Capital Politics"
     },
     {
-      "articleId": "gnews_e70f2731dd3efc89",
+      "articleId": "gnews_a10dd74de6352031",
       "headline": "Brasil registra 3.379 casos de Mpox em 2026 - Portal Terra da Luz",
       "headlineTranslated": "Brazil will register 3,379 cases of Mpox in 2026 - Portal Terra da Luz",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-22T19:23:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm15aFNMUDRDVTEwdkExZmRnMjZUVVZnb1UwdE9weHEzbXlwWHRVR3hPaGY4U1hwNDhGTVlmWDA4Rk01R2dBazVlY3ZidXpfbFZMUEI0bE9Wcm1TY1RtODZ5VnM5OXhMbkF1aXAxTkMzc1pYQVluRnVlcVQzeFQzNF9kMjJpa1k1Q203NmU0bzFLZFJLbExn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUNtbk1hSk56UEl6aTIwazV4Wl9KVTRpeGV6OENrX0FNU29wN29ZU2VNZzhqcU5jVTZhZHA0bnMzem1zUGdWTWFoZUkwYi14Q3QwUjBYeWZKTWdrUTRnc0JraEFWTkE0NzJIendhUXowZlhmVF9jZWR2bEVISE1HWVN2ZGpIdE5LVVNKU0tqMzVjUXU2M2RJ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Mpox"
@@ -977,8 +1446,8 @@
       ],
       "locations": [],
       "states": [
-        "São Paulo",
-        "Amazonas"
+        "Amazonas",
+        "São Paulo"
       ],
       "dataSource": "Google News",
       "sourceName": "Portal do Marcos Santos",
@@ -1018,33 +1487,12 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News",
       "headlineJa": "マトグロッソ・ド・スル州の50の自治体で発生したヒト疥癬の流行は収束に向かっている - キャピタルニュース"
-    },
-    {
-      "articleId": "gnews_c0bdd91426d50c4f",
-      "headline": "Sidrolândia está entre os municípios prioritários no combate à dengue e à chikungunya em MS - Prefeitura de Sidrolândia",
-      "headlineTranslated": "Sidrolândia is among the priority municipalities in the fight against dengue and chikungunya in Mato Grosso do Sul - Sidrolândia City Hall",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-22T13:58:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUy01elBpVXdXS1VCNXhsUnlrQy1GUy1wQnk4cUM1NzdhMThjUTEtODlNSDF6dkx5UWtEcnZNM0ZIRENmTUNiajhyQWR5dmNnUGF2ZGQtX05Pb04yVlMzdjl4c1hZT1d1UGdDcV9CMDktNTlnZVA3OER1Mk1VWXpJLWMwQmttbVhqSFkwWnIxWHF4V2trVzNqdXNPNFBDWVkybWZnMjVRblFlc3hJejNCeS1ldmhudjIza2dJcEFRTXJpemlZcTVtUWd2VVRhSDc2T21kdVZHNUlRYkswT1MwSXhB?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Sidrolândia",
-      "headlineJa": "シドロランディアは、マットグロッソ・ド・スル州におけるデング熱とチクングニア熱対策の優先自治体の一つです - シドロランディア市役所"
     },
     {
       "articleId": "gnews_c796412d1c92161f",
@@ -1080,9 +1528,9 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
         "Mato Grosso do Sul",
-        "Pará"
+        "Pará",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "JD1 Notícias",
@@ -1207,475 +1655,6 @@
       "dataSource": "Google News",
       "sourceName": "Diário do Pará",
       "headlineJa": "携帯電話は羽音でデング熱を媒介する蚊を識別できる可能性がある - ディアリオ・ド・パラ"
-    },
-    {
-      "articleId": "gnews_486a2a7bec1872c0",
-      "headline": "Fundação Ezequiel Dias participa de ato simbólico contra a meningite - Agência Minas",
-      "headlineTranslated": "Ezequiel Dias Foundation participates in symbolic act against meningitis - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T19:47:40+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkR5YlNIVk8yeWYwN2FBTTlNYzhmTW43TGVHZlBKUGdTT0owSUk1eWl6V3RzRmhBR1BnUzVQM1hqOHJZVHFqMS1tSF9oTEhOUkNralZiUm1fUzN6ZjJvVDBWTkpYdWtBUDgxQmhUUExvX0pwTjM5NnFOWkU2SHY4a3JBVmVqU1hwa3hBZEczNmJYWDREdkU5WTVPanY5RUZvaTZ0TFNrbGwydVUyY1BDT3F0SHdOd0Zh?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Meningitis"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "エゼキエル・ディアス財団が髄膜炎撲滅のための象徴的な活動に参加 - ミナスジェライス州通信社"
-    },
-    {
-      "articleId": "gnews_abc9ac7931e8ed35",
-      "headline": "Após chuvas e enchentes, médica alerta para risco de doença que pode ser confundida com dengue - Primeira Página",
-      "headlineTranslated": "After rains and floods, doctor warns of risk of disease that can be confused with dengue fever - Front Page",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T19:33:24+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZG5TMjdjT1BmOU1PMVJuR1VSQmFxb3N2WEN3bWJTaHB5a2c3OEdvMWxfWVFkc0RWZDQxTUJvTzBRdkVmLUVScFFQeEI1UzFla3JhZlAzVWtoelVRWnBPR19kdjFfUk4xSGYtUHBFQWNwR2RwbXpxcjFpY0xYZGtIVHhHcW1acFo5T3hIdmIyMG53NTlITl9BRTRsUlhUY0VMU0lMZVI5dGRvYnRnaThfaTRFZzJRSl91Ym1xc0pRanpKUGhaSXl5eE1n?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Primeira Página",
-      "headlineJa": "雨と洪水の後、医師がデング熱と混同されやすい病気のリスクについて警告 - トップページ"
-    },
-    {
-      "articleId": "gnews_ad6a567a82b9cc26",
-      "headline": "Sarampo nos EUA: o que pais de bebês no Brasil precisam saber antes de viajar - VEJA",
-      "headlineTranslated": "Measles in the USA: what parents of babies in Brazil need to know before traveling - VEJA",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T19:00:50+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEVrcEhPak1kRHFTbmFIeGhaVXlzS0gtRDltSU1sc2VnRDViT3dvTUJ6MlZ6OWpkbUNmbDFjdjBGdFBOS09KcDRpVklzVzVNMnhxTmtnVURPXzlmV2wyTWNHd1BtSzdxaGFjOXpTdkdMM1JvN2Joem5NVFQxZDNaZW9JWVVHUG1ROW45Vm5xdlRpUTA5dGdLbVJTT3lMTVJid1NrYTcwZC1OeWVpbVE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "VEJA",
-      "headlineJa": "米国における麻疹：ブラジルに赤ちゃんを旅行させる親が知っておくべきこと - VEJA"
-    },
-    {
-      "articleId": "gnews_7b8c444df82dcbae",
-      "headline": "Duplo surto de dengue e chikungunya coloca Sidrolândia em alerta sanitário - Região News",
-      "headlineTranslated": "Double outbreak of dengue and chikungunya puts Sidrolândia on health alert - Região News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T18:03:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTd2enpDdG5oX2MyZHRpaWZNZWZlNDV1R3k4X1hNT3dPSEdwRFVlZzVHTENXWk1SbXY3ZDZEOFFIODMzTmtYVVlwQkZsMWRiaG96ekZhQmNPRTBYWVNaQnZOOWd4czZkODBKVGptd09UMld6c1RDUHU1U0s5Und4SXRTZkRjS3VrY24zalQ5QzNEbUd5N2w0OUxEcW9HUVZlNngxU2xsaVFILUlYOU9oMTkxR1lVV1Y2a1ln?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Região News",
-      "headlineJa": "デング熱とチクングニア熱の二重流行でシドロランディアに健康警戒警報発令 - レジオン・ニュース"
-    },
-    {
-      "articleId": "gnews_9a31371fbb77eadd",
-      "headline": "Professor Flávio Codeço, da FGV EMAp: dados sobre a incidência de dengue e chikungunya para 2026-2027 - al1.com.br",
-      "headlineTranslated": "Professor Flávio Codeço, from FGV EMAp: data on the incidence of dengue and chikungunya for 2026-2027 - al1.com.br",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T17:23:04+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVmwzUi1iZ2ZkcUYwZVRoaFVIZUZfajdSNUJOaXVyRE0zYnhUZEhfbW9ZVXE2N1pDMW1ydXJSSkhBZkNpaDJsMFdlOE41SC1GT3VDLU51RGcwVGpkYlZ3ZDlaSFVJZ19TTEh0cnJXR3hJWExWUGlkajFlZmd6YmtURHl6aEc1T3ZVYjBycy1VUVhXNDZodHZmc2VHMnlDYmJZTXdZWnhJV0d6V1RVQkpRLVhrRDRXbW9uYnZ3Z0Q4NTNlbXYzM3gxSWwzUFVuN2xTYUtPcTBaSVZmWDQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "al1.com.br",
-      "headlineJa": "Flávio Codeço 教授、FGV EMAp より: 2026 年から 2027 年のデング熱とチクングニア熱の発生率に関するデータ - al1.com.br"
-    },
-    {
-      "articleId": "gnews_081523e8015e0038",
-      "headline": "Mato Grosso do Sul registrou 168 surtos de sarna em 2026, mas só dois seguem ativos - Midiamax",
-      "headlineTranslated": "Mato Grosso do Sul recorded 168 scabies outbreaks in 2026, but only two remain active - Midiamax",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T16:13:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQelpRajQ3TElkS1ZUblNkcVBjSEZYV0JHMktYY21RVkplUUJOVXlObTl6U2steENoMzFHQTdBX3VKR25sdVVkWmpnWURFeHNMejQ0SmJ1QTdFVnBHRGozamlCTEVEYnMteDdualRUOG8xb190NXVXWXlyd1ZjVkhTOXAwSzFRZjl0NUxqTllmbHZBaFB4Yk01Z1RJcmNVYkZQZDJjd0NfbkloVEEzVWc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Midiamax",
-      "headlineJa": "マトグロッソ・ド・スル州では2026年に168件の疥癬発生が記録されたが、現在も活動しているのはわずか2件のみである - ミディアマックス"
-    },
-    {
-      "articleId": "gnews_87fd0cec3903813a",
-      "headline": "FVS-RCP reforça prevenção e controle ao sarampo em zona de difícil acesso de Santo Antônio do Içá, no Alto Solimões - Inteligência Brasil Imprensa",
-      "headlineTranslated": "FVS-RCP reinforces measles prevention and control in a hard-to-reach area of Santo Antônio do Içá, in Alto Solimões - Inteligência Brasil Imprensa",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T16:03:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSkRyOV9UeE5LbUwtdmJZdVAwNmhtQ0VFZEF1R19BVG14a1RMM2p6OWlUenh6T3E3V3QxbW5jYmIyRVlBczktN0ZoN19aMDRaR0t6a2lCbURVOGpRZlFpbGVfeUdQTU9QdFRfZnBiVUpGb0NiUVlWcjFMV2pNTW1DTUJNS3ZlSHVYUkUwSFBGSm54OXN5eko1RHhPS0Y0ZjQzcllFbExjclhDUEVCWmxMbFlCTERBNURNaFI0NmMyRG9JRVZ1S2tQYklDMWUxelFMSUczWHJRY0FyZHQ3T2g2cHFR?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Inteligência Brasil Imprensa",
-      "headlineJa": "FVS-RCP、アルト・ソリモンエス州サント・アントニオ・ド・イサの到達困難地域における麻疹の予防と制御を強化 - Inteligência Brasil Imprensa"
-    },
-    {
-      "articleId": "gnews_df9eea5f7f5308ce",
-      "headline": "Mpox ultrapassa 3 mil casos no Brasil, e vacina chega a grupos prioritários - Senado Federal",
-      "headlineTranslated": "Mpox surpasses 3,000 cases in Brazil, and vaccine reaches priority groups - Federal Senate",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T15:49:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjRtOUpNWEdrOTJYcnVEOHBwN3E3dVFndzhocXEtOXJhR1pCTmRvUllVSDJjckNqb0RLRkJURHhremN6eHE0UmlzNFRDbGNNV1lIRjN0SEQ3YVd2WGxqZXQzZEptSlUxOHR0TW53d1Bkb2pUdTVYUGdFVUk0VVBleE5IaGx2VHNhNWt1VHpzME9oTnJ1SEFHbzJib1JxMFlYMDdPOExKN0dTaDEyUDhFWkJJblRnZzA1Tlo2YlM4RUlCMmltRFRENA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Senado Federal",
-      "headlineJa": "ブラジルでMpox感染者数が3000人を超え、ワクチンは優先接種対象者に届けられる - 連邦上院"
-    },
-    {
-      "articleId": "gnews_ee4047dfd5995639",
-      "headline": "MS recebe 350 doses da vacina contra a mpox e reforça estoque estadual - pontaporaemdia",
-      "headlineTranslated": "MS receives 350 doses of the vaccine against measles and reinforces the state's stock - pontaporaemdia",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T15:40:09+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVdOQVZxYTJaSF8wbFcyX1VqQmxjc19hbGZSN2ZCSDh1T3p5QnlyMHpRSjQ4aGpLTld1VVB2Y1NaTU9qckI3c0pfUWg4NWhkUmplQm9sTjBNU3hRTlF3SHk4MFlhcjlWdS02Nldld3hIU3hndDU0M3M2QVdGUmVQSWZFcy04dEpHaDNSQ2dHaHpBUVRzaW05S0JpaUc0QUpPQkpxQ0JFb3FKeG1yQWhtbGF2RG9nLTAwWnc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "pontaporaemdia",
-      "headlineJa": "MS州は麻疹ワクチン350回分を受け取り、州の備蓄を増強した - pontaporaemdia"
-    },
-    {
-      "articleId": "gnews_1c6121bf3d013330",
-      "headline": "Secretaria de Saúde lança novidades do combate à Dengue nas redes sociais - Agência Minas",
-      "headlineTranslated": "Health Department launches new dengue control measures on social media - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:28:27+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk5Hak94M0QtVUtlZ01SLVd6NHp6VkJxeU9pbEUzU0pIOG5aNTA5UHVHZ0poWXk0ZmRGTVZvcFk3LWd5eHNjRFpOdy1lZHVvXzhyenBSZkhVWDk3LS01d2dOa0txWFRNQW1BMVFJOGhQTzkxZlhKWlpOR0V3WGY0eUlpbTlCdnF4dmRlUUdZSWUyZU5RNDFLMV9fdE9neHNDMjAydzA0WUFQUnZ0c2ZsOHgzTklKbC1RUWhUbm91MA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "保健省がソーシャルメディア上で新たなデング熱対策を発表 - ミナスジェライス州通信社"
-    },
-    {
-      "articleId": "gnews_1b988336d1586f0f",
-      "headline": "Maricá adotará método Wolbachia para reduzir casos de dengue e chikungunya - Brasil de Fato",
-      "headlineTranslated": "Maricá will adopt the Wolbachia method to reduce cases of dengue and chikungunya - Brasil de Fato",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:23:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmk5OXIwZnhpSXlUY1FjUG1IX2YzOUxtMF94ZFVuT3BrMWhMZXhyTDBYd3pXeUM2aENkZEQ1WjZwX3ExWEtvcS0zUURXTnR0QUZqWXV4ZklzdFBYQTJXWGtBVjBKd0lnWHVnR0JneGUzY0RHc3BBSHlVU2cyNlRrTVpLNExXeElISDhjLVpVNXBZT0pCUnRXS3hhTmxrTVpUYjgyRWdSOXEySG40M3lCVHJhX3I4enJkRkE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Brasil de Fato",
-      "headlineJa": "マリカ市はデング熱とチクングニア熱の症例を減らすため、ボルバキア菌を用いた方法を採用する予定 - Brasil de Fato"
-    },
-    {
-      "articleId": "gnews_3aecec9a30d8c787",
-      "headline": "Casos de dengue em Goiás já superam em 28% os do ano passado! - R7",
-      "headlineTranslated": "Dengue cases in Goiás have already surpassed last year's figures by 28%! - R7",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:10:38+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0FvcklpODdldzgxWFBTTUNzRWZLNnpNVFJObzBqaEY1VGpVWlRCUzFxeFJnN3Nqa3JFRFhmYm1Fak94THRPZFZMZE91T1U2MUh5QmdfT2V4Um5vY1VXLW1BSkdPaFV2MDVyd0p2SmJ3V0dZT1B2NzBMOE9sM3N0eDhDaU5obGFTenU3WFdmaFJXYjVUVDVkS3NkVnNNWVNr?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "R7",
-      "headlineJa": "ゴイアス州におけるデング熱の症例数は、すでに昨年の数字を28％上回っている！ - R7"
-    },
-    {
-      "articleId": "gnews_ccfd7efea8e376e6",
-      "headline": "Sarampo: ação leva vacinação a áreas isoladas do Amazonas - Portal do Marcos Santos",
-      "headlineTranslated": "Measles: Campaign brings vaccination to isolated areas of the Amazon - Portal do Marcos Santos",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:00:39+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVOcFBiTlo5QXZtZjhOdEFheVdxWUxmNWtjTERMblYtR3QxRDB4Q0lvNi03UnZVRVQwYkpvNzVRTm94ajNIRGc1eFlaeld6dVY0UnlFdGlld2dDZkFJb3Rvby1ZUTFPYWRoMExKUGtXZW9ScUd6NTV5Q01VRTZyMXRBYkpRWVlMRm12d2dCaE1RMmlyQkZFQ0ItZXZYLW1aZFE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "São Paulo",
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal do Marcos Santos",
-      "headlineJa": "麻疹：アマゾンの孤立地域にワクチン接種キャンペーンを実施 - マルコス・サントス・ポータル"
-    },
-    {
-      "articleId": "gnews_383209836a029494",
-      "headline": "Mato Grosso do Sul terá novo inseticida contra o mosquito da dengue | Notícias de Campo Grande e MS - Capital News",
-      "headlineTranslated": "Mato Grosso do Sul will have a new insecticide against the dengue mosquito | News from Campo Grande and MS - Capital News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T13:41:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOczZZVDRLaXBMRlNfbGN2SGUyMzl3Y290cGl0MHdaSWpQVFZvcmJ3N3JaaTBIUVVqUUxyTUItSlhxY0EzZUZfQk5XQklMMWxHMTlIdk05RkR1UU9wNWtJUjBpOXRwLXZUbTJFU3FIYUFPcWZ0bUFxcF9vWXVXZ3JBY0NlQXZZR1FMMUJUMU8zb3FJR3FtNEFhQVEzcEhCeW81b19TbVl1NXdmNjVCRk9IaWMwRm5QNUp6d3pUbGRlYmNkYndXY1UtWjNubmlIQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Capital News",
-      "headlineJa": "マトグロッソ・ド・スル州にデング熱蚊対策の新殺虫剤が登場｜カンポ・グランデとマトグロッソ・ド・スル州からのニュース - キャピタルニュース"
-    },
-    {
-      "articleId": "gnews_437e441f841cc80f",
-      "headline": "Enchentes elevam risco de leptospirose e acendem alerta em todo o Mato Grosso do Sul - Capital News",
-      "headlineTranslated": "Floods increase the risk of leptospirosis and raise alerts throughout Mato Grosso do Sul - Capital News",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T13:02:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbml6SkptSlhDeHhTaDRseTFmakxuWFdkOHNrSjJ0VjNHVmE3NEpZZmlLeWtYU0I2aW1rXzdfUkFOcWt6TkhSRFhQSDk5d2Q3YUl4UC1RSjhOMVJIMlFVOXJ3c0NWUXpfOFpTWVdFcC00NnYwMGNudUE5WVNUNEZBUl9TdHdlN3NCeHNLdExmLXk3STNpWFJkVkU3aXlvazJybjBqWFhmQXpmdlJ3NTV2UDdmVEJXT0xhNGlST0M5NWVOUnhLa1NQNXlhZDJxUUR0Mk41LWpJeWMtb1RXeTBZb1gzWVE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Capital News",
-      "headlineJa": "洪水によりレプトスピラ症のリスクが高まり、マットグロッソ・ド・スル州全域で警戒態勢が強化される - キャピタルニュース"
-    },
-    {
-      "articleId": "gnews_4ab33c1bc1714fb5",
-      "headline": "MG tem resultados positivos na mobilização contra dengue - Agência Minas",
-      "headlineTranslated": "Minas Gerais sees positive results in mobilization against dengue fever - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T10:17:24+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1R5LUlNTzdQM2dxcHlWUFJVRm9XS3BOZndZZUVYLXU3NU5Uc2tRZ05pblFTc19uRll0cm5xM3ZDa3BxMlhKVHBhM2hfYms4Um5qLVNqTVROelpBUVhHN2VGN0J0T3ZwNVBMbkRGdE9tdHNzYXFTakszS0VzVGJEX0J5c3FpXzNLQ3JZTUdfYVhXLUdGQU5hb0FhbEZwQjZteld0dV8zTW8?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "ミナスジェライス州、デング熱対策の取り組みで好結果を確認 - ミナスジェライス州通信社"
-    },
-    {
-      "articleId": "gnews_7ed0262d44ba4ab2",
-      "headline": "Programa de combate à dengue é apresentado na Agência Metropolitana - Agência Minas",
-      "headlineTranslated": "Program to combat dengue fever is presented at the Metropolitan Agency - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T09:47:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHg2ZWRkNTRhb05WVXB5RHhFOFFtb2FicEI4MGxLMTQ3dzR4N1FiYnNMTGtnb3lndEtBUDVJc2xRZDBZQ0dtOVd0V2RQa3hpRWhCT3lIS2lHbWpYdkRTczlMY3dHUVQ5X1hpQy1lQVk5RXFEaHJwQ2hNaVh1aF9QbWFSUzFEYkxnMkVaNHp3OUtFOENRS2h4bnI3SUs3ekVsdlFsUnlza0hPR2pGM3BEemdEUm5YTkE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "ミナスジェライス州首都圏庁でデング熱対策プログラムが発表されました。"
-    },
-    {
-      "articleId": "gnews_9cf3edae32d6c2e8",
-      "headline": "Amapá confirma primeiro caso de mpox em 2026, vindo de Belém - TV Sim Brasil",
-      "headlineTranslated": "Amapá confirms first case of mpox in 2026, originating from Belém - TV Sim Brasil",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T08:09:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1JMdUJzTUpqblZtU3BVTW5lTDg5Um5hVlA3a1RjREF1YVJXREJQbXFaT2Z0VnVLS19WVlh6UUpMWUVQU3E4ZWh1ejhBUFd3aGRTX3NYamdNeVI2bmpIOEUwTTBXSmN6VHhLRkhnY2xjM1lRWW1vMFhVaW04TERrMThFTjRmcXlKVlRzYzdUdzZuZmI0UUZjTTdmbWFjWGhXT2paT3BfcmJ0TXd3M3d2SzF3?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Amapá",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Sim Brasil",
-      "headlineJa": "アマパ、2026年にベレン由来の初のmpox感染者を確認 - TV Sim Brasil"
-    },
-    {
-      "articleId": "gnews_b8f1a9a111733970",
-      "headline": "Secretaria de Saúde promove sorteio no Facebook para combater a dengue - Agência Minas",
-      "headlineTranslated": "Health Department promotes raffle on Facebook to combat dengue fever - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T06:07:25+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV2FZb3JzOVJ3UlpvbDRmOXVZU3BSMXhqdEQ2ME9CTDNyV1NMUnE1WXNqc09YM0EtZUIzVFJKSlozalJySWM0SVNVdTU5aU5FcVp2SWJ2TE1tMUlhdjE3U0tmZ3hZUVI3WWJHSm9qYkE3VlJRU2VXRExTdFNqQTJOcjhYQlY3R1ctYURpdTlOS0Q1MmxpcFhpTnJIYnRWaVRKUkJyTXdFUHk5WE1lUU5jM09HVUJ0bHAyMDdN?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "ミナスジェライス州保健局がデング熱対策としてFacebookで抽選キャンペーンを実施 - ミナスジェライス州通信社"
-    },
-    {
-      "articleId": "gnews_0c665060972146e1",
-      "headline": "Casos de dengue caem 55% e mortes têm redução de 64% em MG - Metrópoles",
-      "headlineTranslated": "Dengue cases drop 55% and deaths decrease by 64% in Minas Gerais - Metrópoles",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T05:30:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGpNRzVzS0d5Q1lsOFc4RTBiOHhOQ1QwaFN5RW5OSHBsbFQ2dFBNWndlaE9SQk9zOGx6bmtIUDl2eENpaklxSkphdnBUc2ZuaS11V2xNNDIwc1NxRFBiU2RYZmIzT1hlZF9ab2RjVW43N2trQzRCLWd0Zkh0TWJJZDJjQlhySEJ6UlhSbWZWN1VNcWxIai1lMTJRbUs?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Metrópoles",
-      "headlineJa": "ミナスジェライス州（メトロポリス）でデング熱の症例が55％減少、死亡者数が64％減少"
-    },
-    {
-      "articleId": "gnews_a7aa7b6b2a57ca21",
-      "headline": "Dengue Ville é apresentado à rede estadual de ensino - Agência Minas",
-      "headlineTranslated": "Dengue Ville is presented to the state education network - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T04:25:28+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0RsR1Y4cmtxWEplcDN1VThnR3Qyb3ZFOTg5NUUwNlNLYURRUGRyZHA5NVFwREUwQXRYSDlGZnh0bmFKOHdQaVFydWI1Y3VLaFhRXzBZdURvNlJrb0tkWmRINHlGRHVyZk1vSWczVWw3S3hDYVQzX2xYWXVuVWE0bXV4ZGZ1TF85dDcySXZjTkhSRFZZcHE1UThEVzdHVy15dHNN?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "デング熱の町がミナスジェライス州の教育ネットワークに紹介されました。"
-    },
-    {
-      "articleId": "gnews_c3dea5558d2321b1",
-      "headline": "Minas Gerais está mobilizada para combater o mosquito da Dengue - Agência Minas",
-      "headlineTranslated": "Minas Gerais is mobilized to combat the Dengue mosquito - Minas Gerais Agency",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T03:44:14+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZW1YX1V2Z1BoZmxuQkxLNU9BY0JPZkxzQy0wWndTS2t0R21VQi1HYUJTYUtTZmFodHRuU1lHa0lXTEkwQUlraUl0V01mQnRMRURRbDg3MzJGcHJ6SGcxeG41ZFpKYkw2UEpfME9qZUwybUtlaVdnSXV6czhFWVBLTlJWV2xmbnQ0VVRfSDFMaGlzdjltVTJpU1I5dEJhbXF5aFQ3SkNHOFFxdmxYdkFsbFZ3?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Minas Gerais",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas",
-      "headlineJa": "ミナスジェライス州、デング熱を媒介する蚊の駆除に動員 - ミナスジェライス州通信社"
-    },
-    {
-      "articleId": "gnews_cb4c623841d2f2cc",
-      "headline": "Sespa descarta surto de Mpox no Pará - RomaNews.com.br",
-      "headlineTranslated": "Sespa rules out Mpox outbreak in Pará - RomaNews.com.br",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T23:19:31+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0w4RHdsM2FVS3JNejBFN1FzQ05lOFVaQUxrVmJ4T1ZHdzFVXy1JUUxUY1l2b2JTdXQwYkdkV2xGVjZER0hPODdoSENpaWo5VVdJS0RrdVZacldHYjRJMzJzdFV0aTJydnoteGtlWE9LZmxlTlJzcU9WdFVkOEZUUzNxTQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "RomaNews.com.br",
-      "headlineJa": "セスパ、パラ州での梅毒発生を否定 - RomaNews.com.br"
     }
   ]
 }
