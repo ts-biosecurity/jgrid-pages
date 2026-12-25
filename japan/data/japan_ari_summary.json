@@ -1,57 +1,53 @@
 {
-  "generated_at": "2026-12-24T21:20:13.268067+00:00",
+  "generated_at": "2026-12-25T21:19:51.648216+00:00",
   "source": "急性呼吸器感染症サーベイランス週報",
-  "source_url": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/acute-respiratory-infection/weekly-report/archive/2026/ARI_2026w49.pdf",
+  "source_url": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/acute-respiratory-infection/weekly-report/archive/2026/ARI_2026w50.pdf",
   "year": "2026",
-  "week": "49",
-  "reporting_period": "2026年11月30日～2026年12月6日",
-  "raw": "2026年第49週（11月30日～12月6日）におけるARIの定点当たり報告数は77.62（報告数289,131例）であり、前週（11月23日～11月29日）と比較して増加した。 ARIの定点当たり報告数が前週を上回った都道府県は 45件であった。全ての都道府県でインフルエンザの定点当たり報告数が10を上回った。各感染症の定点当たり報告数では、インフルエンザは22.63、COVID-19は1.02、A群溶血性レンサ球菌咽頭炎は2.01、RSウイルス感染症は1.26、咽頭結膜熱は0.29、ヘルパンギーナは0.20であった。年齢群別にみると、報告数が最も多かった年齢群は、インフルエンザ、COVID-19では10-59歳、RSウイルス感染症、咽頭結膜熱、ヘルパンギーナでは1-4歳、A群溶血性レンサ球菌咽頭炎では5-14歳であった。また、新規入院患者数は、インフルエンザが2,854例で前週より667例増加し、COVID-19が257例で前週より53例減少した。2026年第49週に検体が採取されて集計時点までに報告されたもののうち、インフルエンザウイルスA型は25件、RSウイルスは7件、SARS-CoV-2は3件、インフルエンザウイルスB型は0件であった。",
-  "ari_per_sentinel": 77.62,
-  "ari_total_cases": 289131,
-  "ari_trend": "増加",
+  "week": "50",
+  "reporting_period": "2026年12月7日～2026年12月13日",
+  "raw": "2026 年第 50 週（12 月 7 日～12 月 13 日）における ARI の定点当たり報告数は 76.17（報告数283,355 例）であり、前週（11 月 30 日～12 月 6 日）と比較して減少した。 ARI の定点当たり報告数が前週を上回った都道府県は 14 件であった。全ての都道府県でインフルエンザの定点当たり報告数が10 を上回った。 各感染症の定点当たり報告数では、インフルエンザは 22.41、COVID-19 は 1.07、A群溶血性レンサ球菌咽頭炎は 1.91、RS ウイルス感染症は 1.53、咽頭結膜熱は 0.33、ヘルパンギーナは0.22 であった。年齢群別にみると、報告数が最も多かった年齢群は、インフルエンザ、COVID-19 では10-59 歳、RS ウイルス感染症、咽頭結膜熱、ヘルパンギーナでは 1-4 歳、A 群溶血性レンサ球菌咽頭炎では 5-14 歳であった。また、新規入院患者数は、インフルエンザが 2,572 例で前週より 282 例減少し、COVID-19 が 260 例で前週より 3 例増加した。2026 年第 50 週に検体が採取されて集計時点までに報告されたもののうち、インフルエンザウイルスA型は 48 件、SARS-CoV-2 および RS ウイルスは 3 件、インフルエンザウイルス B 型は 0 件であった。",
+  "ari_per_sentinel": 76.17,
+  "ari_total_cases": 283355,
+  "ari_trend": "減少",
   "diseases": [
     {
       "key": "influenza",
       "name": "インフルエンザ",
-      "per_sentinel": 22.63
+      "per_sentinel": 22.41
     },
     {
       "key": "gas_pharyngitis",
       "name": "A群溶連菌咽頭炎",
-      "per_sentinel": 2.01
+      "per_sentinel": 1.91
     },
     {
       "key": "covid19",
       "name": "COVID-19",
-      "per_sentinel": 1.02
+      "per_sentinel": 1.07
     },
     {
       "key": "rsv",
       "name": "RSウイルス感染症",
-      "per_sentinel": 1.26
+      "per_sentinel": 1.53
     },
     {
       "key": "pcf",
       "name": "咽頭結膜熱",
-      "per_sentinel": 0.29
+      "per_sentinel": 0.33
     },
     {
       "key": "herpangina",
       "name": "ヘルパンギーナ",
-      "per_sentinel": 0.2
+      "per_sentinel": 0.22
     }
   ],
   "pathogens": [
     {
       "name": "インフルエンザウイルスA型",
-      "count": 25
+      "count": 48
     },
     {
       "name": "RSウイルス",
-      "count": 7
-    },
-    {
-      "name": "SARS-CoV-2",
       "count": 3
     },
     {
