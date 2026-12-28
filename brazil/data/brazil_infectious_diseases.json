@@ -1,50 +1,934 @@
 {
-  "generated_at": "2026-12-27T21:16:31.094276+00:00",
+  "generated_at": "2026-12-28T21:18:11.791356+00:00",
   "date_range": {
-    "start": "2026-12-24T21:16:31.094276+00:00",
-    "end": "2026-12-27T21:16:31.094276+00:00"
+    "start": "2026-12-25T21:18:11.791356+00:00",
+    "end": "2026-12-28T21:18:11.791356+00:00"
   },
-  "total_articles": 33,
+  "total_articles": 67,
   "translation_status": {
     "status": "ok",
     "languages": {
       "en": {
-        "requested": 33,
-        "available": 33,
+        "requested": 67,
+        "available": 67,
         "missing": 0
       },
       "ja": {
-        "requested": 33,
-        "available": 33,
+        "requested": 67,
+        "available": 67,
         "missing": 0
       }
     }
   },
   "state_summary": {
-    "Goiás": 5,
-    "Brasil (estado não identificado)": 6,
-    "Pará": 7,
-    "Alagoas": 2,
-    "Tocantins": 1,
-    "Sergipe": 3,
-    "Paraná": 1,
-    "Mato Grosso do Sul": 1,
+    "Maranhão": 1,
+    "Brasil (estado não identificado)": 22,
+    "Goiás": 10,
+    "Pará": 23,
+    "Santa Catarina": 4,
+    "Mato Grosso do Sul": 2,
+    "Pernambuco": 2,
+    "Amazonas": 2,
+    "Bahia": 3,
+    "Rondônia": 2,
+    "Acre": 1,
     "São Paulo": 2,
-    "Amazonas": 5,
-    "Bahia": 2
+    "Paraná": 2,
+    "Tocantins": 2,
+    "Minas Gerais": 1,
+    "Alagoas": 1,
+    "Sergipe": 2
   },
   "disease_summary": {
-    "Dengue": 18,
+    "Chikungunya": 2,
+    "Zika": 1,
+    "Dengue": 51,
+    "Doença infecciosa (não especificada)": 8,
+    "Influenza": 1,
+    "Avian Influenza": 1,
+    "Yellow Fever": 2,
     "Meningitis": 1,
     "COVID-19": 1,
-    "Mpox": 6,
-    "Chikungunya": 1,
-    "Doença infecciosa (não especificada)": 4,
-    "Leptospirosis": 2,
-    "Malaria": 1,
-    "Measles": 4
+    "Mpox": 5,
+    "Leptospirosis": 1,
+    "Malaria": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_f7e9ed3226131986",
+      "headline": "Dengue em 2027: El Niño aumenta o risco de surto de dengue, zika e chikungunya no país, e o Maranhão entra na conta - cachorraotv.com.br",
+      "headlineTranslated": "Dengue in 2027: El Niño increases the risk of dengue, Zika, and chikungunya outbreaks in the country, and Maranhão is included in the calculation - cachorraotv.com.br",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T20:34:53+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ3V0YU1aUG9lazJkMnJnWXhzMDBqcFdSOV9rX0owT2JlM0VZbkwzWFN0NXZFbDNXcHFwQW1KUjRvanhDU2piTmEyNTdEOG9lSVluRnFTSlVjNXQ2RDVGLWdINl9hYkVrNGRCOGJrWjJCajdzcy1zMGdzZ0ZFN2lHNUdNMUh6VHBEcWVXamFHc3dzOXRkeXBLUTJ2SVE3U1hUMnFaY2dQNUFwS3RDZlI0M2MyUHQzQl9nVjRIVC1vbEtUQ0d2ZWthVHAtcUJWWGctNlBwcGRwWjh2MlU1enhGODd3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Zika",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Maranhão"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "cachorraotv.com.br",
+      "headlineJa": "2027年のデング熱：エルニーニョ現象により、国内でのデング熱、ジカ熱、チクングニア熱の発生リスクが高まり、マラニョン州も計算対象に含まれる - cachorraotv.com.br"
+    },
+    {
+      "articleId": "gnews_7d288a37679c8679",
+      "headline": "Brasil pode registrar até 1,6 milhão de casos de dengue em 2027, projeta Fiocruz - Jornal GGN",
+      "headlineTranslated": "Brazil could register up to 1.6 million cases of dengue fever in 2027, projects Fiocruz - GGN Newspaper",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T20:17:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPclMxclVlMGNiMkJ0LWpYUUZuZV96VWZnanFDbWlmQXR5MmRxZzFNVDQ4VUNTb3laeFNiaGIwOHNqRkNGQ2Q1dVUxNmtsVS1lZ1dwTnVWUFRZaWg1cXRBM3paWkJmWnlCb2NBSlpsUXBubjV1Y1dQNWQtb3NobTZDY1diUHlvalRiZF9jS2l2TWN3MnY5OXpXZDhTZVB6eHBVYzJ3aWRTdnBaYkRRQmV5VkdBeXZSXzExaEZycTdTS2V1enJHcjhfM3BrTkxJbFRsUVhKV0V4T25UTmVvc0Jv?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal GGN",
+      "headlineJa": "ブラジルでは2027年にデング熱の症例が最大160万件に達する可能性があると、フィオクルス研究所が予測している - GGN新聞"
+    },
+    {
+      "articleId": "gnews_8b3c7f0440a48ca3",
+      "headline": "Após notificação do governo, OMSA atualiza surto de Newcastle no Brasil como encerrado - Correio do Povo",
+      "headlineTranslated": "Following notification from the government, WHO updates the Newcastle disease outbreak in Brazil as over - Correio do Povo",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T20:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYzVWYUt4blZZVFJ6YWNtU2k1Q0gwUHhac0JJQW52SXQ4clNWUmlMYWJEVFM0Vl9nTGJZQ3F4UVgwZ0dGUktKWmxGWUYzNWVURHJid080Q0lJM1Z3NldVdTlwcjVwVVFGa04zRUpxMVNCbldQQnd5UnZfUjdpU2Zyam9DQlVEcERWR3h4aFduMEZFWng5bWRuR0lKVnJqdGJjRU0ySWFyVFgtUk15NFJKYTlPTHFFQ2tieWdwcjNvVEhvOUoxNXFJazNGUVJfZDRpQ2tKR1NjYWdreDAxVHBzLXhB?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Correio do Povo",
+      "headlineJa": "政府からの通知を受け、WHOはブラジルにおけるニューカッスル病の流行を終息したと発表 - Correio do Povo"
+    },
+    {
+      "articleId": "gnews_e8edf0a711a83d88",
+      "headline": "Saúde alerta sobre o aumento dos casos de dengue em Goiás – Agência Brasil Central - Governo de Goiás",
+      "headlineTranslated": "Health authorities warn of an increase in dengue cases in Goiás – Agência Brasil Central - Government of Goiás",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T19:25:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVjZ2a3J6eGpBMW5uUnNjM2Iwc1RBUTd1MFV1Vm9GRzNNQU05WjFqYjhaREhtTmFDUUkyTDdFUzJzX2tDM0czSm54NDJ3b1dwR2JrM3QwWjdaXzEtalRQdXk0UHQtWmFTSWZhX0pueXVERUc2NnlKNkV2LUlPbDB3cTc2TTZEdGVia1pv?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Governo de Goiás",
+      "headlineJa": "保健当局、ゴイアス州でのデング熱症例の増加を警告 – Agência Brasil Central – Government of Goiás"
+    },
+    {
+      "articleId": "gnews_b190facb469989e4",
+      "headline": "Fumacê volta a circular em Goiânia para combater o mosquito da dengue - R7",
+      "headlineTranslated": "Fogging trucks return to Goiânia to combat the dengue mosquito - R7",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T19:21:57+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0ZWOG9EOE9RTVZGZmE1MUFMSEdReHBmbXhBZTFSdGU0ZGxkMVNQaVRXdUc3Z29tbDRiaEVXYjdZemJlN1dka1RVUk9mOHhReFVLWndZVG9VeFVwTG5Velc3MkExZTRBNGMyMHFFYVh5elZXbzJyd0RJcUdhb0kzSUtzWW1abkhuREg4a2pIT0NNYWYwYnpnbzZKNEQzVm1uMXNrRDluNF9TUE95bFE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "R7",
+      "headlineJa": "デング熱を媒介する蚊を駆除するため、噴霧器を積んだトラックがゴイアニアに戻ってくる - R7"
+    },
+    {
+      "articleId": "gnews_69ce51661e732dbe",
+      "headline": "Sidrolândia fecha 2026 com 569 casos prováveis de dengue, quase quatro vezes o registrado em 2025 - Região News",
+      "headlineTranslated": "Sidrolândia closes 2026 with 569 probable cases of dengue fever, almost four times the number recorded in 2025 - Região News",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T19:02:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNREhHcmtPYURTVTdBVnNDdDB3TzczS1NYRzdGb0VjbUZ2RnRtQlR0VzRvV0xsaG11dDZscEI0aWlfanh1UGNma0N0TGtVS3lqeTU1eE1rN2Z4TDcybm9Kclg0ZVZjS1pwYVBsQ2F3LVV2bERJal9DYlBYZkY4VEhhSFVVZkhlUnR3ZG5xTjR5WVZSdmVpc0swc0dFQnJRRkRfSWFJWTcxX09nZHNGcTd3bDE4VWhnN2ZLRVhGVXp5bEdkNTl2YVI5djZQUDE5emVsZ1l5c0tOaWM?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Região News",
+      "headlineJa": "シドロランディアでは2026年をデング熱の疑い例569件で終え、これは2025年の約4倍の数にあたる - レジオン・ニュース"
+    },
+    {
+      "articleId": "gnews_c2fefe84b2b77064",
+      "headline": "OMSA encerra surto de Newcastle registrado em granjas de perus em Santa Catarina - Canal Rural",
+      "headlineTranslated": "OMSA ends Newcastle disease outbreak registered on turkey farms in Santa Catarina - Canal Rural",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T18:52:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0dCaHpScjhhWU1ZRGpkaU16VHFqYTBlQ0JSS1duRVZYeVJhSWxpLVdjeDcwYjNNTzJXY0VvbmhRNU5LeXpsSktjMTJ5RUtaRzNTTEtsU3g3U1RyZXlQYXoybndjX3dQTnRHRU9JYkhWa0lyLWlSRFNoRDVJektjckE1WEpxcjR2T3VyNTZjRDhCZ1BnWVJmZmQ4MDZEVFZQZHZZZVVCaFNKLWRLbkd6OWZRZU8tMjBncjV5Smk3R0RESmM?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Canal Rural",
+      "headlineJa": "サンタカタリーナ州の七面鳥農場で発生したニューカッスル病のアウトブレイクをOMSAが終息させた - Canal Rural"
+    },
+    {
+      "articleId": "gnews_5b4d977061951854",
+      "headline": "OMSA considera encerrado o surto de Newcastle registrado em Santa Catarina - Tribuna do Agreste",
+      "headlineTranslated": "OMSA considers the Newcastle disease outbreak in Santa Catarina to be over - Tribuna do Agreste",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T18:45:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZURCMXpQRFBSVDlpeWFrY0N6VGJFU0pCcnlraUhNNVFCNzlZbGJWWjYtNzRaci0taG9YdjJKaUZFckZWQWI3RENRWDFOOHlhVGliTmpTV1NfMVo3VFBoQUtHX0R3ZTJSYk9PU0pfYlBJYnkyMVMtNURCM0N1VWRxa0k0TXBJZzBOcnh0UkdINllCUzh3cHJkOWNoQ3M5YnpXaGNyUDIxLTV0TDRseGRZSktFa1h1Nks0UXZ3emQyR1c4SXU5R1N4Zk5kMm1UNUs2?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Agreste",
+      "headlineJa": "OMSAはサンタカタリーナ州におけるニューカッスル病の流行は終息したと判断 - Tribuna do Agreste"
+    },
+    {
+      "articleId": "gnews_b07eceb139e49d6b",
+      "headline": "Dengue em São José dos Campos: casos caem 75,4% em 2026, e mortes passam de 6 para 2 - Metrovale Notícias",
+      "headlineTranslated": "Dengue fever in São José dos Campos: cases drop 75.4% in 2026, and deaths decrease from 6 to 2 - Metrovale News",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T18:42:52+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG9HOTJiRzA4dTNkalNlb3FnQkF4Z3Jkb0kxdFZsb2NWYmpWX2FQcVVDRnBKYmRfUkF5ZmpVYzFnenRhZ0hXX281WWduclNSeHJfTzNlZGtseHRISkRXWWU3SVNuaXU3dzFFVkdDZXlHNVBnUkdXQzFWMmprVGpTMjFfaHJ1YUpIWDlEWE5hVUhKZ0kzR3ZfeHRBcXJrU0ZGd3BPYm1R?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Metrovale Notícias",
+      "headlineJa": "サン・ジョゼ・ドス・カンポスにおけるデング熱：2026年には症例数が75.4％減少、死亡者数は6人から2人に減少 - メトロヴァーレ・ニュース"
+    },
+    {
+      "articleId": "gnews_908bbd486ae723c4",
+      "headline": "Maior risco de dengue em 2027 põe RN em alerta mesmo após queda nos casos - Portal 96FM",
+      "headlineTranslated": "Increased risk of dengue fever in 2027 puts Rio Grande do Norte on alert even after a drop in cases - Portal 96FM",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T17:35:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY19zTk16TG5Ha1NLQmtJUlVBalg4NTFVSGYzenRHZTg1WUdNamVSNk1fYmRiZFpaYVA2bjJOX2hMU2hHcjd6UUVoYlEwZk1QT2J6YlBnNHpMc2FNS3VaRXNuRm5XVFQzMzRTaXVBRXE3R19FUmthcXZlaUZaMzM0dklNY1BFSElOR2lzYWtwRTI4VWdBcXRmOTZUM2EyTGNOeE80UQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal 96FM",
+      "headlineJa": "2027年のデング熱リスク増加により、リオグランデ・ド・ノルテ州は症例減少後も警戒態勢を維持 - Portal 96FM"
+    },
+    {
+      "articleId": "gnews_a190dfd9ff737cde",
+      "headline": "El Niño acende alerta da dengue e Fiocruz projeta 866 mil casos no Brasil em 2027 - Ultima Hora Online",
+      "headlineTranslated": "El Niño raises dengue alert and Fiocruz projects 866,000 cases in Brazil in 2027 - Ultima Hora Online",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T17:33:42+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXpFdTZuZzZnckpHU3U1YXNpWFBHNkt3UFFXNDVEWENDbDY4SnVzb0FBbkxaa1pPcUxIS2ZxQTJZS0VhNDhUQ2dOVDJfdHpORnVMTHFnS0pPYkhXdEE4d05KU2RlaG82VnZQMURxRFFlQk9XczFfX0Y2RG5tYnNDRVRuS1B2MUd4ZkF6a3Q4Yy1yTEhHU1ZkdlhjUGc0ejRTQVFiY3lHN2E1U0c5d1FsSXp1NnZsVjR3Y3dVVmhpSW1zZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Ultima Hora Online",
+      "headlineJa": "エルニーニョ現象でデング熱警戒喚起、フィオクルス氏は2027年にブラジルでの感染者数が86万6000人と予測 - Ultima Hora Online"
+    },
+    {
+      "articleId": "gnews_b51fd30c424d9072",
+      "headline": "Casos prováveis de dengue disparam em MS e Ministério da Saúde alerta para 2027 - A Crítica de Campo Grande",
+      "headlineTranslated": "Probable dengue cases surge in Mato Grosso do Sul, and the Ministry of Health warns about the situation in 2027 - A Crítica de Campo Grande",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T16:35:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MWG9pNktuQ2pkT0dReDdkWEdMR2E5Zjg3bnd5Z0Y0SnRpY2xzRnB4NjNyQ2lBVld6TG45dmNiUVUzYUxuQmRneERxZ2otWmNQcHhRVnN1Z2FiOEYyQVE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso do Sul",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "A Crítica de Campo Grande",
+      "headlineJa": "マトグロッソ・ド・スル州でデング熱の疑いのある症例が急増、保健省は2027年の状況について警告 - A Crítica de Campo Grande"
+    },
+    {
+      "articleId": "gnews_f30aa9e3d35d2e7d",
+      "headline": "Goiânia passa de 40 mil casos de dengue em 2026 e chikungunya dispara quase 390% - www.enquantoissoemgoias.com",
+      "headlineTranslated": "Goiânia will surpass 40,000 dengue cases in 2026, and chikungunya cases will increase by almost 390% - www.enquantoissoemgoias.com",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T16:33:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN3p6NVZ4VVMzQV9CajhEVDRONWhYbjhVem5kSmtLWXRDVFg2NEd0bkpIV3YzOTE5dWV2aFRETnhHSUFZeFlGOG0tcmlFd0xla0dYVjF3SHlKVmxtSWxWeDl5c3JoYnI2RzkzTjNYbzdrdlY4NUZNSkdUc1M0SE1NZ0hLWW1wc0VTRklIclJDRWpPTUxFWWkxN3hNYm1uOGpRZEhTU2dMUi1YdkVjWFRXZjQ2WTNSQklZcGd6UlNVYlZldmtIeG9Bclg4ZGZYem1ReURqeFI5ZHBidUdORkpxams3OA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "www.enquantoissoemgoias.com",
+      "headlineJa": "ゴイアニアでは2026年にデング熱の症例数が4万件を超え、チクングニア熱の症例数は約390%増加する見込みです - www.enquantoissoemgoias.com"
+    },
+    {
+      "articleId": "gnews_e10b00a73c7aeacb",
+      "headline": "Calor e El Niño acendem alerta para dengue em crianças e idosos em Pernambuco - Jornal do Commercio",
+      "headlineTranslated": "Heat waves and El Niño trigger dengue fever alert for children and the elderly in Pernambuco - Jornal do Commercio",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T15:44:55+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWndldTVSUUNiM2tVR3NlcXNramItSmhOM3p6SUpKRmJ1cV9ubU85dzNjRG1hZWg3MEpLQlpKRGUzUkxsSkdRbVlYbnR0NXVjR0J4OXplc2ktTHlnNElsRThaSnhDb0RaSmFEWjhzVnlwOUtMcGFoV3F3Ri1zZG1uVWhQcjU5WXh4dzNNOWE1NGlLWEJab3dEVEZjU3JkaURRZkluQm42bGNITVF6ZXNORzRXTzluLTZNNzhwRFowVVpoZjRXQ20wcTlJWEdYUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "Pernambuco"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal do Commercio",
+      "headlineJa": "ペルナンブコ州で熱波とエルニーニョ現象により、子供と高齢者に対するデング熱警報が発令される - ジョルナル・ド・コメルシオ"
+    },
+    {
+      "articleId": "gnews_33354b7f745feb4f",
+      "headline": "Dengue: viagens e El Niño exigem cuidados extras no verão - Amazonas1",
+      "headlineTranslated": "Dengue fever: travel and El Niño require extra precautions in the summer - Amazonas1",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T15:25:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEhoM3JjLW9oVGZuWXEwdEZ6NllBZUgtdHlXNlIzYXllUlNzSTR4cXRCbzVoOTBnM0xpQS1WbGc0TlhrT3FWUXJndDYwb240UEpLaTA4NkQ3b1V6QlNzbkZ0d21nWjBtU3ZOdm94Smh2OTlJaW5NTTFvcWZ6Nkg2YlVrcWxZdllYUVE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Amazonas1",
+      "headlineJa": "デング熱：夏の旅行とエルニーニョ現象には特別な注意が必要 - Amazonas1"
+    },
+    {
+      "articleId": "gnews_22678efe99ef701e",
+      "headline": "El Niño aumenta risco de dengue no verão, mas boatos sobre a vacina ainda confundem - Diário Campineiro",
+      "headlineTranslated": "El Niño increases the risk of dengue fever in the summer, but rumors about the vaccine still cause confusion - Diário Campineiro",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T14:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2RIby04X0licDh4cXZHVE50b3BMWDQ0OTltU0Q0X1JZUFpTZFhHd2djdG4zYjZDWGxkcmVRTFN2ZldPejcxRXgxY1VEeUd5ZW1ES1cxanFEQkd6UTlXRGphWFI4bmhKZUs3RjFyMFVZUUJwSzFJeDRNMDZRVHRBUXp3NU5hWkFIRkV6am1TMXhjRXM3Q05ub2NwNWJKOXBGcnVyQ3JHUDBhdzBjYWdiUlZhNHk0UQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário Campineiro",
+      "headlineJa": "エルニーニョ現象は夏季のデング熱のリスクを高めるが、ワクチンに関する噂は依然として混乱を招いている - ディアリオ・カンピネイロ"
+    },
+    {
+      "articleId": "gnews_da7c38748a35893c",
+      "headline": "Goiânia registra mais de 40 mil casos de dengue em 2026 e enfrenta cenário de epidemia - POSITIVA FM",
+      "headlineTranslated": "Goiânia registers more than 40,000 cases of dengue in 2026 and faces an epidemic scenario - POSITIVA FM",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T14:38:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckRFQTROd0RjT3NYb1VFeWF6QVpNemR1U2w4OEJhWUdBT1FrUnR3MWl1NnlhU2lJOUV5TGpSTUNsb1IyVWxyYWxYMUFHV0lBTzBwMy1yQVpVQVVGZDVmbGdSNE80WXgzb3Jra3o2RWh4S3hoN2xsOXhSUG42ZHhOS0F5NGttb3Z1R05XZE5ITG85U1VVcnpmdmJ2OW1HTF94SXE4cTVuZXpDNTNUUC1CYk9oRENldE5YVUpLaHktVlRja2dKbFE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "POSITIVA FM",
+      "headlineJa": "ゴイアニアでは2026年に4万件以上のデング熱症例が記録され、流行シナリオに直面する見込み - POSITIVA FM"
+    },
+    {
+      "articleId": "gnews_d3705584bf5d0609",
+      "headline": "Santa Catarina encerra focos de gripe aviária e prepara retomada das exportações - sctododia",
+      "headlineTranslated": "Santa Catarina ends avian flu outbreaks and prepares for the resumption of exports - sctododia",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T14:20:51+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0J3RGZNOVNwMERGWG5lTWhQc1MtclFLdWJpNUc0aFVBOU9DZHRLZ2hvbkNrMFVITGdyQ1NwNW03Z0xiTm9tZ2l5QUNBSlYzSTlkUHhEekxoSjUtVm9WX3JGMDg1OTNFdWl0NGQ1TWw3RGpCdXY3aE9lY3VKeHFLd2x5bFRvZTg0My1aWFNaX1Zuekx0aFI5RUlZTWpKZUJrMzZGN0hOazdrQ3c?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "sctododia",
+      "headlineJa": "サンタカタリーナ州、鳥インフルエンザの発生を終息させ、輸出再開の準備を進める - sctododia"
+    },
+    {
+      "articleId": "gnews_643a36a0ef4c2718",
+      "headline": "Período de viagens e El Niño exigem cuidado extra no combate à dengue - Portal do Lobão",
+      "headlineTranslated": "Travel season and El Niño require extra care in the fight against dengue fever - Portal do Lobão",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T13:31:21+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelY2TVZ6QnNRbGw5VXBfdjVsdWVSUEdfTk5Ca0JLSFlyNnZsWUNKNjRTV0pFRXhPWjdQUFB2SlNYQzVwZ0liOWpoeGFtenZDdV81RWNkTlpFVDFCR0J1RnJkZGtUR2JjOEVLYnZmYWwtb2lLRjVGeEFENTRYTUFTVXFCaHhVZHNaUVhzTC1aTklzeWpKelROX0FEandnY2xV?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Lobão",
+      "headlineJa": "旅行シーズンとエルニーニョ現象は、デング熱対策において特別な注意を必要とする - Portal do Lobão"
+    },
+    {
+      "articleId": "gnews_96b376755a35cabf",
+      "headline": "- Jornal Panorama - Jornal Panorama Minas",
+      "headlineTranslated": "Panorama Newspaper - Panorama Minas Newspaper",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T13:31:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkV4em9PUHN2RE9KU21iazhFVnd4Mnl5Q3d5bmRMX0RQWWVxME1feFY5aGxYQWd6U3JocHh0a1BRVno2TWtnNDh0TjR4Y205MmFMS0x1eDRiRUhqV1M0Qldhay1zc2w2c01xYThxRmR1U3FBZE9QQTViQlJhMHlZWTJLZmxfSU8zUHdDV2FVbGhDdlVkV2ZpWEpnNFhWNkJwcElSMWFiZXJZUHFf?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal Panorama Minas",
+      "headlineJa": "パノラマ新聞 - パノラマ・ミナス新聞"
+    },
+    {
+      "articleId": "gnews_446b06ecba3f7423",
+      "headline": "El Niño e viagens de férias acendem alerta para aumento dos casos de dengue - Panorama da Bahia",
+      "headlineTranslated": "El Niño and holiday travel raise alert for increased dengue cases - Panorama da Bahia",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T13:25:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGI3WTFQV2NvZWhhRkU2NmVjMUxLbjNVaTNzVXdkLU52RG9FLVBLNUVCZElNU1duaWVvcGRNQnZ0alJPXzQzX01yMllkb0N1VjBzNEpHUFk0Rkh0d0lrVWhrU2ludVIyNF9keWpwUGdvWU42ZW9Ycjh2clpGcmdCcF92dERWT3FCS3VnODMyZXBsTlluejdmdkphRXY4Y1lEVTZ0V3RLc1RQcUk?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Panorama da Bahia",
+      "headlineJa": "エルニーニョ現象と休暇旅行により、デング熱の症例増加への警戒が高まる - パノラマ・ダ・バイーア"
+    },
+    {
+      "articleId": "gnews_023db7ee6c29bdae",
+      "headline": "Viagens e El Niño exigem atenção contra dengue - Tudo Rondônia",
+      "headlineTranslated": "Travel and El Niño require attention to dengue fever - All about Rondônia",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T12:24:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFdwX192SS1yWE4zTldKeXp1UmJfWElhRFhxczhLandKMWRCZDhPbVJvZHFjWktfNWZRMXA1eXZqUTdsc2w5UFItR0RNLU1jbURFUEVGTjNIeUt0ejRrb1JEYjA1N2EwSjNTM0EwRjhCRWF1NTJIUlgyTWEzaWNwWEZxXzN6aGN3dHVqN1Y2REJoVThrTE4tMjFyVFNzZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Rondônia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tudo Rondônia",
+      "headlineJa": "旅行とエルニーニョ現象はデング熱への注意を必要とする - ロンドニア州のすべて"
+    },
+    {
+      "articleId": "gnews_fef9c6568f30bb2e",
+      "headline": "Dengue volta a crescer no Acre no segundo semestre, e Ministério da Saúde alerta para risco em 2027 - Portal Acre",
+      "headlineTranslated": "Dengue fever is on the rise again in Acre in the second half of the year, and the Ministry of Health warns of a risk in 2027 - Portal Acre",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T12:20:37+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTczLThOWFI5QW9nVkJmWDJqdzJORjg0ZEhRekFFa2pDd3ZZT0xGSUVIaDVyQVVpWjNsUk55YjU1Q3llbW9FSlFlanJXTDI2QVFxbHh0RHNPVmxZRjlfU2U2TDRMMm04Y2NpaWpBcnUzOEZSQzA2QndIQThPSVFGcF9PeVBQMGRjVlhPZFR6RU1BNlowNmNpM2pOZGxqemwwMW5YeVZ5NWE0Q0pxQzlPSXVySUJFWUxtb2pzN29xYVBaVXNlZXctdkhuUTJSQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Acre",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal Acre",
+      "headlineJa": "アクレ州では今年後半にデング熱が再び増加傾向にあり、保健省は2027年にリスクが高まる可能性があると警告している - Portal Acre"
+    },
+    {
+      "articleId": "gnews_1bf336fc95e2d6cc",
+      "headline": "Dengue: cuidados em casa antes de viajar nas férias - Portal do Marcos Santos",
+      "headlineTranslated": "Dengue fever: precautions to take at home before traveling on vacation - Marcos Santos Portal",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T12:20:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSi1VUFpRazJ4R0c1VDROYzRBbkJ0RHJ3NFRiZ2Z2MWV4YkUzeFR5Vm1ZeHBBNjF0SmxHM2JDNFF5LXdEN0NJbEdOMC1Dd2RiWUlrRW5wU3EwdmhZTTZYZFR4R2RkdnZKUnREamlZdFhhWHR6el9TcHduNy1nNmdxS0FZZVl1NTZiYmV5R0xmX0s3dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "São Paulo"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Marcos Santos",
+      "headlineJa": "デング熱：休暇旅行前に自宅で取るべき予防策 - マルコス・サントス・ポータル"
+    },
+    {
+      "articleId": "gnews_092babb7c1d6a3c1",
+      "headline": "Vai viajar ao exterior: veja alguns dos países que exigem comprovante de vacinação contra febre amarela - Bem Paraná",
+      "headlineTranslated": "Traveling abroad? See some of the countries that require proof of yellow fever vaccination - Bem Paraná",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T12:18:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaG9MSUVJM3F5Qlo0VlJmYkFNQ2ROTmR4RFRCZjItTk13VWhYV2dmcWxzU0RLOTN0VklXVndOaDYwcWlsY3hUODYtQm5jNG4wcW9YZHE3dEZHWnFiUmFTbHJnaUtZdWNVZlZxNU1PanhZbnlweDdyaG93Qy1aRlpjMFRuNFRTcXJhQkhzaDhndGx3MmpqcTREMUJwMi1xT0NuaGIwMWhwNlB1cTV6T3RTQWdMdzg1R01jbGtPd2FYWEFvYUdKNjVXdzB6MVZhb0NhMk52b2xjT1BDOU5ORl94d2d30gHnAUFVX3lxTE83Ynp2S1lxNHFnWnN1TmJBc29zOVZvdndfUUJiQXhhYUUwS0NoNGp2cUxZZkdPYTVOQkNaWU55SXdHTkhmeC1MNTdqTXMzd1hvLXpVNEtpX1pSU3o0QXByc21jNFFEMEF2eXg5eG1wUll0cHdidDR4V3ZaX1p1WG82Qy1QNWk1ZWhuSzVNNTVIVFoyajQ2dVpfWEFjOEFQUVFwTzlHUFFyLWJqZ201cDA5TEdzcnAzUDR4X3dOT1phSGpMajdwb290aUE1VERZZTBZQldYdk1WY1J0N1hVVW00MUlsZ2VRYw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Yellow Fever"
+      ],
+      "locations": [],
+      "states": [
+        "Paraná",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bem Paraná",
+      "headlineJa": "海外旅行ですか？黄熱病予防接種証明書が必要な国をいくつかご紹介します - ベム・パラナ"
+    },
+    {
+      "articleId": "gnews_ab5065fc69320b1a",
+      "headline": "Tocantins tem segunda maior incidência de dengue do Brasil e Araguaína concentra 30% dos casos no estado - Jornal Primeira Página",
+      "headlineTranslated": "Tocantins has the second highest incidence of dengue fever in Brazil, and Araguaína accounts for 30% of the cases in the state - Jornal Primeira Página",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T12:01:39+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWF4aUNETE85YmdEbTZJa3FtQzR3Rk5haHV6ano3Y1hxR0l4QXFMNmN4MTlQNGtHYkJZMGNlMy1yRDkxZjh3clR1Zk1udlhWbUFwbllud1Y2ckZfSjZlaU12RFhKMHVHWUlQRjdGWWF0Wk1zUkRDZWsyM1dCRzNCM0w2OFR4TDgyRjdiQ0NCTW9VXzl1d013RkVUYU1McV9UYnFJMW9QXzRVTFhjNXZkVWtMdHBLVWl6cHFSNDhCYnhBRHBPY3FtdU94amJ3cjZLR1NQUDFR0gHbAUFVX3lxTFBhLV9XN0N4cEdhcjRsM3pMTU5CbUpDczRtYWpSY2tmVzVRaFpaOXFfS2NFRHRMbG1JWFd2ckpYUEhoSWdUWDhjRklpbkRnUGxhdUVoUnFYd0NwNWo0Qno4andENFNPRUJJbi1iN3dJQkdaeVhqRWZlTkhfcGkxUFZfcEdnMU1NNDViMktiYU5sUThlM2NEVXBLTVZJcngtOFJRWlBQc3gyOURmV21MRk1LWklidVM4WU1OdVBvTTRMZ3RsY21zRjdUX0RleFRZdVBWYjVjUEhoaEhiUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Tocantins"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal Primeira Página",
+      "headlineJa": "トカンチンス州はブラジルで2番目にデング熱の発生率が高く、アラグアイーナ県は州内の症例の30％を占めている - Jornal Primeira Página"
+    },
+    {
+      "articleId": "gnews_7a2f772df8098486",
+      "headline": "Período de férias e altas temperaturas exigem cuidados no combate à dengue - TV Guararapes",
+      "headlineTranslated": "Holiday season and high temperatures require extra care in the fight against dengue fever - TV Guararapes",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T11:08:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTU5uVmUzMVhDMGhweE8yTWFBdWNXUEQtOTVaZU5IeUVPWEZYWFZpSFdLQlk0aFVJNlhPUkRybXZac1Bvc2NvVXJKdXpzRVo2SXlxVXBQbkJPSm9fZUYxeW9aNDBKTGVHNC1jXzV0akZjcGpvb0NNRG1FWXB1NFUxbm1ZWGVYbDhPQzhJLWRuUzNYNDc3YUNBNXJRWER2VFhZdk9UanptWUkwVmV2QzNqVzNkZndXWklrUGdyWFdCX1hMVDBKXy1v?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TV Guararapes",
+      "headlineJa": "ホリデーシーズンと高温は、デング熱対策において特別な注意を必要とする - TV Guararapes"
+    },
+    {
+      "articleId": "gnews_326d6e1e7e7b6ad6",
+      "headline": "Brasil pode ter 866 mil casos de dengue em 2027, com pico em abril, estima Fiocruz - Goiás 246",
+      "headlineTranslated": "Brazil could have 866,000 cases of dengue fever in 2027, with a peak in April, estimates Fiocruz - Goiás 246",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T11:05:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnAyenF5Z0dmeDNiOE9YbW1zemRFSFE5SUpwNXlURWJDd0x4WFBtZHJWaXk0SnY1enVxT0JFNFlHVmhqMi1OcWVTM3dYUHQ1aGhDczIzVGh0Q3c5RmhlUTFQZ0tSQkhLQkwwSUp2eFhSOU1EbV9wNXBkZkd0dmxLMF9PTTktUzlpb29fN1NUd1cyc1R2WUttRk5SdWNWbG14N2c5MUlhTlp4WVNEdzd0Q3A4NUtBZEJNSGhrTk9PLWUySjVUdTRHcGpHUWd2dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Goiás 246",
+      "headlineJa": "ブラジルでは2027年にデング熱の症例が86万6000件に達する可能性があり、4月にピークを迎えるとフィオクルス・ゴイアス研究所が推定している。246"
+    },
+    {
+      "articleId": "gnews_142f64136ac4975f",
+      "headline": "Período de viagens e El Niño exigem cuidado extra no combate à dengue - Agência Brasil",
+      "headlineTranslated": "Travel season and El Niño require extra care in the fight against dengue fever - Agência Brasil",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T10:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDdFZFpIckpEY3JJYzhvN1VyTUlxYkZfeHFESG5uUG9BbS1ZSFpraWFDY3lnVEdKMXp4UEoyX0MxdTdSYnZHUWkyQ1ZRbE9qRjVFYzZBT1czX0NHVWljdlJLMUlRazFidkhKa0RKb2gtbThpam9HX3ZmLW5qWnJsWW9MTGYxSXlSSDhMSFdjTG9ZanRFc2RqRUIyRzY3VUYta1pyR1Y2N2VfdWVFOWEyTndRRDBMeE91bTRxamYzaw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agência Brasil",
+      "headlineJa": "デング熱との戦いでは旅行シーズンとエルニーニョに特別な注意が必要 - アジェンシア・ブラジル"
+    },
+    {
+      "articleId": "gnews_59f03b2641f82f07",
+      "headline": "Viagens de fim de ano exigem atenção para evitar focos de dengue - Tribuna do Agreste",
+      "headlineTranslated": "Holiday travel requires caution to avoid dengue fever outbreaks - Tribuna do Agreste",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T10:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWllGc1RkSTVmM0xOTlZDOU1Xb2VtRHVDeTVUMmhPVUZwbTJoR1haSGcyVWxGMVJyVEpzQlFYVVh1Y3BKMDRqV2tKZWEwMHdlckYteWF0RkRWNlJlZ2FpZnFlX2RLTFJUY2xpZUFnZVBlWGM4TUhBMzFNRzZNcmE1WmxMbWc2Z2w5NG5sSnZMVnl4dXRtX3VPWGRxeXJOSnM0ZjE2cno1ZUVpeDdGY1NaRUpOS0t6UUZSTkVpeVZEV1MwRG8?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Agreste",
+      "headlineJa": "休暇旅行ではデング熱の発生を避けるため注意が必要 - トリブナ・ド・アグレステ"
+    },
+    {
+      "articleId": "gnews_9fac2752c199298b",
+      "headline": "Ministério da Saúde projeta cerca de 1,7 milhão de casos de dengue no Brasil em 2027 - Imprensa 24h",
+      "headlineTranslated": "Brazil's Ministry of Health projects approximately 1.7 million cases of dengue fever in Brazil by 2027 - 24h Press",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T09:45:16+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3Vwa0pIZUs4cER4alpFQzFubDZKeHMta1pwMl80Rl85THo1QWQ3RFJ1aXVmSE9tdFk4YmJkQWdqN19IeXR1Tmlpa2lMdHdwMEYzeXpNdWRPRWlDN3BqR1lQUHZxbHFLQ0lpMVhNMDBHdlR0eVd4eXJxNk5kcXk3MDdEZ0ZmVndEZHc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Imprensa 24h",
+      "headlineJa": "ブラジル保健省は、2027年までにブラジル国内で約170万件のデング熱が発生すると予測している - 24h Press"
+    },
+    {
+      "articleId": "gnews_8ac201c8e543538e",
+      "headline": "Ilhéus recebe novos equipamentos para reforçar o combate à dengue - Bahia Na Política",
+      "headlineTranslated": "Ilhéus receives new equipment to strengthen the fight against dengue fever - Bahia in Politics",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T08:45:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTVkQ0h2R3d3aVJwV1VsQ1RvaHhlTXh0aHhfZV9oMGMxQ3pCSG14QUxETHZ4cmVaYWh6WVBzNzNScDZzOGFOdndBZ0l2a2djX2NUa1hYcGZQY05nNW5VSkJnOUUxd1JpaHFwTmQ1VEx2eUFmY1VhckNlWEtFNVFGOTJvOVVvYmluTGdMb29FclF4OTczNGpfSm9BR2dJZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bahia Na Política",
+      "headlineJa": "イリェウス市、デング熱対策強化のための新たな装備を受領 - バイーア州政治ニュース"
+    },
+    {
+      "articleId": "gnews_a93b41d1435164f3",
+      "headline": "Vai viajar? Saiba quais países exigem comprovante de vacinação contra febre amarela - Folha de S.Paulo",
+      "headlineTranslated": "Planning a trip? Find out which countries require proof of yellow fever vaccination - Folha de S.Paulo",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T07:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd2oxcmMzdXJHOVl0Y1N1akI3eWZIWFNXR3N5ckpjdC0zQi1QTFpGZk1pcnR1RUFzUDQ0aXhQeGd6dzdCU0F2OUd3bFNqR3lhTzFuT0lDWXZTaERuVHFDU1JybzJwdXpuQUpYVG5kZmJ2aHQ0Njh5cjBtYVVIRWtsNEd2TmVlTXdhUUdjR1gtOURsejRWNWN4T0FVcnF1Z0tIUTNDNDBpMHVKRlNSZkxMRWlmUTNYaFBPRnlHX1hsWkkzX2ZJaXpXdktaa2tvM1ZwcC1RVWs1YnZiVFU?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Yellow Fever"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Folha de S.Paulo",
+      "headlineJa": "旅行を計画中ですか？黄熱病予防接種証明書が必要な国を調べてみましょう - フォリャ・デ・サンパウロ"
+    },
+    {
+      "articleId": "gnews_9713705b2ab5c55e",
+      "headline": "Brasil pode ter 866 mil casos de dengue em 2027, estima Fiocruz - Revista Oeste",
+      "headlineTranslated": "Brazil could have 866,000 cases of dengue fever in 2027, estimates Fiocruz - Revista Oeste",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T02:41:25+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1BkeFpRZ2o2dlY4cGhEa1A1c0c4TnlObGY1WmpFSlB5Sl93cC1uNzVHSFUtS0t1aHgzaFZUOWdCcS1QbS1wUWI3Z1ZMSzZSdGtGUG1vTDBwMmJ5OTJJeE5wVkloWk1jRWFsS3ZlVW5VTEVIOUNlQjR2YzNvVWZOemxpN01EQUF0d0JuM3Q5WlNBX1h4dllUc0dqMA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Revista Oeste",
+      "headlineJa": "ブラジルでは2027年にデング熱の感染者数が86万6000人になる可能性があるとフィオクルス氏が推計 - Revista Oeste"
+    },
+    {
+      "articleId": "gnews_eaca56dc3ad58e54",
+      "headline": "Maior risco de dengue em 2027 põe RN em alerta mesmo após queda nos casos - Portal N10",
+      "headlineTranslated": "Increased risk of dengue fever in 2027 puts Rio Grande do Norte on alert even after a drop in cases - Portal N10",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T01:01:53+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0dzQjQzQndnWmRGNHBjcVZnYkhiVURFYmdsa3BHY2p2a09rMVV6VmFIQ1FIa0tNSDlRRG9FNzJOVFkxdjVhXzF6YVdvRHhuT1VlV0g4UFE4aWFaakhXLVprVWZtYWFLdDVtNVdvNU85LXhVSDhPNGZqeHhjN21GeUd6ZGFwZkNUa3E1VDFyRi1sa0RGWlVtT1R2MzhxX2lFOU5DTTduSlA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal N10",
+      "headlineJa": "2027年のデング熱リスク増加により、症例数減少後もリオグランデ・ド・ノルテ州は警戒態勢を維持 - Portal N10"
+    },
+    {
+      "articleId": "gnews_d246cfea7f905581",
+      "headline": "Brasil — Brasil: Fiocruz prevê maior incidência de dengue em Goiás e alerta para efeito do El Niño sobre a transmissão - Prensa Mercosur",
+      "headlineTranslated": "Brazil — Fiocruz predicts higher incidence of dengue fever in Goiás and warns of the El Niño effect on transmission - Prensa Mercosur",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T00:15:15+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON1FyR2FKTnBZY2c0UHZXY1pOYnVxMEVCdXpmc1FhSzBJQlNwTkFWaGYzNXRqdy1hS09KLUF1eEhtM0ZmV2M0U2NNQUQ0N0RSeFk1QjV2NFkySWJ6X3hHZmZUcVRndnJmMUE3T2ZPN2xSd1BickU2TFJTb0l5LXhuX0RlRFhhNDJyM2M1by1rS2kwVnAyVnU1T0huVnQ3dDlmdDZSNm9IeDBWZ0VaSS1PdHdSTTZBaTJZb2xacHJoZTJvMjNMamNTNDBWeFhuU05rRk5zbWNCb1BpaVYxcy11R3pPc0VzZzhvbHc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prensa Mercosur",
+      "headlineJa": "ブラジル ― フィオクルス財団、ゴイアス州でのデング熱発生率の上昇を予測、エルニーニョ現象が感染拡大に及ぼす影響を警告 ― プレンサ・メルコスール"
+    },
+    {
+      "articleId": "gnews_61e1b6efc9cf5eb4",
+      "headline": "Fiocruz alerta para dengue em 2027 e projeta até 1,6 milhão de casos no Brasil - Tribuna do Sertão",
+      "headlineTranslated": "Fiocruz warns of dengue fever in 2027 and projects up to 1.6 million cases in Brazil - Tribuna do Sertão",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T00:01:02+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnlNNnRFR3ZpN3RDeS1DQ3RnenZsNUQyRDRoeDExcC1sUzFiSmhrVHJOaGp0akNOZWhMZEVwQzFfOVlUS04zZHJkZkZFdmd1MnoyckpUT0F1NVJiWVp2LWM0WnhtZmdKRUpRN1NucDJqQmdFWVV3cFFUV2lJLV9FTnVQZkJLSjNvTFZnWGhYR3BlQnBNa1pNd0MtOUlPUWx6bWI4SEdveUNVQTRfQlZNMVp3Q2h3WkVSZHl0TktMSHk3RDhFUFllMF9fdXNNRkxiZ19V?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Sertão",
+      "headlineJa": "フィオクルス氏、2027年のデング熱を警告、ブラジルでの感染者数は最大160万人と予測 - Tribuna do Sertão"
+    },
+    {
+      "articleId": "gnews_9ae62da1b4a270a4",
+      "headline": "Projeção aponta até 1,6 milhão de casos de dengue no Brasil em 2027 - Tribuna do Agreste",
+      "headlineTranslated": "Projections indicate up to 1.6 million cases of dengue fever in Brazil by 2027 - Tribuna do Agreste",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-28T00:01:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaXpES2RsWXZXZzFraTV3bTBrcXd2ZHgxc1ZsSmc3MnNoQnRhU0FCQnk1STFpWGV1b1BaU3Y4WWxQbU5zXzBxUWlpNV9BVlFHekF2RmdKaE1NMmdrT2hpWnBxc0ttSERnUklnRDYzTWowNjRKQk1jd052cDd6cTdvQXdtWWZLMC1FQmlqbzVwZTloM04yOVJVTk51a1M1aWNoNEFLX3FOamluUkRUZ2V1SmRzUDIwbDhrVUpJU1J2U1dqc05Ma2c?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Agreste",
+      "headlineJa": "ブラジルでは2027年までにデング熱の症例が最大160万件に達するとの予測が出ている - Tribuna do Agreste"
+    },
+    {
+      "articleId": "gnews_ab04916656455e8c",
+      "headline": "Fiocruz projeta até 1,6 milhão de casos de dengue no Brasil em 2027 - Tribuna do Sertão",
+      "headlineTranslated": "Fiocruz projects up to 1.6 million cases of dengue fever in Brazil by 2027 - Tribuna do Sertão",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T23:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVRSWVZtRkFmOEZzWk56YWZlMEVZbjRZRkJSMU9CN0Z2SFo5bURhMTNnUGFmTFNSVC1MeVB5cTYyY0xodTI4MzFwSGRpa2NySzhScExFSlBobnhvQXpWejhtMjlFaUxJR3ZYc0U5VlJQS2M0dFNLVWg4bmI2aE01MmVwdkdqUk5KRWRGVnlJYWRuZ0ludkcwTnBfeEpaZTg0QXpBY3FSc25HbnV4Q1VMZE1lSDl6a3NvSmU4N3FTaGhOSkZG?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Sertão",
+      "headlineJa": "フィオクルス氏、2027年までにブラジルでのデング熱患者数は最大160万人と予測 - Tribuna do Sertão"
+    },
+    {
+      "articleId": "gnews_634e334d66911f56",
+      "headline": "Projeção aponta até 1,6 milhão de casos prováveis de dengue em 2027 - Tribuna do Agreste",
+      "headlineTranslated": "Projections indicate up to 1.6 million likely cases of dengue fever in 2027 - Tribuna do Agreste",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T23:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVZTb19tTG9Iai1KQmEyejFWLVc1RUJscC1rMlVqX1l6QUJrVXFNbmViOU1xNmJ6M1V1RnQ0RXRGelI4eklPUkVqMHdFcXUxekcyXzZRMng2S25lYXlCdUVrbVFDTDRPeEF2VXAtZm1sckpkN3BXbGZ4Vm9aTFV5dFZqRDJZdlZLbllLeTBWN20wajNTa1JFbzkzcWJwMW45cjg4Y25vRTk1b0lCSnNQaW1CVE9vZ09LSER2RXNjbW9oQklpbnc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Agreste",
+      "headlineJa": "予測によると、2027年には最大160万人のデング熱患者が発生する可能性がある - Tribuna do Agreste"
+    },
+    {
+      "articleId": "gnews_de1d50f8cd45dbd5",
+      "headline": "Em Belo Horizonte, Flamengo bate o líder Minas Storm pelo NBB - Surto Olímpico",
+      "headlineTranslated": "In Belo Horizonte, Flamengo beat league leaders Minas Storm in the NBB - Olympic Outbreak",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T22:10:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGJVSWcxYTBMUU5TQWNiM19QTFlrRmVXVkt1aGpaS21ickF5ajQ0eXNWMHpqWmF0SUVVNFlvb1U0RnpFbk45dllnZWI2YnExdHNGRWhudW82T2lzZHV0MVFPY0NXQnBFNVo4b19mZk1mVkg4WWE1djlhLUp0X016VmxzdTJaaGZMYk9ERUNSQzBJZm0tbTRZQVE2OUM?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Minas Gerais"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Surto Olímpico",
+      "headlineJa": "ベロオリゾンテで行われたNBBオリンピック・アウトブレイクで、フラメンゴがリーグ首位のミナス・ストームを破った。"
+    },
+    {
+      "articleId": "gnews_5efdded94223ca1d",
+      "headline": "Goiás entra em alerta para dengue e aumento de casos preocupa durante período de chuvas - Diário da Redação",
+      "headlineTranslated": "Goiás on alert for dengue fever, and the increase in cases is a cause for concern during the rainy season - Diário da Redação",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T21:23:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT25ZU0tFbTJ2MmFfNk1mQmxZRFlVd042TFVBZDM3eXRXeEtVX3pPZ19mLTNrS2NjZkxjVWh5TE9sdWxLVVhyRWZRTXVYTFNvTWFJakMyaVRHMWRXRXJmN3VSRWJrR0hKLXp5QV95UENzY0Y0SDdhTjFvY3h3VzBMTmJoYWVwLWFvLVFnRDYxcU91T1FEblZYWllzVFFHYUFpeHpIZGFzQ1BKUU94NWFIQjQxUTBqV193Z1Fr?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário da Redação",
+      "headlineJa": "ゴイアス州はデング熱に警戒、雨季の感染者数増加は懸念材料 - Diário da Redação"
+    },
+    {
+      "articleId": "gnews_733faa512e7c51f5",
+      "headline": "Brasil pode ter 866 mil casos de dengue em 2027, estima Fiocruz - Poder360",
+      "headlineTranslated": "Brazil could have 866,000 cases of dengue fever in 2027, estimates Fiocruz - Poder360",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T21:18:22+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDFqMXNNYXVDdFM3d2c5WlhjVnlmMTZvM1ZtVlpKS09qSjJIWUNhVndqaEVrSUoyUlVkNnFsTzFseWVhM3NaVVpySkh2eXpyb1AtaWtpOWUxSlM0dVd0WmlPcFNDTW9fckxXY3pDQnhMRzZUa3FDcW9xSXJtRm1WaGl0UEhhZmhzYjJFZ1lGU19LdTRkU05yUlRnZ0pyRFVTVkZKRFZB?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Poder360",
+      "headlineJa": "ブラジルでは2027年にデング熱の症例が86万6000件に達する可能性があると、フィオクルス財団が推定している - Poder360"
+    },
     {
       "articleId": "gnews_dc0113934588742a",
       "headline": "Goiânia registra mais de 40 mil casos de dengue e vive cenário de epidemia em 2026 - Jornal Metropolitan",
@@ -128,27 +1012,6 @@
       "headlineJa": "保健省、2027年にデング熱の症例が増加するリスクについて警告 - シナルニュース"
     },
     {
-      "articleId": "gnews_18c4010a970debeb",
-      "headline": "Alagoas registra alta de 10,3% nos casos prováveis de dengue e mantém elevada incidência de chikungunya - Tribuna do Agreste",
-      "headlineTranslated": "Alagoas registers a 10.3% increase in probable dengue cases and maintains a high incidence of chikungunya - Tribuna do Agreste",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-27T13:16:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVG1oSHh6WmstdHVXajVDRmV3bUszOHJkUnBHU3FnUXZmU20zNkREMzN6UDJsRVlhVEtETjlkOWhRQjRTTmZ5Uy1uT1d1STFlWEVOa0pwcG1CeElZX3RWc1phZ1Q2VG9FZHZFbkx6d2ctRUZtd2l3S0I5Q2x3TWJzM1pwb3hqYWs5SThfVW1hUFF0LUZDSWJNZzNlUFpYMlVrdUlTV0FkUkdaV1Q4UkcxcGt2b0Q1d3VuUmlvZllxWXI4LW5SSFNHVUtqMEJ1TDh1RGROdlVfbjdrUGlrajJlOFBEQi0tSDBmYWhZWFNDTUZhemg4QzBz?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Alagoas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna do Agreste",
-      "headlineJa": "アラゴアス州でデング熱の疑い例が10.3%増加し、チクングニア熱の発生率も高い水準を維持している - Tribuna do Agreste"
-    },
-    {
       "articleId": "gnews_536feee60882bc39",
       "headline": "Tocantins tem a 2ª maior incidência de dengue do Brasil; Araguaína concentra 30% dos casos - AF Notícias",
       "headlineTranslated": "Tocantins has the second highest incidence of dengue fever in Brazil; Araguaína accounts for 30% of cases - AF News",
@@ -230,26 +1093,6 @@
       "headlineJa": "エルニーニョでデング熱感染者増加の可能性への警戒 - ディアリオ・ド・ヴァーレ"
     },
     {
-      "articleId": "gnews_93b40631c2a830b6",
-      "headline": "Dengue cresce 12 vezes no mundo desde 1990, e Brasil tem 45% dos casos - TV Sim Brasil",
-      "headlineTranslated": "Dengue fever cases have increased 12 times worldwide since 1990, and Brazil accounts for 45% of the cases - TV Sim Brasil",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-27T05:43:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWRodWFVcGdRV3RtdVNEcW1wUUNWTEh2aVJpanZSRXZETW9SODkwM1hBVU9IWm4zZTlMdU5BX2hhMXpmYXdJaE9YNjE1Ukk0dlhMcjhfUUZtd3ZWbm5mVUFTWlFnVGQ0MVNndkpnMzUtbHZTdnY1MVBfUjRMN0Z6UDFLSjlwWUZ0MEpyRzdDX3VlQlpzWGNLM1dnNkQtZjB1QnVzMEVYNzRWYVJfUktaTWRRUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Sim Brasil",
-      "headlineJa": "1990年以降、世界中でデング熱の症例が12倍に増加し、ブラジルが症例の45％を占めている - TV Sim Brasil"
-    },
-    {
       "articleId": "gnews_785e757ae20317b7",
       "headline": "Ministério da Saúde alerta para risco de aumento dos casos de dengue em 2027 - Brasil 61",
       "headlineTranslated": "Brazil's Ministry of Health warns of increased risk of dengue cases in 2027 - Brazil 61",
@@ -310,6 +1153,26 @@
       "headlineJa": "医師と看護師がデング熱に関する研修を受ける - アラカジュ市役所"
     },
     {
+      "articleId": "gnews_2d8ce0e4185a007a",
+      "headline": "Piscina abandonada com foco de dengue ativo preocupa moradores na Zona Norte do Recife - Blog do Ricardo Antunes",
+      "headlineTranslated": "Abandoned swimming pool with active dengue mosquito breeding ground worries residents in the North Zone of Recife - Ricardo Antunes' Blog",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T20:25:02+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmpFdHN0Y29XZHZwNHVOMWVlV3dpMmVQbnhyZTByZmFvOWVyYWdsOE9vVnZ3cW1qYTJZZ2FfYWFtQ1hpLU1rTHJ2MTBJc1FTU1hPUmZNRGFVUVNpYVN5SWw5c3J4MDhobHBEMVJnVzJFSUdZSW9XUENjY0RzVjh6NFYweFpxYnN3aEt0dUxRUjMwY1VpNHlGUXlPUVVId3NmcVdmeHVSSmp3ck9ROHplUUJ1TzU?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pernambuco"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Blog do Ricardo Antunes",
+      "headlineJa": "レシフェ北部地区の住民は、デング熱を媒介する蚊の繁殖地となっている放置されたプールに不安を抱いている - リカルド・アントゥネスのブログ"
+    },
+    {
       "articleId": "gnews_3de4e04284b97523",
       "headline": "Ministério da Saúde reforça prevenção à mpox antes do Réveillon e do Carnaval - Gazeta do Paraná",
       "headlineTranslated": "Ministry of Health reinforces prevention measures against MPX before New Year's Eve and Carnival - Gazeta do Paraná",
@@ -323,12 +1186,54 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Paraná"
+        "Paraná",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Gazeta do Paraná",
       "headlineJa": "保健省、大晦日とカーニバルを前にMPXに対する予防措置を強化 - ガゼタ・ド・パラナ"
+    },
+    {
+      "articleId": "gnews_f590bcff88ba0b0f",
+      "headline": "Calor e chuvas acendem alerta para aumento dos casos de dengue em Santa Catarina no verão - chapeco.fm",
+      "headlineTranslated": "Heat and rain raise alert for increased dengue cases in Santa Catarina this summer - chapeco.fm",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T18:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeFBtNzY5YlBwc2ZPRTBqVGNjeGdxcHE0azg2M0QzLXZ0S25BOU13aUV3WEx4RmViUlcwVTAxTHNiU2JCaTJjQWdxVllTSzd6Q2U0RmtSMWpuSHdCVmViZUVabzRzXzJvelJDMzhKbHF1ZUxTNXNCNlJkNU5Kc0VNMGxVX3luX1F5QjZBSjdZWkU4R0NrMG5yVlVkcW8zOTB1T1V3T3BGOXE3Q1FDeWc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "chapeco.fm",
+      "headlineJa": "サンタカタリーナ州では、この夏、猛暑と雨によりデング熱の症例が増加する恐れがある - chapeco.fm"
+    },
+    {
+      "articleId": "gnews_cc95feecb1776539",
+      "headline": "Chuvas frequentes reforçam alerta para prevenção contra a dengue - Tudo Rondônia",
+      "headlineTranslated": "Frequent rains reinforce warnings for dengue prevention - Tudo Rondônia",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T17:05:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzZHTHA0dUREWXJ1a21oZUt6MjdoeF9FTlU5dTl3bUtyM0gtb3BfR09WY3hoYXRDSndYbXpHUUUtY3BncVNQNXpWSFJKQUJmQWNoWFVxZEQtRUM3ZUcyM0Y5ZjVDQUkxMTlfaWtSeTc0bi0zbDVXMTNVZXFjZ0hpd0FfZUc3OWc4ZzVsb3JtOTF1OG0tN29RQm1hbm9oNWl6c3p2LVBkeUxfbV9KYVc2cDlSaTBMQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Rondônia",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tudo Rondônia",
+      "headlineJa": "頻繁な雨でデング熱予防への警告が強化 - トゥード・ロンドニア"
     },
     {
       "articleId": "gnews_2cbe9e2ad41e6b87",
@@ -360,8 +1265,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1pDRmdfSmhLNmp1Zk5ZSWR0R050NDl6b0lLNFFteWRSbHI4b1dEbE9EaWk2T09SajVQVG5BTjhCOF9yVDRmMmhLa1VEaU5iRWw2Tng5aWd6UGVFWmNHQTdwVDRVZENSTmY4SlFtdmhGQ3F4Q2dWY0NNVUVlMHVtbW80TU5XZF9HdUVSVGVEQVhlNlZzRGFPYk9RVmJFZElJaDJSdnpURTJKblFNTlR0ZzNDQURtMjlRVnpGNDFVcUFHVUU?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
-        "Mpox"
+        "Mpox",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -412,6 +1317,26 @@
       "headlineJa": "mpoxの持続的な伝播がブラジルにおける毎年の流行を説明するのに役立つ - Hora Campinas"
     },
     {
+      "articleId": "gnews_d387279102283d5f",
+      "headline": "Chuvas frequentes reforçam alerta para prevenção contra a dengue - oobservador.com",
+      "headlineTranslated": "Frequent rains reinforce warnings for dengue prevention - oobservador.com",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T09:31:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUdydnpsRVB0Q2UwNlNkYWNhQ2QybzJfaGpHeVV6dXpLbWp3T2JNUTlLZ2FkQmllYTRjZjdld0RJYVpWVDVsYmsxZkE3YzhkMWwtT2taLUk3VXl4bmN5cGJSeDIzbnBaX0hsTFVOOWhoWG1YRGxSMWdMdDd5MDNLYU15S1N2Zw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "oobservador.com",
+      "headlineJa": "頻繁な降雨により、デング熱予防の警告が強化される - oobservador.com"
+    },
+    {
       "articleId": "gnews_03d7157b27a009a6",
       "headline": "Temporais e alagamentos podem acender alerta para casos de leptospirose no verão; veja sintomas e como se proteger - CNN Brasil",
       "headlineTranslated": "Storms and flooding can raise concerns about leptospirosis cases in the summer; see symptoms and how to protect yourself - CNN Brazil",
@@ -441,8 +1366,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjYtYk5TNW1rXzRma0VsYlJpeFNMQWZjSy1taC1uNF9wbHRKbkJFZ1BVUEZOVWNIOEZGUUpvaDJ4YUQ4dHNSZXF5OUlsOHkybWMtT2NhRjktSzMtREJHNVljeTR5NmVBRTBTd0FpaEV5NWtTLWN0OHdTVHM3VXh6UWdaaF95Qjd4LTI3U29B?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
-        "Malaria"
+        "Malaria",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -451,26 +1376,6 @@
       "dataSource": "Google News",
       "sourceName": "Portal Você Online",
       "headlineJa": "アマゾナス州、デング熱とマラリアの症例を減少。アクセスサービス - オンラインポータル"
-    },
-    {
-      "articleId": "gnews_f92ccea73a129de2",
-      "headline": "El Niño aumenta risco de dengue no verão e Brasil pode chegar a 860 mil casos em 2027 - Estadão MT",
-      "headlineTranslated": "El Niño increases the risk of dengue fever in the summer, and Brazil could reach 860,000 cases in 2027 - Estadão MT",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-26T01:02:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUzVGLVFDNXBmd05rYzhSdTZ3RWdyQWR2OF9pOXBlSnVPRkcyLTFkckdJQTZLRzhOWVBfRVFNLVRpSUVzUjJuZkF4eFlYLVhLMDVocm1SRzhWOG1NVktzU2R3OXFWc0x3dEhYQzh1cDBSamxhRXlNX0s3UW9xeWIyMnQyUllrMS16NmFBdFZ5cHNNNFpDRHNrRzB2dzFOUkxycDJRcFdjYUhqeHJvakNibGI3MVVzZXI0bVdna0R1UUYyZ0xDc2VJX1p1dnM4Y1Q4NlpN?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Estadão MT",
-      "headlineJa": "エルニーニョ現象は夏のデング熱のリスクを高め、ブラジルでは2027年に症例数が86万件に達する可能性がある - エスタダオMT"
     },
     {
       "articleId": "gnews_077a7a19eff315d5",
@@ -493,224 +1398,24 @@
       "headlineJa": "スーパーマーケットで販売されているマンゴーが、英国で発生したサルモネラ菌感染症の集団発生の原因とされ、1人が死亡したと報じられている - Bahia Notícias"
     },
     {
-      "articleId": "gnews_26adbde62c9d1ee0",
-      "headline": "- Jornal Panorama - Jornal Panorama Minas",
-      "headlineTranslated": "Panorama Newspaper - Panorama Minas Newspaper",
+      "articleId": "gnews_60a55134d3d4a348",
+      "headline": "Aeroportos terão alertas sobre mpox durante festas e Carnaval - SBT News",
+      "headlineTranslated": "Airports will issue alerts about MPox during holidays and Carnival - SBT News",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T21:14:28+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblU4ODh1SWFoQ0hOU0hSSGlFTVV2TWlTMnpfcUNnM3ZEOHBrWXJyT2hRUk9xcDhvLXlnTnI0Snk1bVlUTV9KcVUzb0RqbGQxcUZvLWo1cUlFaVZJbElVTFJnTU9lZ2dNTmFOVEl5VnExdFFZanhLMXJZdzdvcXFseUphQUhUYkxB?oc=5",
+      "publishedTimestamp": "2026-12-25T22:49:38+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbThIMjJIQ1lrY0YtVk1NTWdOdzVtMVJJRFJtZFIwYW5uLTAzVFZWUzNRRFRkNWk1S3hNcHQ3cEpmcTJhLVlFMEYxQXl5czhhanBUM0laZl95WlZtWGNuWjhKdWI0RmZmQk9GVlA2RzFVRzdoaDFtSFBEWjN0OGdaWng5Y2lNalBaVkhtcmRpcGFJeVEtVjJlbFB1dmdOOXoyS3lrRGJaN1c?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Doença infecciosa (não especificada)"
+        "Mpox"
       ],
       "locations": [],
       "states": [
         "Brasil (estado não identificado)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Jornal Panorama Minas",
-      "headlineJa": "パノラマ新聞 - パノラマ・ミナス新聞"
-    },
-    {
-      "articleId": "gnews_408854423f84bf44",
-      "headline": "Amazonas chega a 48 casos confirmados de sarampo, com registros em cinco municípios - Portal - Rios de Notícias",
-      "headlineTranslated": "The state of Amazonas has reached 48 confirmed cases of measles, with cases registered in five municipalities - Portal - Rios de Notícias",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T18:00:55+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1lYnRJSmdDbmVESkdhYndyZE4wTU1INnlFeW9xUndnZUdyYVdWZjlwX1lJMktmOUlUczNDSGxtMm9ndTFZeWlfLWx6blBiNWVQd3dYUW9JTGJjRE0tRTl3SWM1UE0yWDh5WnV4UFZJZlJ5b2xRbEc4aDNuajkxZE5ZLXdHenBIWEl1WFlSeDBlSjJ4QXJUdkhGTWIzTk0tSWlOZFlwYVVaTEp4ZThlSGtRSl96d2tp?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal - Rios de Notícias",
-      "headlineJa": "アマゾナス州では麻疹の確定症例が48件に達し、5つの自治体で症例が報告されている - Portal - Rios de Notícias"
-    },
-    {
-      "articleId": "gnews_7a90ed431e8dea36",
-      "headline": "Agentes reforçam combate à dengue na Zona de Expansão de Aracaju - Prefeitura de Aracaju",
-      "headlineTranslated": "Agents reinforce the fight against dengue fever in the expansion zone of Aracaju - Aracaju City Hall",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T14:59:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlVVFaTjZvS0EyWGIxTnNWelJRVEhOSEpCT3VlMGtJTEdrck9oLUQtVFFWaHdMb3Y5bTY5OEZrVEtnZWpWM0ZvX0xtVjQ5NVY0dzBUTUxHSQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Sergipe"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju",
-      "headlineJa": "アラカジュ市役所は、アラカジュの拡張区域におけるデング熱対策を強化する。"
-    },
-    {
-      "articleId": "gnews_817bc3309c274a06",
-      "headline": "Mpox: Bahia está entre estados com aumento de casos; veja como se proteger - A TARDE",
-      "headlineTranslated": "Mpox: Bahia is among the states with an increase in cases; see how to protect yourself - A TARDE",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T14:19:19+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2dBeHlzZGFNakF0QVJaMHc4MDVfWGE4a3NxZkhtWm9DZG5WdVd1WEpzbXRpUERLTUNZV0F0Zy11c0tKLU4wc3p4cjBBWTVyQ2FNMERpZVN4T2JjdWNHQWtKSTBqYXlGOGF5TTBILU9oaXZlS2FGeHJuY0RVYnI4b3dwN1NCbnBoNDJ5TE1FVjhGR1VTamRBMmxVdFlqS080eTJBRTNZZjJMMldZ0gG0AUFVX3lxTFB6eWU0VWtJRTdsT3g5R1RGcHFTYVNDd3M5dmNTejBfT3pNS3pxMTdicjFfdGJkbVN1NW84aXJZN29xRVB2UWN6ZXNlcUtZWmkxVy1yZDczSXRKbWZwcmRhdG1LOUhacjk3ZFU4ZEs4VFhJZUc3NWVqaEE2UmgzZWg5M1drLW50YUdwUVpneUtYR0hkdF9Ick13TE5JVjZzSUwtOVRrbjVVakFZczVlTmx5ekc2Nw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Bahia"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "A TARDE",
-      "headlineJa": "Mpox：バイーア州は感染者数が増加している州の一つ。身を守る方法をご覧ください - A TARDE"
-    },
-    {
-      "articleId": "gnews_5618961696a5f5d8",
-      "headline": "Amazonas confirma 48 casos de sarampo na região do Alto Solimões - Portal Mário Adolfo",
-      "headlineTranslated": "Amazonas confirms 48 cases of measles in the Alto Solimões region - Portal Mário Adolfo",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T12:59:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDM2T0dYSWtYY2ducWtXY1pheGxRSmFHOU01VVhQNGE1UW9MRWF2N1R1cTRKMGdJbXhyWTFTR1hOVTNnd2xQZUtTOXRUXzUxdnFxM0xPdnZ0RDlxYzhMcE9WM2VpWi1XZDNfSnJJZkJYQjF2ZjNPYl9Rc1JzVlY0c2lELXZxaThUQ1J2MVVmVmNvbVk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Mário Adolfo",
-      "headlineJa": "アマゾナス州、アルト・ソリモンエス地方で48人の麻疹患者を確認 - Portal Mário Adolfo"
-    },
-    {
-      "articleId": "gnews_98aa89f3fddbc8e8",
-      "headline": "Goiânia retoma uso de fumacê diante de alta de 30% nas notificações de dengue - Jornal Metropolitan",
-      "headlineTranslated": "Goiânia resumes use of fumigation in response to a 30% increase in dengue fever notifications - Metropolitan Newspaper",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T12:53:21+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1UVZDWklBNXgzWGJFQUtZeU5Tal9xaFgyN0ZOUWdXdWN1a2ZxdU1QYkUybG9oN3NnaVZNOGJLejlXa3Y1aGdFTlVvX3dPNmg1MEhLclVoQjFsbnA3OTdvOGg0Ync5RU54Tkp0UWlpOWt6cjVQaWxn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal Metropolitan",
-      "headlineJa": "ゴイアニア市、デング熱の報告件数が30％増加したことを受け、燻蒸消毒を再開 - メトロポリタン新聞"
-    },
-    {
-      "articleId": "gnews_64fda1a689eee779",
-      "headline": "Festas de fim de ano acendem alerta para transmissão da mpox - eLimeira",
-      "headlineTranslated": "End-of-year festivities raise alert for mpox transmission - eLimeira",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T12:04:44+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDZaTUZwVTR3azc3ZVk3eThGa2xvdTFsdWhFUFJSa29vcS1wRUpYLXBHY1hOa0dlQ05lbkN2STFvZzBUTDVmSHNwdjZFX25ZMkxxSTVuVlMycEdpUUFuTndNd21CaXJWNWl4WWhCMElQXzJDSEo2RzViTERXLUNzZy1aU0swUXBBY3lIbjY4d0JJSzduZTRkOUgwczRxMHFpWEE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "eLimeira",
-      "headlineJa": "年末の祝祭行事でmpox感染への警戒が高まる - eLimeira"
-    },
-    {
-      "articleId": "gnews_e1bc27d267a28b3f",
-      "headline": "Fumacê volta a circular em Goiânia após aumento de 30% nos casos de dengue; vídeo - Mais Goiás",
-      "headlineTranslated": "Fogging trucks return to Goiânia after a 30% increase in dengue cases; video - Mais Goiás",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T11:18:58+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGZ4RzlDbmhhUjJlSnJ6aHVTWjE4cWJVb05COUNRMWJCWlBBWlU2ZmZSd1hvSUk0azJXb3pMdjZXVGVNelplNHJBVVEzenhxT1NYU3hWMFQyLWlaTDZHSWxkYkM1YmFLRDVYdFhodlR3RWp1N2RaS1RLUEJ1QzJrNXNYLVl4NzV0cDRjcWhyV3c1TzBtOWVmYXFKZ0tlX1dZVVdwS0E1ek9yaUtzYWhpZVdOd05XVUF4ajZ3X2NUQUFFWm8?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Mais Goiás",
-      "headlineJa": "デング熱症例数が30%増加したため、霧吹きトラックがゴイアニアに戻ってくる。ビデオ - マイス・ゴイアス"
-    },
-    {
-      "articleId": "gnews_8c537a2e863395dc",
-      "headline": "Amazonas chega a 48 casos de sarampo no Alto Solimões - Portal Você Online",
-      "headlineTranslated": "Amazonas reaches 48 cases of measles in Alto Solimões - Portal Você Online",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T04:52:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTJwMVpfQnliR1ppUjBTNlZ6azJ2X09ENEdQY01fcWRjU2o0TkppNUJHZzdDS3ducks5RkpPUFZGNGdIYWdyUW9kTnhVSGlOQVRmSU4xUzVZdHdKUG9DRGdRR0xCcmpaX1hZeTdjMnZISWhXQWJ1UHcxNmp1Q2JoVEZuWQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Você Online",
-      "headlineJa": "アマゾナス州、アルト・ソリモンエスで麻疹患者48人に到達 - Portal Você Online"
-    },
-    {
-      "articleId": "gnews_fe9683e8d8143b97",
-      "headline": "Governo de São Paulo confirma 7 casos de leptospirose após corrida na lama em Atibaia - Notícias ao Minuto Brasil",
-      "headlineTranslated": "São Paulo government confirms 7 cases of leptospirosis after mudslide in Atibaia - Notícias ao Minuto Brasil",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T01:40:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmktbXpaZ2t6cG1HRUczd3Iyb0YzZ1NvSU43WDVQSWhBREt5TnhwLW5WOVdGQ2VUTUNHR01yd2RmZ3BhTlgyencwa0pPQ3VoOC02VlJhNzFoVm1WZVpheWEyMl9GOS0zdURaTU5PVHpMR2kzeVMtZFd5dTY0TjVwVV92UGRjNzRoQVozRHpYM2hNdDhfMlNkQzRxbk1FRTQ2cXVlWlQ0aG4zZjd0LTVOM3B6X3RPNldCVDZ3eGZRbkhpRWxMeXREX01QU2NVSkdBelE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "São Paulo"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Notícias ao Minuto Brasil",
-      "headlineJa": "サンパウロ政府、アチバイアでの土砂崩れ後、7人のレプトスピラ症患者を確認 - Notícias ao Minuto Brasil"
-    },
-    {
-      "articleId": "gnews_29151c605fc07e24",
-      "headline": "Amazonas registra 48 casos de sarampo - G1",
-      "headlineTranslated": "Amazonas registers 48 cases of measles - G1",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-24T23:46:18+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeElzRkxXRHdDUWJzLXAtV2YtODdrUlNNX1FUV1VYNGY2YlZpZUJQMnAwbXo5SmJFTmxhcm1FYWNUSlV1TjZGRkhvWF9HU3NIb3lqNkhEX2M5dmp5SVplYzY0aDhFd3JSX1Z5QWkzLUw3bTNPd1NxclpraF9fRkQzd1RydUxrN0pTYS00OHdWNTRrRFdYRWF5Y0dDN215U3ZIT1lTMFlYM0FNZDVVWlFOctIBvwFBVV95cUxNME9TSjg0ZXhVQ3drNHd5dGhKRFIxR19EQWpnTW5RbHBPRXgzcGlNUUQzUFVESERDZ0g0MV9TRGhmM1pIY2ZMRV9vVWZxcFFmVDNiZ2U3aVQ4by03MDBqQlNLMmV0S3I1RVJzYzhrYlNVQlU1bmRxc1hUY3F4SWl5MDlmd05JVVlRd19NWkVlZEhQeEh2eTQ0ZEdjcVRJRUVrZm8yR2t2N1dueFFZVUs4RGYwVG5Ialk3YllpYUk1VQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1",
-      "headlineJa": "アマゾナス州で麻疹患者48人を確認 - G1"
+      "sourceName": "SBT News",
+      "headlineJa": "空港は祝日やカーニバルの期間中、MPoxに関する警告を発令する予定 - SBTニュース"
     }
   ]
 }
